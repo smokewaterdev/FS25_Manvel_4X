@@ -7,7 +7,6 @@
 <!-- MAP-SPECIFIC PREPLACED PLACEABLES -->
     <storeItem xmlFilename="assets/manvelCoop/manvelCoop.xml"/>
     <storeItem xmlFilename="assets/manvelCoop/herbicideBuyPoint.xml"/>
-    <storeItem xmlFilename="assets/manvelCoop/liquidLimeBuyPoint.xml"/>
     <storeItem xmlFilename="assets/manvelCoop/liquidFertilizerBuyPoint.xml"/>
     <storeItem xmlFilename="assets/manvelCoop/dieselBuyPoint.xml"/>
     <storeItem xmlFilename="assets/manvelCoop/propaneBuyPoint.xml"/>

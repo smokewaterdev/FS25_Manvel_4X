@@ -11,9 +11,11 @@ logic. There is no application to run and no automated test suite; the only
 way to validate a change is to open the relevant `.i3d` in GIANTS Editor (or
 load the map in-game) and check the log/behavior directly.
 
-The mod depends on five other ModHub mods that must be installed for the map
-to load at all (declared in `modDesc.xml` `<dependencies>`): US Mailboxes,
-Grain Silo System, AGI Westeel Silo System, Liquid Lime, Liquidstorage.
+The mod depends on six other mods that must be installed for the map to load
+at all (declared in `modDesc.xml` `<dependencies>`): US Mailboxes, Grain Silo
+System, Liquidstorage, Precision Farming, and ThundR's [TR] Precision Farming
+Configurator and [TH] Row Crop System (the last two are Patreon-only, not
+ModHub).
 
 ## Building a release
 

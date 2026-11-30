@@ -34,17 +34,16 @@ Grab the zip from the [Releases page](https://github.com/smokewaterdev/FS25_Manv
 
 ## You'll also need
 
-Manvel leans on seven other mods to fill out the co-op, town, and Precision Farming/RCS. Grab them all before you load up:
+Manvel leans on six other mods to fill out the co-op, town, and Precision Farming/RCS. Grab them all before you load up:
 
 - [US Mailboxes](https://www.farming-simulator.com/mod.php?mod_id=304942&title=fs2025) (ModHub)
 - [Grain Silo System](https://www.farming-simulator.com/mod.php?mod_id=335921&title=fs2025) (ModHub)
-- [Liquid Lime](https://www.farming-simulator.com/mod.php?mod_id=304579&title=fs2025) (ModHub)
 - [Liquidstorage](https://www.farming-simulator.com/mod.php?mod_id=324253&title=fs2025) (ModHub)
 - [Precision Farming](https://www.farming-simulator.com/mod.php?mod_id=318936&title=fs2025) (ModHub, free, by GIANTS Software)
 - [TR] Precision Farming Configurator (by ThundR, via his [FS25 Downloads collection](https://www.patreon.com/collection/1845723?view=condensed) on Patreon — requires a free Patreon account to view/download) - required for the map's soil map/RCS setup to work
 - [TH] Row Crop System (by ThundR, same [FS25 Downloads collection](https://www.patreon.com/collection/1845723?view=condensed)) - required for row-crop planting to actually behave like row-crop planting; without it the map's row-crop foliage data just sits there unused
 
-Enable all seven alongside Manvel before starting a new save, or the game will politely (or not so politely) let you know something's missing. Precision Farming, its Configurator, and Row Crop System only get read once at game launch, so if you add them to an already-running game, exit fully to desktop and relaunch before your save will pick them up.
+Enable all six alongside Manvel before starting a new save, or the game will politely (or not so politely) let you know something's missing. Precision Farming, its Configurator, and Row Crop System only get read once at game launch, so if you add them to an already-running game, exit fully to desktop and relaunch before your save will pick them up.
 
 > **Getting a "requires FS25_0_TRPFConfigurator.zip" (or the older `THPFConfigurator`) error even after downloading it?** This is one of the two dependencies above that *aren't* on the official ModHub, so they're the most likely to trip you up:
 > - ThundR renamed this mod in v1.2.0.5 (August 2026) from `THPFConfigurator` to **`[TR] Precision Farming Configurator`** — the file itself is now `FS25_0_TRPFConfigurator.zip`. If you have an older download, or grabbed it from a page that hasn't caught up to the rename, you may end up with the wrong filename (`FS25_0_THPFConfigurator.zip`) — that no longer matches what Manvel expects and the game will report it missing even though "something PF-Configurator-shaped" is sitting right there. Delete any old copy and make sure the current one is named **exactly** `FS25_0_TRPFConfigurator.zip`.

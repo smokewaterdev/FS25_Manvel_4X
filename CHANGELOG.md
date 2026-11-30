@@ -54,6 +54,29 @@ this section's contents under a new version heading (and bump
   **Save compatibility:** safe — no density-map, field or farmland data
   changes; existing saves' meadow becomes plowable/mowable on next load.
 
+### Removed
+- **Liquid Lime integration and dependency.** `FS25_Liquid_Lime` is no
+  longer required. Removed: the co-op's liquid lime buy point
+  (`assets/manvelCoop/liquidLimeBuyPoint.xml`, its `storeItems.xml` and
+  `placeables.xml` entries, and its preplaced node in `map.i3d`), the
+  `LIQUIDLIME` `<sprayTypeMapping>` in `map.xml`'s `<thPFConfig>`, and the
+  README/modDesc listings. Reason: Liquid Lime 1.3.x now does its own
+  Precision Farming lime mapping, and it collides with the [TR] PF
+  Configurator's — both temporarily swap `FillType.LIME` inside the same
+  sprayer update, the log floods with `invalid argument "constantKey"
+  (LIME)` and solid lime stops being selectable until restart (issue #2,
+  items 1 and 2). The configurator registers LIQUIDLIME on its own from
+  the spray type's `type="LIME"`, so dropping the map-side mapping alone
+  doesn't stop it (tested). Solid lime is still sold at the lime station
+  by the barge terminal and as pallets at the co-op warehouse.
+
+  **Save compatibility:** existing saves lose the co-op liquid lime tank
+  (its saved placeable entry no longer matches anything on the map).
+  Liquid lime already in vehicles needs the Liquid Lime mod to stay
+  installed; it still works as a standalone mod with its own silo, it's
+  just no longer part of the map — and running it alongside the PF
+  Configurator will still hit the conflict above.
+
 ## [0.8.0.3] - 2026-09-01
 
 ### Fixed
