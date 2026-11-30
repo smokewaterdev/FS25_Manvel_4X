@@ -38,6 +38,10 @@
     <missions vehicleFilename="$dataS/missionVehicles.xml"/>
     <treeTypes maxNumTrees="14000"/>
     <bales filename="$data/maps/maps_bales.xml"/>
+    <!-- 7 channels = 127 tippable height types (default 6 = 63). Must match the
+         terrainDetailHeight DetailLayer in map.i3d (combinedValuesChannels "0 7 0",
+         heightFirstChannel 7). Straw Harvest alone needs 8 more than the default. -->
+    <densityMapHeightTypes firstChannel="0" numChannels="7"/>
     <motionPathEffects filename="$data/effects/motionPathEffects.xml"/>
     <fruitTypes filename="map/config/fruitTypes.xml"/>
     <additionalFiles>

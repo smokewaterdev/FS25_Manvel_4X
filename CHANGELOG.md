@@ -54,6 +54,22 @@ this section's contents under a new version heading (and bump
   **Save compatibility:** safe — no density-map, field or farmland data
   changes; existing saves' meadow becomes plowable/mowable on next load.
 
+- **Tippable material limit raised from 63 to 127 height types.** With a
+  typical mod list the map's 63 slots filled up before
+  `pdlc_strawHarvestPack` loaded, so Straw Harvest refused to load and
+  closed the save (`addDensityMapHeightType ... maximum number (63)`); the
+  same overflow silently dropped `OAT_DRY`, `CORN_DRY`, `HAY_PELLETS` etc.
+  from other mods. `map.xml` now sets `<densityMapHeightTypes
+  numChannels="7"/>` and `map.i3d`'s `terrainDetailHeight` layer matches
+  (14 channels, `combinedValuesChannels="0 7 0"`, `heightFirstChannel="7"`)
+  — the same values ThundR's Riverbend RCS uses. The map ships no
+  pre-placed heaps, so `densityMap_height` was regenerated empty in the
+  new layout.
+
+  **Save compatibility:** existing saves store tipped heaps in the old
+  12-channel layout; expect heaps already on the ground to be lost.
+  Everything else is unaffected.
+
 ### Removed
 - **Liquid Lime integration and dependency.** `FS25_Liquid_Lime` is no
   longer required. Removed: the co-op's liquid lime buy point
