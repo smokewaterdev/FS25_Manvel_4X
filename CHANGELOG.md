@@ -70,6 +70,16 @@ this section's contents under a new version heading (and bump
   12-channel layout; expect heaps already on the ground to be lost.
   Everything else is unaffected.
 
+### Changed
+- **Docs.** README gains a "Working the ground" section (how to merge
+  fields, where to buy solid lime, the 127-material limit) and a note on
+  why Liquid Lime is no longer required. BUILD.md documents the
+  one-release-branch / one-PR workflow and moving `[Unreleased]` at bump
+  time. CLAUDE.md records the fruit-type, height-type and `.gdm`
+  channel-count traps hit while fixing this release.
+
+  **Save compatibility:** n/a — documentation only.
+
 ### Removed
 - **Liquid Lime integration and dependency.** `FS25_Liquid_Lime` is no
   longer required. Removed: the co-op's liquid lime buy point

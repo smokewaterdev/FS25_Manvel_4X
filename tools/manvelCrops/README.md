@@ -35,7 +35,12 @@ you re-run it.**
    `maps_fruitTypes.xml`, remapping filenames from `$data/foliage/...` to
    `map/foliage/...`. This fails loudly (raises) if the base game ever
    ships a fruit type with no matching rule in `CROPS` — that's
-   intentional, it means the crop list here is out of date.
+   intentional, it means the crop list here is out of date. It then
+   appends the base game's `meadowUS` fruit type and adds `MEADOW` to the
+   `MOWER` category: `maps_fruitTypes.xml` leaves meadow out (base `mapUS`
+   adds it inline in its own `map.xml`, which doesn't work once
+   `<fruitTypes filename=...>` points here), and without it the map's
+   painted meadow can't be plowed or mowed.
 4. Resets the crop/growth state of **the first 41 fields** in
    `map/config/fields.xml` to a fixed, hardcoded fruit/growth-state/
    ground-type list baked into the bottom of the script (asserts exactly
