@@ -33,6 +33,27 @@ Changes since `0.8.0.3` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Fixed
+- **Meadow grass is now a real crop, so plows clear it and mowers cut it.**
+  Merging fields left the meadow strip standing on freshly plowed ground,
+  and no amount of re-plowing or cultivating removed it. Cause: the game
+  log showed `MEADOW` was never loaded as a fruit type on Manvel
+  (`Invalid fruit type 'meadow'` from Precision Farming), while other
+  maps load it fine. `map.xml` points `<fruitTypes filename=...>` at
+  `map/config/fruitTypes.xml`, and when that attribute is set the game
+  ignores inline children, so the meadow entry copied from base `mapUS`
+  (which has no filename attribute) never took effect. And
+  `fruitTypes.xml` itself is generated from the base game's
+  `maps_fruitTypes.xml`, which leaves meadow out because `mapUS` adds it
+  separately. The painted meadow rendered, but as foliage the game didn't
+  know was a crop. `MEADOW` is now in `fruitTypes.xml` (plus the `MOWER`
+  category), the dead inline block is gone from `map.xml`, and
+  `tools/manvelCrops/build_manvel_crops.py` re-adds both so a rerun keeps
+  them.
+
+  **Save compatibility:** safe — no density-map, field or farmland data
+  changes; existing saves' meadow becomes plowable/mowable on next load.
+
 ## [0.8.0.3] - 2026-09-01
 
 ### Fixed
