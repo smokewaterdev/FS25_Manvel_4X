@@ -38,13 +38,12 @@
     <missions vehicleFilename="$dataS/missionVehicles.xml"/>
     <treeTypes maxNumTrees="14000"/>
     <bales filename="$data/maps/maps_bales.xml"/>
+    <!-- 7 channels = 127 tippable height types (default 6 = 63). Must match the
+         terrainDetailHeight DetailLayer in map.i3d (combinedValuesChannels "0 7 0",
+         heightFirstChannel 7). Straw Harvest alone needs 8 more than the default. -->
+    <densityMapHeightTypes firstChannel="0" numChannels="7"/>
     <motionPathEffects filename="$data/effects/motionPathEffects.xml"/>
-    <fruitTypes filename="map/config/fruitTypes.xml">
-        <fruitType filename="$data/foliage/meadow/meadowUS/meadowUS.xml"/>
-    </fruitTypes>
-    <fruitTypeCategories>
-        <fruitTypeCategory name="MOWER">MEADOW</fruitTypeCategory>
-    </fruitTypeCategories>
+    <fruitTypes filename="map/config/fruitTypes.xml"/>
     <additionalFiles>
         <additionalFile filename="$data/shared/materialHolders/tensionBelts/tensionBeltMaterialHolder.i3d"/>
         <additionalFile filename="$data/shared/materialHolders/tireTrackMaterialHolder.i3d"/>
@@ -87,14 +86,6 @@
     </groundTypeMappings>
     <thPFConfig disableTramlines="true">
         <soilMap id="mapUS" size="2048"/>
-
-        <!-- Registers non-vanilla spray types with the PF Configurator's spray-type groups
-        so ThundR's Precision Farming lime/nitrogen tracking recognizes them.
-        FS25_Liquid_Lime registers its own sprayType named LIQUIDLIME (see its xml/sprayTypes.xml);
-        without this mapping the PF Configurator has no way to know it should be treated as lime. -->
-        <sprayTypeMapping>
-            <sprayType name="LIQUIDLIME" group="LIME" isLiquid="true"/>
-        </sprayTypeMapping>
     </thPFConfig>
 
     <precisionFarming>

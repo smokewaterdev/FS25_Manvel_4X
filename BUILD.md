@@ -4,16 +4,31 @@ How to package and publish a new version of Manvel 4X. This is a checklist for
 future-you, not exhaustive documentation — see `.gitattributes` and
 `tools/build_release.py` themselves for the reasoning behind specific choices.
 
+## 0. One release branch, one PR
+
+All work for the next version goes on a single `release/<version>` branch
+(e.g. `release/0.8.1.0`), one commit per fix, with a single PR into `main`.
+Don't open a PR per fix — branches based on other branches turn into a
+retargeting mess the moment one of them merges. Put `Fixes #N` in the PR
+description so GitHub closes the issues on merge.
+
+Every commit adds its own entry under `CHANGELOG.md`'s `[Unreleased]`
+section as it's made, including a **Save compatibility** line.
+
 ## 1. Bump the version
 
-Edit `modDesc.xml`:
+On the release branch, edit `modDesc.xml`:
 
 ```xml
-<version>0.8.0.0</version>
+<version>0.8.1.0</version>
 ```
 
-Commit that on its own (`git commit -am "Bump version to 0.8.0.0"`) so the
-version bump is a clean, findable commit.
+and move everything under `## [Unreleased]` in `CHANGELOG.md` to a new
+`## [0.8.1.0] - YYYY-MM-DD` heading (leave the empty `[Unreleased]` heading
+and its intro paragraph in place). Commit both together
+(`git commit -am "Bump version to 0.8.1.0"`) so the bump is a clean,
+findable commit, push, then merge the PR. Steps 2–3 run from `main` after
+the merge.
 
 ## 2. Build the zip
 
@@ -83,6 +98,12 @@ git push origin v<version>          # only if you created the tag manually
 ```
 
 ## Known limits to watch
+
+- **Every GIANTS Editor save rewrites `map/map.i3d.shapes`** (same size,
+  every byte different — it's re-encoded on each save even when no
+  geometry changed) and touches the timestamps of all the terrain/density
+  files. Only the `.shapes` file and anything you actually edited show up
+  in `git status`; commit the `.shapes` resave through LFS from Windows.
 
 - **`map/map.i3d` is deliberately left out of Git LFS** (stays diffable
   text — that's how node/UserAttribute regressions get caught) but GitHub

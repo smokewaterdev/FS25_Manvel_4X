@@ -26,6 +26,7 @@
         <fruitType filename="map/foliage/spinach/spinach.xml" />
         <fruitType filename="map/foliage/grass/grass.xml" />
         <fruitType filename="map/foliage/oilseedRadish/oilseedRadish.xml" />
+        <fruitType filename="$data/foliage/meadow/meadowUS/meadowUS.xml" />
     </fruitTypes>
     <fruitTypeCategories>
         <fruitTypeCategory name="GRAINHEADER">WHEAT BARLEY OAT CANOLA SOYBEAN SORGHUM RICELONGGRAIN</fruitTypeCategory>
@@ -38,7 +39,7 @@
         <fruitTypeCategory name="PLANTER_SMALL">CARROT PARSNIP BEETROOT SPINACH</fruitTypeCategory>
         <fruitTypeCategory name="WEEDER">OILSEEDRADISH GRASS</fruitTypeCategory>
         <fruitTypeCategory name="TOPLIFTINGHARVESTER">CARROT BEETROOT PARSNIP</fruitTypeCategory>
-        <fruitTypeCategory name="MOWER">GRASS WHEAT BARLEY OAT CANOLA SOYBEAN</fruitTypeCategory>
+        <fruitTypeCategory name="MOWER">GRASS WHEAT BARLEY OAT CANOLA SOYBEAN MEADOW</fruitTypeCategory>
         <fruitTypeCategory name="COMBINE_MOWER">WHEAT BARLEY OAT CANOLA SOYBEAN</fruitTypeCategory>
     </fruitTypeCategories>
     <fruitTypeConverters>

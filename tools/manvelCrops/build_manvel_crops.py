@@ -161,6 +161,15 @@ for entry in fruit_types_tree.findall("./fruitTypes/fruitType"):
     if matching is None:
         raise ValueError(f"No Manvel crop rule for {source_filename}")
     entry.set("filename", f"map/foliage/{matching['folder']}/{matching['file']}")
+# maps_fruitTypes.xml omits MEADOW: base mapUS adds it inline in its own map.xml,
+# but Manvel's map.xml points <fruitTypes filename=...> at this file, and the game
+# then ignores inline children. Without this entry the painted meadow foliage is
+# never registered as a fruit type, so plows can't clear it and mowers can't cut it.
+fruit_types_list = fruit_types_tree.find("./fruitTypes")
+ET.SubElement(fruit_types_list, "fruitType", {"filename": "$data/foliage/meadow/meadowUS/meadowUS.xml"})
+for category in fruit_types_tree.findall("./fruitTypeCategories/fruitTypeCategory"):
+    if category.get("name") == "MOWER" and "MEADOW" not in category.text.split():
+        category.text = category.text + " MEADOW"
 save_tree(fruit_types_tree, REPO_ROOT / "map" / "config" / "fruitTypes.xml")
 
 field_states = [

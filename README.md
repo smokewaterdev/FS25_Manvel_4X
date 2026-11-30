@@ -28,26 +28,33 @@ We didn't just eyeball this stuff:
 
 You'll start with a modest home quarter and a starter fleet — nothing extravagant, just enough to get seed in the ground and start building equity, the way most real operations actually start. The Manvel Cooperative buys grain in town and the Farmers Market will take your specialty crops off your hands — neither one is a real business, we built them from scratch to give the map a proper small-town economy to sell into. Same story with the grain barge down at the river: nobody's shipping wheat by barge out of this stretch of the Red River in real life, we just thought it was a fun way to give your harvest logistics a little extra flair.
 
+## Working the ground
+
+- **Merge fields the way you would in real life.** The grass strips between neighbouring fields belong to the farmland on either side, so once you own both parcels, hook up a plow, turn on "Allow create field", and plow the strip under. Gravel roads and ditches stay public — you'll have to farm around those, same as everybody else.
+- **Lime comes in bulk or by the bag.** Loose solid lime loads straight into your spreader at the lime station down by the barge terminal; the co-op's seed & input warehouse sells it on pallets. Liquid fertilizer, herbicide, diesel and propane are all at the co-op.
+- **Room for your mod list.** The map has space for 127 kinds of material you can dump on the ground (the FS25 default is 63), so packs like Straw Harvest that add their own pellets and dried crops have somewhere to go.
+
 ## Getting it onto your farm
 
 Grab the zip from the [Releases page](https://github.com/smokewaterdev/FS25_Manvel_4X/releases) — don't clone the repo, that's the messy back-shed version with all the tools and false starts still lying around. Drop the zip straight into your `mods` folder (`Documents/My Games/FarmingSimulator2025/mods`) exactly as downloaded, no unzipping — FS25 wants it zipped up, same as every other mod on your shelf.
 
 ## You'll also need
 
-Manvel leans on seven other mods to fill out the co-op, town, and Precision Farming/RCS. Grab them all before you load up:
+Manvel leans on six other mods to fill out the co-op, town, and Precision Farming/RCS. Grab them all before you load up:
 
 - [US Mailboxes](https://www.farming-simulator.com/mod.php?mod_id=304942&title=fs2025) (ModHub)
 - [Grain Silo System](https://www.farming-simulator.com/mod.php?mod_id=335921&title=fs2025) (ModHub)
-- [Liquid Lime](https://www.farming-simulator.com/mod.php?mod_id=304579&title=fs2025) (ModHub)
 - [Liquidstorage](https://www.farming-simulator.com/mod.php?mod_id=324253&title=fs2025) (ModHub)
 - [Precision Farming](https://www.farming-simulator.com/mod.php?mod_id=318936&title=fs2025) (ModHub, free, by GIANTS Software)
 - [TR] Precision Farming Configurator (by ThundR, via his [FS25 Downloads collection](https://www.patreon.com/collection/1845723?view=condensed) on Patreon — requires a free Patreon account to view/download) - required for the map's soil map/RCS setup to work
 - [TH] Row Crop System (by ThundR, same [FS25 Downloads collection](https://www.patreon.com/collection/1845723?view=condensed)) - required for row-crop planting to actually behave like row-crop planting; without it the map's row-crop foliage data just sits there unused
 
-Enable all seven alongside Manvel before starting a new save, or the game will politely (or not so politely) let you know something's missing. Precision Farming, its Configurator, and Row Crop System only get read once at game launch, so if you add them to an already-running game, exit fully to desktop and relaunch before your save will pick them up.
+Enable all six alongside Manvel before starting a new save, or the game will politely (or not so politely) let you know something's missing. Precision Farming, its Configurator, and Row Crop System only get read once at game launch, so if you add them to an already-running game, exit fully to desktop and relaunch before your save will pick them up.
 
 > **Getting a "requires FS25_0_TRPFConfigurator.zip" (or the older `THPFConfigurator`) error even after downloading it?** This is one of the two dependencies above that *aren't* on the official ModHub, so they're the most likely to trip you up:
 > - ThundR renamed this mod in v1.2.0.5 (August 2026) from `THPFConfigurator` to **`[TR] Precision Farming Configurator`** — the file itself is now `FS25_0_TRPFConfigurator.zip`. If you have an older download, or grabbed it from a page that hasn't caught up to the rename, you may end up with the wrong filename (`FS25_0_THPFConfigurator.zip`) — that no longer matches what Manvel expects and the game will report it missing even though "something PF-Configurator-shaped" is sitting right there. Delete any old copy and make sure the current one is named **exactly** `FS25_0_TRPFConfigurator.zip`.
+
+> **What about Liquid Lime?** Manvel used to require it, and doesn't anymore. Newer versions of Liquid Lime (1.3 and up) handle Precision Farming on their own, and that collides with the [TR] Precision Farming Configurator: spray liquid lime and your log fills with `constantKey (LIME)` errors, and solid lime quits showing up as a fill option until you restart. You're welcome to run Liquid Lime anyway — just know that's the trade until the two mod authors sort it out.
 
 ## A note on AI
 

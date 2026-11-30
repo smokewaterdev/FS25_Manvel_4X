@@ -33,6 +33,76 @@ Changes since `0.8.0.3` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Fixed
+- **Meadow grass is now a real crop, so plows clear it and mowers cut it.**
+  Merging fields left the meadow strip standing on freshly plowed ground,
+  and no amount of re-plowing or cultivating removed it. Cause: the game
+  log showed `MEADOW` was never loaded as a fruit type on Manvel
+  (`Invalid fruit type 'meadow'` from Precision Farming), while other
+  maps load it fine. `map.xml` points `<fruitTypes filename=...>` at
+  `map/config/fruitTypes.xml`, and when that attribute is set the game
+  ignores inline children, so the meadow entry copied from base `mapUS`
+  (which has no filename attribute) never took effect. And
+  `fruitTypes.xml` itself is generated from the base game's
+  `maps_fruitTypes.xml`, which leaves meadow out because `mapUS` adds it
+  separately. The painted meadow rendered, but as foliage the game didn't
+  know was a crop. `MEADOW` is now in `fruitTypes.xml` (plus the `MOWER`
+  category), the dead inline block is gone from `map.xml`, and
+  `tools/manvelCrops/build_manvel_crops.py` re-adds both so a rerun keeps
+  them.
+
+  **Save compatibility:** safe — no density-map, field or farmland data
+  changes; existing saves' meadow becomes plowable/mowable on next load.
+
+- **Tippable material limit raised from 63 to 127 height types.** With a
+  typical mod list the map's 63 slots filled up before
+  `pdlc_strawHarvestPack` loaded, so Straw Harvest refused to load and
+  closed the save (`addDensityMapHeightType ... maximum number (63)`); the
+  same overflow silently dropped `OAT_DRY`, `CORN_DRY`, `HAY_PELLETS` etc.
+  from other mods. `map.xml` now sets `<densityMapHeightTypes
+  numChannels="7"/>` and `map.i3d`'s `terrainDetailHeight` layer matches
+  (14 channels, `combinedValuesChannels="0 7 0"`, `heightFirstChannel="7"`)
+  — the same values ThundR's Riverbend RCS uses. The map ships no
+  pre-placed heaps, so `densityMap_height` was regenerated empty in the
+  new layout.
+
+  **Save compatibility:** existing saves store tipped heaps in the old
+  12-channel layout; expect heaps already on the ground to be lost.
+  Everything else is unaffected.
+
+### Changed
+- **Docs.** README gains a "Working the ground" section (how to merge
+  fields, where to buy solid lime, the 127-material limit) and a note on
+  why Liquid Lime is no longer required. BUILD.md documents the
+  one-release-branch / one-PR workflow and moving `[Unreleased]` at bump
+  time. CLAUDE.md records the fruit-type, height-type and `.gdm`
+  channel-count traps hit while fixing this release.
+
+  **Save compatibility:** n/a — documentation only.
+
+### Removed
+- **Liquid Lime integration and dependency.** `FS25_Liquid_Lime` is no
+  longer required. Removed: the co-op's liquid lime buy point
+  (`assets/manvelCoop/liquidLimeBuyPoint.xml`, its `storeItems.xml` and
+  `placeables.xml` entries, and its preplaced node in `map.i3d`), the
+  `LIQUIDLIME` `<sprayTypeMapping>` in `map.xml`'s `<thPFConfig>`, and the
+  README/modDesc listings. Reason: Liquid Lime 1.3.x now does its own
+  Precision Farming lime mapping, and it collides with the [TR] PF
+  Configurator's — both temporarily swap `FillType.LIME` inside the same
+  sprayer update, the log floods with `invalid argument "constantKey"
+  (LIME)` and solid lime stops being selectable until restart (issue #2,
+  items 1 and 2). The configurator registers LIQUIDLIME on its own from
+  the spray type's `type="LIME"`, so dropping the map-side mapping alone
+  doesn't stop it (tested). Solid lime is still sold at the lime station
+  by the barge terminal and as pallets at the co-op warehouse.
+
+  **Save compatibility:** existing saves lose the co-op liquid lime tank
+  (its saved placeable entry no longer matches anything on the map).
+  Liquid lime already in vehicles needs the Liquid Lime mod to stay
+  installed; it still works as a standalone mod with its own silo, it's
+  just no longer part of the map — and running it alongside the PF
+  Configurator will still hit the conflict above.
+
 ## [0.8.0.3] - 2026-09-01
 
 ### Fixed
