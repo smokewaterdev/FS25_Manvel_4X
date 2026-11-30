@@ -1668,7 +1668,7 @@
             <TransformGroup name="point48" translation="67.1812 0 -20.7379" nodeId="431"/>
             <TransformGroup name="point49" translation="-8.60981 0 -19.8339" nodeId="432"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="433">
+          <TransformGroup name="nameIndicator" translation="64.0893 0 5.77019" nodeId="433">
             <Note name="Note" nodeId="434" text="field1&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="435"/>
@@ -1728,10 +1728,10 @@
             <TransformGroup name="point51" translation="73.7524 0 -470.453" nodeId="488"/>
             <TransformGroup name="point52" translation="76.7404 0 -470.145" nodeId="489"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="490">
+          <TransformGroup name="nameIndicator" translation="-131.553 0 -229.36" nodeId="490">
             <Note name="Note" nodeId="491" text="field2&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
-          <TransformGroup name="teleportIndicator" nodeId="492"/>
+          <TransformGroup name="teleportIndicator" translation="-1.05754 0 -29.483" nodeId="492"/>
         </TransformGroup>
         <TransformGroup name="field3" translation="271.958 0 1554.76" nodeId="493">
           <TransformGroup name="polygonPoints" nodeId="494">
@@ -1793,7 +1793,7 @@
             <TransformGroup name="point56" translation="128.766 0 -479.769" nodeId="550"/>
             <TransformGroup name="point57" translation="133.001 0 -479.364" nodeId="551"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="552">
+          <TransformGroup name="nameIndicator" translation="45.9256 0 1.27302" nodeId="552">
             <Note name="Note" nodeId="553" text="field3&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="554"/>
@@ -1841,7 +1841,7 @@
             <TransformGroup name="point39" translation="193.537 0 -281.077" nodeId="595"/>
             <TransformGroup name="point40" translation="182.827 0 -183.072" nodeId="596"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="597">
+          <TransformGroup name="nameIndicator" translation="11.271 0 -109.93" nodeId="597">
             <Note name="Note" nodeId="598" text="field5&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="599"/>
@@ -1909,7 +1909,7 @@
             <TransformGroup name="point59" translation="-132.93 0 -432.392" nodeId="660"/>
             <TransformGroup name="point60" translation="-127.145 0 -431.553" nodeId="661"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="662">
+          <TransformGroup name="nameIndicator" translation="21.9135 0 149.926" nodeId="662">
             <Note name="Note" nodeId="663" text="field6&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="664"/>
@@ -2041,7 +2041,7 @@
             <TransformGroup name="point123" translation="-228.193 0 -294.181" nodeId="789"/>
             <TransformGroup name="point124" translation="-224.752 0 -293.836" nodeId="790"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="791">
+          <TransformGroup name="nameIndicator" translation="-101.419 0 -53.0194" nodeId="791">
             <Note name="Note" nodeId="792" text="field7&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="793"/>
@@ -2078,7 +2078,7 @@
             <TransformGroup name="point28" translation="88.1321 0 63.5" nodeId="823"/>
             <TransformGroup name="point29" translation="-208.105 0 63.5" nodeId="824"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="825">
+          <TransformGroup name="nameIndicator" translation="5.62908 0 -97.1337" nodeId="825">
             <Note name="Note" nodeId="826" text="field8&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="827"/>
@@ -2249,10 +2249,10 @@
             <TransformGroup name="point162" translation="-414.22 0 -159.923" nodeId="991"/>
             <TransformGroup name="point163" translation="-402.092 0 -159.86" nodeId="992"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="993">
+          <TransformGroup name="nameIndicator" translation="-246.931 0 15.3019" nodeId="993">
             <Note name="Note" nodeId="994" text="field10&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
-          <TransformGroup name="teleportIndicator" nodeId="995"/>
+          <TransformGroup name="teleportIndicator" translation="-0.284008 0 -16.798" nodeId="995"/>
         </TransformGroup>
         <TransformGroup name="field11" translation="1584.95 0 753.349" nodeId="996">
           <TransformGroup name="polygonPoints" nodeId="997">
@@ -2421,10 +2421,10 @@
             <TransformGroup name="point163" translation="6.35258 0 -602.217" nodeId="1160"/>
             <TransformGroup name="point164" translation="10.2946 0 -601.908" nodeId="1161"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="1162">
+          <TransformGroup name="nameIndicator" translation="-163.779 0 -331.779" nodeId="1162">
             <Note name="Note" nodeId="1163" text="field11&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
-          <TransformGroup name="teleportIndicator" nodeId="1164"/>
+          <TransformGroup name="teleportIndicator" translation="-9.09494 0 90.637" nodeId="1164"/>
         </TransformGroup>
         <TransformGroup name="field12" translation="1002.25 0 492.305" nodeId="1165">
           <TransformGroup name="polygonPoints" nodeId="1166">
@@ -2514,7 +2514,7 @@
             <TransformGroup name="point84" translation="138.656 0 -331.68" nodeId="1250"/>
             <TransformGroup name="point85" translation="142.482 0 -331.388" nodeId="1251"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="1252"/>
+          <TransformGroup name="nameIndicator" translation="45.7999 0 112.687" nodeId="1252"/>
           <TransformGroup name="teleportIndicator" nodeId="1253"/>
         </TransformGroup>
         <TransformGroup name="field13" translation="546.257 0 292.549" nodeId="1254">
@@ -2655,7 +2655,7 @@
             <TransformGroup name="point134" translation="-19.9799 0 -169.847" nodeId="1389"/>
             <TransformGroup name="point135" translation="-15.2419 0 -169.708" nodeId="1390"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="1391">
+          <TransformGroup name="nameIndicator" translation="-50.8952 0 -32.1315" nodeId="1391">
             <Note name="Note" nodeId="1392" text="field13&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="1393"/>
@@ -2760,7 +2760,7 @@
             <TransformGroup name="point96" translation="234.179 0 -560.845" nodeId="1491"/>
             <TransformGroup name="point97" translation="237.086 0 -560.616" nodeId="1492"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="1493">
+          <TransformGroup name="nameIndicator" translation="80.4186 0 27.1848" nodeId="1493">
             <Note name="Note" nodeId="1494" text="field14&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="1495"/>
@@ -2943,7 +2943,7 @@
             <TransformGroup name="point174" translation="422.866 0 -210.951" nodeId="1671"/>
             <TransformGroup name="point175" translation="439.905 0 155.314" nodeId="1672"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="1673">
+          <TransformGroup name="nameIndicator" translation="18.8839 0 14.3385" nodeId="1673">
             <Note name="Note" nodeId="1674" text="field17&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="1675"/>
@@ -3107,7 +3107,7 @@
             <TransformGroup name="point155" translation="110.495 0 -350.233" nodeId="1832"/>
             <TransformGroup name="point156" translation="115.604 0 -349.826" nodeId="1833"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="1834">
+          <TransformGroup name="nameIndicator" translation="111.372 0 7.57476" nodeId="1834">
             <Note name="Note" nodeId="1835" text="field18&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="1836"/>
@@ -3195,10 +3195,10 @@
             <TransformGroup name="point79" translation="582.891 0 -982.714" nodeId="1917"/>
             <TransformGroup name="point80" translation="638.811 0 173.839" nodeId="1918"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="1919">
+          <TransformGroup name="nameIndicator" translation="349.042 0 -102.253" nodeId="1919">
             <Note name="Note" nodeId="1920" text="field19&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
-          <TransformGroup name="teleportIndicator" nodeId="1921"/>
+          <TransformGroup name="teleportIndicator" translation="4.64574 0 -6.1125" nodeId="1921"/>
         </TransformGroup>
         <TransformGroup name="field20" translation="1801.3 0 -1414" nodeId="1922">
           <TransformGroup name="polygonPoints" nodeId="1923">
@@ -3235,7 +3235,7 @@
             <TransformGroup name="point31" translation="75.2456 0 -85.2986" nodeId="1954"/>
             <TransformGroup name="point32" translation="78.3366 0 -84.9596" nodeId="1955"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="1956">
+          <TransformGroup name="nameIndicator" translation="-34.3529 0 84.269" nodeId="1956">
             <Note name="Note" nodeId="1957" text="field20&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="1958"/>
@@ -3391,7 +3391,7 @@
             <TransformGroup name="point147" translation="802.501 0 165.14" nodeId="2107"/>
             <TransformGroup name="point148" translation="777.216 0 -570.568" nodeId="2108"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2109">
+          <TransformGroup name="nameIndicator" translation="496.08 0 -128.42" nodeId="2109">
             <Note name="Note" nodeId="2110" text="field21&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2111"/>
@@ -3530,7 +3530,7 @@
             <TransformGroup name="point130" translation="-113.825 0 -170.352" nodeId="2243"/>
             <TransformGroup name="point131" translation="-107.648 0 -170.181" nodeId="2244"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2245">
+          <TransformGroup name="nameIndicator" translation="-55.0658 0 16.4475" nodeId="2245">
             <Note name="Note" nodeId="2246" text="field25&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2247"/>
@@ -3678,7 +3678,7 @@
             <TransformGroup name="point139" translation="-288.117 0 -164.93" nodeId="2388"/>
             <TransformGroup name="point140" translation="644.668 0 -164.93" nodeId="2389"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2390">
+          <TransformGroup name="nameIndicator" translation="103.479 0 65.8118" nodeId="2390">
             <Note name="Note" nodeId="2391" text="field26&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2392"/>
@@ -3699,7 +3699,7 @@
             <TransformGroup name="point12" translation="318.166 0 -317.41" nodeId="2406"/>
             <TransformGroup name="point13" translation="328.89 0 126.278" nodeId="2407"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2408">
+          <TransformGroup name="nameIndicator" translation="123.117 0 -111.899" nodeId="2408">
             <Note name="Note" nodeId="2409" text="field27&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2410"/>
@@ -3712,7 +3712,7 @@
             <TransformGroup name="point4" translation="186.359 0 -59.65" nodeId="2416"/>
             <TransformGroup name="point5" translation="201.839 0 387.471" nodeId="2417"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2418">
+          <TransformGroup name="nameIndicator" translation="5.55536 0 189.672" nodeId="2418">
             <Note name="Note" nodeId="2419" text="field28&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2420"/>
@@ -3771,7 +3771,7 @@
             <TransformGroup name="point50" translation="-564.441 0 -145.83" nodeId="2472"/>
             <TransformGroup name="point51" translation="147.416 0 -145.83" nodeId="2473"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2474">
+          <TransformGroup name="nameIndicator" translation="-330.784 0 74.5591" nodeId="2474">
             <Note name="Note" nodeId="2475" text="field29&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2476"/>
@@ -3818,7 +3818,7 @@
             <TransformGroup name="point38" translation="-53.85 0 -20.18" nodeId="2516"/>
             <TransformGroup name="point39" translation="287.912 0 -20.18" nodeId="2517"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2518">
+          <TransformGroup name="nameIndicator" translation="251.367 0 354.049" nodeId="2518">
             <Note name="Note" nodeId="2519" text="field30&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2520"/>
@@ -3841,7 +3841,7 @@
             <TransformGroup name="point14" translation="-96.7538 0 -170.66" nodeId="2536"/>
             <TransformGroup name="point15" translation="73.4758 0 -170.66" nodeId="2537"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2538">
+          <TransformGroup name="nameIndicator" translation="-9.14392 0 -78.1315" nodeId="2538">
             <Note name="Note" nodeId="2539" text="field31&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2540"/>
@@ -3856,10 +3856,10 @@
             <TransformGroup name="point6" translation="1448.6 0 -454.773" nodeId="2548"/>
             <TransformGroup name="point7" translation="1466.19 0 330.374" nodeId="2549"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2550">
-            <Note name="Note" translation="1053.58 0 0" nodeId="2551" text="field32&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
+          <TransformGroup name="nameIndicator" translation="1054.36 0 -53.4177" nodeId="2550">
+            <Note name="Note" nodeId="2551" text="field32&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
-          <TransformGroup name="teleportIndicator" nodeId="2552"/>
+          <TransformGroup name="teleportIndicator" translation="654.28 0 0" nodeId="2552"/>
         </TransformGroup>
         <TransformGroup name="field33" translation="-1081.58 0 -1696.13" nodeId="2553">
           <TransformGroup name="polygonPoints" nodeId="2554">
@@ -4010,10 +4010,10 @@
             <TransformGroup name="point145" translation="-108.514 0 -194.003" nodeId="2699"/>
             <TransformGroup name="point146" translation="-108.977 0 -199.122" nodeId="2700"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2701">
+          <TransformGroup name="nameIndicator" translation="-27.2677 0 -189.752" nodeId="2701">
             <Note name="Note" nodeId="2702" text="field33&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
-          <TransformGroup name="teleportIndicator" nodeId="2703"/>
+          <TransformGroup name="teleportIndicator" translation="-42.3039 0 -14.6213" nodeId="2703"/>
         </TransformGroup>
         <TransformGroup name="field34" translation="-1786.92 0 -121.168" nodeId="2704">
           <TransformGroup name="polygonPoints" nodeId="2705">
@@ -4023,7 +4023,7 @@
             <TransformGroup name="point4" translation="198.178 0 -397.829" nodeId="2709"/>
             <TransformGroup name="point5" translation="218.35 0 389.603" nodeId="2710"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2711">
+          <TransformGroup name="nameIndicator" translation="-9.09175 0 172.841" nodeId="2711">
             <Note name="Note" nodeId="2712" text="field34&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2713"/>
@@ -4077,7 +4077,7 @@
             <TransformGroup name="point45" translation="168.124 0 -728.725" nodeId="2760"/>
             <TransformGroup name="point46" translation="185.244 0 30.2559" nodeId="2761"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2762">
+          <TransformGroup name="nameIndicator" translation="-15.1299 0 -531.256" nodeId="2762">
             <Note name="Note" nodeId="2763" text="field35&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2764"/>
@@ -4113,10 +4113,10 @@
             <TransformGroup name="point27" translation="143.115 0 -81.1788" nodeId="2793"/>
             <TransformGroup name="point28" translation="150.132 0 -81.1699" nodeId="2794"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2795">
+          <TransformGroup name="nameIndicator" translation="-471.809 0 137.758" nodeId="2795">
             <Note name="Note" nodeId="2796" text="field36&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
-          <TransformGroup name="teleportIndicator" nodeId="2797"/>
+          <TransformGroup name="teleportIndicator" translation="0.311735 0 15.9919" nodeId="2797"/>
         </TransformGroup>
         <TransformGroup name="field37" translation="-451.752 0 -1093.23" nodeId="2798">
           <TransformGroup name="polygonPoints" nodeId="2799">
@@ -4294,7 +4294,7 @@
             <TransformGroup name="point172" translation="-719.816 0 -29.6033" nodeId="2971"/>
             <TransformGroup name="point173" translation="-720.098 0 -34.5756" nodeId="2972"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="2973">
+          <TransformGroup name="nameIndicator" translation="-512.489 0 265.766" nodeId="2973">
             <Note name="Note" nodeId="2974" text="field37&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="2975"/>
@@ -4462,7 +4462,7 @@
             <TransformGroup name="point159" translation="-103.235 0 -317.832" nodeId="3136"/>
             <TransformGroup name="point160" translation="-99.7012 0 -317.094" nodeId="3137"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="3138">
+          <TransformGroup name="nameIndicator" translation="-237.614 0 56.9124" nodeId="3138">
             <Note name="Note" nodeId="3139" text="field38&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="3140"/>
@@ -4669,7 +4669,7 @@
             <TransformGroup name="point198" translation="-47.6624 0 -343.92" nodeId="3340"/>
             <TransformGroup name="point199" translation="-44.7904 0 -343.777" nodeId="3341"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="3342">
+          <TransformGroup name="nameIndicator" translation="160.763 0 17.5539" nodeId="3342">
             <Note name="Note" nodeId="3343" text="field39&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="3344"/>
@@ -4823,7 +4823,7 @@
             <TransformGroup name="point145" translation="249.79 0 -488.955" nodeId="3491"/>
             <TransformGroup name="point146" translation="362.418 0 -179.235" nodeId="3492"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="3493">
+          <TransformGroup name="nameIndicator" translation="114.777 0 -117.156" nodeId="3493">
             <Note name="Note" nodeId="3494" text="field40&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="3495"/>
@@ -4837,7 +4837,7 @@
             <TransformGroup name="point5" translation="414.402 0 -228.035" nodeId="3502"/>
             <TransformGroup name="point6" translation="422.751 0 133.492" nodeId="3503"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="3504">
+          <TransformGroup name="nameIndicator" translation="222.211 0 -42.1072" nodeId="3504">
             <Note name="Note" nodeId="3505" text="field41&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="3506"/>
@@ -4875,10 +4875,10 @@
             <TransformGroup name="point29" translation="78.0186 0 -599" nodeId="3537"/>
             <TransformGroup name="point30" translation="91.7216 0 -68.3168" nodeId="3538"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="3539">
+          <TransformGroup name="nameIndicator" translation="-163.337 0 -228.175" nodeId="3539">
             <Note name="Note" nodeId="3540" text="field42&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
-          <TransformGroup name="teleportIndicator" nodeId="3541"/>
+          <TransformGroup name="teleportIndicator" translation="-8.14311 0 0.209004" nodeId="3541"/>
         </TransformGroup>
         <TransformGroup name="field44" translation="-2064.89 0 1645.14" nodeId="3542">
           <TransformGroup name="polygonPoints" nodeId="3543">
@@ -4906,10 +4906,10 @@
             <TransformGroup name="point22" translation="386.406 0 -549.009" nodeId="3565"/>
             <TransformGroup name="point23" translation="405.524 0 231.436" nodeId="3566"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="3567">
+          <TransformGroup name="nameIndicator" translation="223.713 0 30.458" nodeId="3567">
             <Note name="Note" nodeId="3568" text="field44&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
-          <TransformGroup name="teleportIndicator" nodeId="3569"/>
+          <TransformGroup name="teleportIndicator" translation="49.89 0 2.27374e-13" nodeId="3569"/>
         </TransformGroup>
         <TransformGroup name="field45" translation="-568.607 0 462.254" nodeId="3570">
           <TransformGroup name="polygonPoints" nodeId="3571">
@@ -5056,7 +5056,7 @@
             <TransformGroup name="point141" translation="-567.173 0 -159.954" nodeId="3712"/>
             <TransformGroup name="point142" translation="-567.243 0 -164.732" nodeId="3713"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="3714">
+          <TransformGroup name="nameIndicator" translation="73.0973 0 219.832" nodeId="3714">
             <Note name="Note" nodeId="3715" text="field45&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="3716"/>
@@ -5211,7 +5211,7 @@
             <TransformGroup name="point146" translation="56.0638 0 96.3803" nodeId="3864"/>
             <TransformGroup name="point147" translation="55.1002 0 91.3196" nodeId="3865"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="3866">
+          <TransformGroup name="nameIndicator" translation="-97.492 0 -88.951" nodeId="3866">
             <Note name="Note" nodeId="3867" text="field46&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="3868"/>
@@ -5321,7 +5321,7 @@
             <TransformGroup name="point101" translation="-78.0338 0 -640.181" nodeId="3971"/>
             <TransformGroup name="point102" translation="-77.6489 0 -644.551" nodeId="3972"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="3973">
+          <TransformGroup name="nameIndicator" translation="126.841 0 -369.988" nodeId="3973">
             <Note name="Note" nodeId="3974" text="field49&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="3975"/>
@@ -5334,7 +5334,7 @@
             <TransformGroup name="point4" translation="207.748 0 -388.135" nodeId="3981"/>
             <TransformGroup name="point5" translation="219.494 0 386.013" nodeId="3982"/>
           </TransformGroup>
-          <TransformGroup name="nameIndicator" nodeId="3983">
+          <TransformGroup name="nameIndicator" translation="-2.74655 0 -158.532" nodeId="3983">
             <Note name="Note" nodeId="3984" text="field50&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
           </TransformGroup>
           <TransformGroup name="teleportIndicator" nodeId="3985"/>

@@ -33,6 +33,20 @@ Changes since `0.8.1.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Fixed
+- **Field numbers sit inside their fields, and every field teleport lands
+  on the field.** maps4fs left each field's `nameIndicator` and
+  `teleportIndicator` at the field origin, which is the first vertex of
+  its outline, so map labels sat on field corners and 12 of 40 landed
+  outside their field. `field32`'s label and teleport were 651 m off the
+  west edge of the map (reported in #1 as "Field ID 10 is entirely off the
+  map"). Labels now sit at each field's most interior point; the 9
+  teleports that were outside their field moved 3 m inside it. New
+  `tools/fieldLabels/fix_field_labels.py` does this and can be re-run
+  after adding or regenerating fields.
+
+  **Save compatibility:** safe — label/teleport positions only.
+
 ## [0.8.1.0] - 2026-11-30
 
 ### Fixed
