@@ -40,7 +40,9 @@ this section's contents under a new version heading (and bump
   the dealership, the barge, the Farmers Market and the co-op. It's the
   hand-built network from August, which no release actually shipped (it
   was excluded from the zip, then dropped from the repo). It has none of
-  the map-spanning links reported in #1.
+  the map-spanning links reported in #1, which come from AutoDrive's own
+  generated network. The README tells players to answer No when
+  AutoDrive offers to generate one on a new save.
 
   **Save compatibility:** safe. AutoDrive only loads it into saves that
   have no AutoDrive network yet.
