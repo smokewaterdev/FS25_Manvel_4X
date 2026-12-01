@@ -29,9 +29,74 @@ on the new version or needs a fresh start. Don't assume — call it out.
 
 ## [Unreleased]
 
-Changes since `0.8.1.0` that haven't shipped in a tagged release yet. Move
+Changes since `0.8.2.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
+
+## [0.8.2.0] - 2026-12-01
+
+### Added
+- **AutoDrive network ships with the map.** `AutoDrive_init_config.xml` in
+  the mod root, which AutoDrive loads into any new save: 3,897 waypoints
+  and 17 markers covering the starting farm and its fields (F21, F25, F32),
+  the dealership, the barge, the Farmers Market and the co-op. It's the
+  hand-built network from August, which no release actually shipped (it
+  was excluded from the zip, then dropped from the repo). It has none of
+  the map-spanning links reported in #1, which come from AutoDrive's own
+  generated network. The README tells players to answer No when
+  AutoDrive offers to generate one on a new save.
+
+  **Save compatibility:** safe. AutoDrive only loads it into saves that
+  have no AutoDrive network yet.
+
+### Changed
+- **Precision Farming, [TR] PF Configurator and [TH] Row Crop System are
+  now optional.** They're no longer `<dependency>` entries in
+  `modDesc.xml`; the README and mod description list them as recommended.
+  Tested both ways on 2026-12-01: with all three off the map loads and
+  plays as a regular FS25 map, and the game quietly skips the soil-map,
+  `thPFConfig` and row-crop data. With them on, the Configurator still
+  loads Manvel's own soil map. Asked for in #1, for lower-end PCs.
+
+  **Save compatibility:** safe. A save started with the mods should keep
+  running with them; switching them on or off mid-save is untested.
+
+- **Farmland (property) boundaries redrawn from hand-drawn parcels.** The
+  farmland layer is now built from `manvel_parcels.osm`, parcels drawn in
+  JOSM, placed into game coordinates with the same rotation maps4fs used
+  (`tools/farmlandParcels/`). Parcels run out to the map edges, every field
+  sits wholly inside its own farmland, and farmland no longer spills across
+  public roads (36 and 43 deliberately span a private drive). The vehicle
+  dealer, Farmers Market and barge terminal are unowned public land; the
+  co-op (64) is hidden from the farmland screen; the BGA (52) stays
+  buyable. Farmlands 66, 67 and 70 are gone; new meadow farmlands 72, 73
+  and 74 line the east edge. Prices regenerated from soil data.
+
+  **Save compatibility:** not fully safe. Owned farmlands keep their id
+  but their boundaries move, and anything owned in 66, 67 or 70 is lost.
+  Start a new save, or re-check owned land after loading an old one.
+
+### Fixed
+- **Release download is named `FS25_Manvel_4X.zip`.** Releases used to
+  attach the version-tagged build (`FS25_Manvel_4X_0.8.0.3.zip`). FS25 only
+  accepts mod zip names made of letters, digits and underscores, so players
+  had to rename it before the map would work (reported in #1). `BUILD.md` now uploads the unversioned zip;
+  the README tells holders of older downloads to rename theirs.
+
+  **Save compatibility:** safe — packaging only.
+
+- **Field numbers sit inside their fields, and every field teleport lands
+  on the field.** maps4fs left each field's `nameIndicator` and
+  `teleportIndicator` at the field origin, which is the first vertex of
+  its outline, so map labels sat on field corners and 12 of 40 landed
+  outside their field. `field32`'s label and teleport were 651 m off the
+  west edge of the map (reported in #1 as "Field ID 10 is entirely off the
+  map"). Labels now sit at each field's most interior point; the 9
+  teleports that were outside their field moved 3 m inside it. New
+  `tools/fieldLabels/fix_field_labels.py` does this and can be re-run
+  after adding or regenerating fields.
+
+  **Save compatibility:** safe — label/teleport positions only.
 
 ## [0.8.1.0] - 2026-11-30
 

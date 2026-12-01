@@ -24,6 +24,8 @@ tools/traffic/manvel_traffic_import.i3d
 tools/traffic/csvsplines_terrain_snap.i3d
 tools/traffic/parked_cars.i3d
 AutoDrive*.xml
+# ...except the network shipped with the map (AutoDrive loads it into new saves)
+!AutoDrive_init_config.xml
 
 # Release build output (tools/build_release.py)
 /releases/

@@ -39,8 +39,8 @@ EXCLUDE_FILES = {
     ".gitignore",
     ".gitattributes",
     "manvel.osm",  # dev source for the map layout, not needed at runtime
-    "AutoDrive_init_config.xml",  # local AutoDrive test state, not part of the mod
-    "AutoDriveUsersData.xml",
+    "manvel_parcels.osm",  # farmland parcel source (tools/farmlandParcels), not needed at runtime
+    "AutoDriveUsersData.xml",  # local AutoDrive user settings, not part of the mod
     # Density-map preview PNGs: GE keeps these as the paintable source next to
     # each runtime .gdm binary (referenced only in map.i3d's <Files> table,
     # never in map.xml). The game reads the .gdm directly at runtime, so these

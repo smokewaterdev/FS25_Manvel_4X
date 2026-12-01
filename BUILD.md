@@ -40,12 +40,23 @@ Writes `releases/FS25_Manvel_4X.zip` and a version-tagged copy,
 `releases/FS25_Manvel_4X_<version>.zip`, both read from `modDesc.xml`. The
 `releases/` folder is gitignored — it's build output, never commit it.
 
+**Upload `FS25_Manvel_4X.zip`, never the version-tagged copy.** FS25 takes a
+mod's name from its zip filename, and only accepts names made of letters,
+digits and underscores — the dots in `FS25_Manvel_4X_0.8.0.3.zip` make the
+game skip it. The name is also what savegames record, so it has to stay
+`FS25_Manvel_4X` from release to release. Players had to rename the download
+before the map would work (reported in #1). The versioned copy is
+only for keeping your own archive of past builds; it never goes to players.
+
 What's excluded and why (edit `EXCLUDE_DIRS` / `EXCLUDE_FILES` /
 `EXCLUDE_PATTERNS` at the top of the script if this needs to change):
 
 - `.git/`, `tools/` — dev-only, not needed to play the map
 - `map/CSVdata3/` — traffic pipeline source, already baked into `map.i3d`
-- `manvel.osm`, both `AutoDrive*.xml` files — dev/local state, not part of the mod
+- `manvel.osm`, `manvel_parcels.osm`, `AutoDriveUsersData.xml` — dev/local state, not part of the mod
+
+`AutoDrive_init_config.xml` **is** included: it's the AutoDrive network
+that ships with the map, and AutoDrive loads it into every new save.
 - the six `densityMap_*.png` files in `map/data/` — GE's own paint-source
   companions to the `.gdm` binaries it ships next to; referenced only in
   `map.i3d`'s `<Files>` table, never in `map.xml`, so the game never loads
@@ -74,13 +85,14 @@ step needed first.
 
 **Web UI:** repo page → Releases → "Draft a new release" → type a new tag
 matching the version (e.g. `v0.8.0.0`) → drag
-`releases/FS25_Manvel_4X_<version>.zip` into the assets box → write release
-notes → Publish.
+`releases/FS25_Manvel_4X.zip` (the unversioned one) into the assets box →
+write release notes → Publish. The version lives in the tag and the release
+title, not in the filename.
 
 **`gh` CLI**, if set up on Windows:
 
 ```
-gh release create v<version> releases/FS25_Manvel_4X_<version>.zip \
+gh release create v<version> releases/FS25_Manvel_4X.zip \
   --title "v<version>" --notes "..."
 ```
 
