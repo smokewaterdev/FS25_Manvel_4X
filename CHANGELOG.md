@@ -33,6 +33,22 @@ Changes since `0.8.1.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Changed
+- **Farmland (property) boundaries redrawn from hand-drawn parcels.** The
+  farmland layer is now built from `manvel_parcels.osm`, parcels drawn in
+  JOSM, placed into game coordinates with the same rotation maps4fs used
+  (`tools/farmlandParcels/`). Parcels run out to the map edges, every field
+  sits wholly inside its own farmland, and farmland no longer spills across
+  public roads (36 and 43 deliberately span a private drive). The vehicle
+  dealer, Farmers Market and barge terminal are unowned public land; the
+  co-op (64) is hidden from the farmland screen; the BGA (52) stays
+  buyable. Farmlands 66, 67 and 70 are gone; new meadow farmlands 72, 73
+  and 74 line the east edge. Prices regenerated from soil data.
+
+  **Save compatibility:** not fully safe. Owned farmlands keep their id
+  but their boundaries move, and anything owned in 66, 67 or 70 is lost.
+  Start a new save, or re-check owned land after loading an old one.
+
 ### Fixed
 - **Field numbers sit inside their fields, and every field teleport lands
   on the field.** maps4fs left each field's `nameIndicator` and

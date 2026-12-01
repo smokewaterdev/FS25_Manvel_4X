@@ -39,6 +39,7 @@ EXCLUDE_FILES = {
     ".gitignore",
     ".gitattributes",
     "manvel.osm",  # dev source for the map layout, not needed at runtime
+    "manvel_parcels.osm",  # farmland parcel source (tools/farmlandParcels), not needed at runtime
     "AutoDrive_init_config.xml",  # local AutoDrive test state, not part of the mod
     "AutoDriveUsersData.xml",
     # Density-map preview PNGs: GE keeps these as the paintable source next to
