@@ -53,7 +53,10 @@ What's excluded and why (edit `EXCLUDE_DIRS` / `EXCLUDE_FILES` /
 
 - `.git/`, `tools/` — dev-only, not needed to play the map
 - `map/CSVdata3/` — traffic pipeline source, already baked into `map.i3d`
-- `manvel.osm`, both `AutoDrive*.xml` files — dev/local state, not part of the mod
+- `manvel.osm`, `manvel_parcels.osm`, `AutoDriveUsersData.xml` — dev/local state, not part of the mod
+
+`AutoDrive_init_config.xml` **is** included: it's the AutoDrive network
+that ships with the map, and AutoDrive loads it into every new save.
 - the six `densityMap_*.png` files in `map/data/` — GE's own paint-source
   companions to the `.gdm` binaries it ships next to; referenced only in
   `map.i3d`'s `<Files>` table, never in `map.xml`, so the game never loads

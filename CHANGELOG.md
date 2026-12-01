@@ -33,6 +33,18 @@ Changes since `0.8.1.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Added
+- **AutoDrive network ships with the map.** `AutoDrive_init_config.xml` in
+  the mod root, which AutoDrive loads into any new save: 3,897 waypoints
+  and 17 markers covering the starting farm and its fields (F21, F25, F32),
+  the dealership, the barge, the Farmers Market and the co-op. It's the
+  hand-built network from August, which no release actually shipped (it
+  was excluded from the zip, then dropped from the repo). It has none of
+  the map-spanning links reported in #1.
+
+  **Save compatibility:** safe. AutoDrive only loads it into saves that
+  have no AutoDrive network yet.
+
 ### Changed
 - **Precision Farming, [TR] PF Configurator and [TH] Row Crop System are
   now optional.** They're no longer `<dependency>` entries in
