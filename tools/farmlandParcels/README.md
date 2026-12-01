@@ -16,9 +16,11 @@ it reports the problem and leaves the fix to you, in JOSM.
    copy an existing `<farmland .../>` line for each one, then reprice:
    `python tools/farmlandPricing/build_farmland_prices.py`.
    That tool only updates lines that already exist.
-4. Open `map/map.i3d` in GIANTS Editor and save, then close GE. The save
-   rebuilds `infoLayer_farmlands.grle` from the PNG, and that `.grle` is what
-   the game reads. GE also rewrites the terrain caches, so commit those too.
+4. Delete `map/data/infoLayer_farmlands.grle` (it's in git), then open
+   `map/map.i3d` in GIANTS Editor, save and close GE. The game reads the
+   `.grle`, not the PNG, and GE only builds it from the PNG when the `.grle`
+   is missing. If one is there, GE loads it and saves it back unchanged, so
+   the new layer never reaches the game.
 5. Check in game, then commit `manvel_parcels.osm`, the PNG and `.grle`,
    `farmlands.xml`, `map.i3d` and the caches.
 

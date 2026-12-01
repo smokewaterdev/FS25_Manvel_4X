@@ -34,6 +34,17 @@ this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
 ### Changed
+- **Precision Farming, [TR] PF Configurator and [TH] Row Crop System are
+  now optional.** They're no longer `<dependency>` entries in
+  `modDesc.xml`; the README and mod description list them as recommended.
+  Tested both ways on 2026-12-01: with all three off the map loads and
+  plays as a regular FS25 map, and the game quietly skips the soil-map,
+  `thPFConfig` and row-crop data. With them on, the Configurator still
+  loads Manvel's own soil map. Asked for in #1, for lower-end PCs.
+
+  **Save compatibility:** safe. A save started with the mods should keep
+  running with them; switching them on or off mid-save is untested.
+
 - **Farmland (property) boundaries redrawn from hand-drawn parcels.** The
   farmland layer is now built from `manvel_parcels.osm`, parcels drawn in
   JOSM, placed into game coordinates with the same rotation maps4fs used
@@ -50,6 +61,14 @@ this section's contents under a new version heading (and bump
   Start a new save, or re-check owned land after loading an old one.
 
 ### Fixed
+- **Release download is named `FS25_Manvel_4X.zip`.** Releases used to
+  attach the version-tagged build (`FS25_Manvel_4X_0.8.0.3.zip`). FS25 only
+  accepts mod zip names made of letters, digits and underscores, so players
+  had to rename it before the map would work (reported in #1). `BUILD.md` now uploads the unversioned zip;
+  the README tells holders of older downloads to rename theirs.
+
+  **Save compatibility:** safe — packaging only.
+
 - **Field numbers sit inside their fields, and every field teleport lands
   on the field.** maps4fs left each field's `nameIndicator` and
   `teleportIndicator` at the field origin, which is the first vertex of

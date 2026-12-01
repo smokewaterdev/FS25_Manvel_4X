@@ -64,13 +64,16 @@ def main():
         vals, cnt = np.unique(v, return_counts=True)
         own = vals[cnt.argmax()]
         if own == fc.UNOWNED:
-            field_rep.append(f"{name}: mostly unowned")
+            field_rep.append(f"{name} in map.i3d: mostly unowned")
             continue
         other = [(int(a), int(c)) for a, c in zip(vals, cnt) if a != own and c >= 5]
         if other:
+            # in game a field is numbered by the farmland it sits on
+            ys, xs = np.nonzero((F == i) & (L != own))
             where = ", ".join(f"{c} m2 ({100 * c / v.size:.1f}%) in "
                               + ("unowned land" if a == fc.UNOWNED else f"farmland {a}") for a, c in other)
-            field_rep.append(f"{name} (farmland {own}): {where}")
+            field_rep.append(f"field {own} ({name} in map.i3d): {where}; "
+                             f"in-game position x {xs.min()}-{xs.max()}, z {ys.min()}-{ys.max()}")
 
     roads = json.loads((fc.PDA_SRC / "ingame_roads.json").read_text())
     im = Image.new("L", (fc.N, fc.N))
