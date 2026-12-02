@@ -1,48 +1,86 @@
 ---
 title: Home
-layout: home
+layout: landing
 nav_order: 1
-description: "Manvel 4X — a Red River Valley farm map for Farming Simulator 25."
 permalink: /
+description: "Manvel 4X — a Red River Valley farm map for Farming Simulator 25."
+
+hero: /assets/images/preview.jpg
+coords: "Grand Forks County, ND · 48.094° N, 97.111° W"
+headline: "Manvel, ND"
+lede: "A Red River Valley farm map for Farming Simulator 25. Flat black dirt, real soil under it, land priced off real county auctions, and a crop calendar a Grand Forks County farmer would recognize."
+
+facts:
+  - value: "4096 m"
+    label: "square map, about 6.5 square miles"
+  - value: "40"
+    label: "fields to buy, merge and work"
+  - value: "9"
+    label: "regional crops on the contract board"
+  - value: "$6,500"
+    label: "an acre for normal ground, priced off 2026 sales"
+
+iron:
+  title: "Big equipment, big fields"
+  paras:
+    - "Manvel started with one question: is there a US map where running a NEXAT actually makes sense? On most maps the fields are too small and too chopped up for wide-span machines, or for a big four-wheel drive pulling a 60-foot planter. Red River Valley ground isn't like that, and neither is this map."
+    - "NEXAT isn't required, and nothing on the map assumes it. Bring whatever big iron you run: articulated four-wheel drives, wide planters and drills, long booms, big draper headers. Or start with the starter fleet and grow into it."
+  points:
+    - value: "~210 ac"
+      label: "the biggest field"
+    - value: "15"
+      label: "fields over 80 acres"
+    - value: "~3,000 ac"
+      label: "of cropland on the mile grid"
+    - value: "Merge"
+      label: "neighboring fields once you own both"
+
+ground:
+  title: "The ground is real"
+  intro: "The map covers the farmland just northeast of Manvel, with the Red River and the Minnesota line running through the middle. We started from real data wherever it existed."
+  points:
+    - title: "USDA soil survey under every field"
+      text: "With Precision Farming, wet river-bottom clay and good levee ground yield differently, because they do."
+    - title: "Land priced from its own soil"
+      text: "Every parcel's price comes from the soil it covers, anchored to real Grand Forks County auction results."
+    - title: "A Red River Valley calendar"
+      text: "Spring wheat, barley, canola, soybeans, corn, beets, potatoes and sunflowers, on the months they're actually planted and cut here."
+  image: /assets/images/overview.jpg
+  alt: "The in-game overview map of Manvel: fields on a mile grid, the Red River winding north through the middle"
+  caption: "The in-game map. North is up; the river is the state line."
+
+paths:
+  - title: "Playing Manvel"
+    url: /play/
+    text: "Get it running and get through your first season."
+    links:
+      - { title: "Install", url: /play/install/ }
+      - { title: "Around the map", url: /play/map/ }
+      - { title: "Starting farm", url: /play/starting-farm/ }
+      - { title: "Crops and calendar", url: /play/crops/ }
+  - title: "Dev journal"
+    url: /journal/
+    text: "How it was built, and what broke on the way."
+    links:
+      - { title: "Soil map and land prices", url: /journal/soil-and-land/ }
+      - { title: "Traffic network", url: /journal/traffic/ }
+      - { title: "The biogas plant that wouldn't sell", url: /journal/biogas/ }
+      - { title: "The 15-minute load", url: /journal/load-times/ }
+  - title: "Modding notes"
+    url: /modding/
+    text: "For map makers: the traps, and the scripts that avoid them."
+    links:
+      - { title: "GIANTS gotchas", url: /modding/gotchas/ }
+      - { title: "The tools folder", url: /modding/tools/ }
 ---
 
-# Manvel, ND
-{: .fs-9 }
+## It's a sandbox
 
-A Red River Valley farm map for Farming Simulator 25. Flat black dirt, real soil under it, land priced off real county auctions, and a crop calendar a Grand Forks County farmer would recognize.
-{: .fs-6 .fw-300 }
-
-[Download the latest release](https://github.com/smokewaterdev/FS25_Manvel_4X/releases/latest/download/FS25_Manvel_4X.zip){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[How to install]({{ site.baseurl }}/play/install/){: .btn .fs-5 .mb-4 .mb-md-0 }
-
-![Combine and grain cart in a Manvel field at sunset]({{ site.baseurl }}/assets/images/preview.jpg)
-
----
-
-## What this is
-
-Manvel 4X is a 4096 m (4X) map of the farmland just northeast of the real town of Manvel, North Dakota, with the Red River and the Minnesota line running through the middle. It's built for players who want the Upper Midwest to *play* like the Upper Midwest:
-
-- **The soil map is real.** Precision Farming zones come from USDA soil survey data for this exact ground, so wet river-bottom clay and good levee ground don't yield the same.
-- **Land prices aren't guesses.** Every parcel is priced from its own soil mix, anchored to real 2026 Grand Forks County sales.
-- **The calendar is regional.** Spring wheat, barley, canola, soybeans, corn, sugar beets, potatoes and sunflowers on Red River Valley timing.
-- **Row crops grow in rows**, if you run ThundR's Row Crop System.
-
-It's a sandbox. You start with a working grain farm, and everything past that is yours to build.
-
-## Where to start
-
-| If you want to... | Go to |
-|---|---|
-| Get the map running | [Install]({{ site.baseurl }}/play/install/) |
-| Know what's where before your first season | [Around the map]({{ site.baseurl }}/play/map/) |
-| Plan your first year | [Starting farm]({{ site.baseurl }}/play/starting-farm/) and [Crops and calendar]({{ site.baseurl }}/play/crops/) |
-| See how the map was built | [Dev journal]({{ site.baseurl }}/journal/) |
-| Build your own map without repeating our mistakes | [Modding notes]({{ site.baseurl }}/modding/) |
+You start with a working grain farm: a yard, three fields, wheat ready to cut and beans coming on. Everything past that is yours. Several homestead sites sit empty on purpose, waiting for whatever operation you want to build.
 
 ## Found a problem?
 
-Report it on [GitHub Issues](https://github.com/smokewaterdev/FS25_Manvel_4X/issues). A copy of your `log.txt` (in `Documents/My Games/FarmingSimulator2025/`) is the most useful thing you can attach. What's changed in each version is in the [changelog](https://github.com/smokewaterdev/FS25_Manvel_4X/blob/main/CHANGELOG.md).
+Report it on [GitHub Issues](https://github.com/smokewaterdev/FS25_Manvel_4X/issues). A copy of your `log.txt` (in `Documents/My Games/FarmingSimulator2025/`) is the most useful thing you can attach. What changed in each version is in the [changelog](https://github.com/smokewaterdev/FS25_Manvel_4X/blob/main/CHANGELOG.md).
 
 ## A note on AI
 

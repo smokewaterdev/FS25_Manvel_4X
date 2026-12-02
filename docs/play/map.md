@@ -18,6 +18,12 @@ This is the bed of glacial Lake Agassiz: dead flat, fine-textured, very producti
 
 Gravel section roads run on the mile grid, fields are big, and the timber is mostly along the river and in shelterbelts around farmyards. Every tree on the map stands in for a species that grows here: American elm, boxelder, bur oak, cottonwood, green ash and basswood.
 
+## Room for big equipment
+
+Manvel exists because we wanted a US map where wide-span machines like NEXAT make sense. Fields sit on the mile grid and are big by FS standards: the largest is about 210 acres, half of them are over 70, and fifteen are over 80. Own two neighbors and you can [merge them]({{ site.baseurl }}/play/working-the-ground/#merging-fields) into one.
+
+NEXAT isn't required and nothing on the map depends on it. Big four-wheel drives, wide planters and drills, long booms and wide headers all have room to work.
+
 ## Where to sell and buy
 
 There are four public sites. They're invented businesses, deliberately given different jobs so each one is worth the drive.

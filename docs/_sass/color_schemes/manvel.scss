@@ -1,8 +1,17 @@
-// Manvel color scheme: black dirt, ripe wheat, Red River blue.
+// Manvel color scheme, taken from the in-game overview map:
+// black dirt, field brown, ripe wheat, Red River blue.
 @import "./color_schemes/light";
 
-$link-color: #7a4a1c;
-$btn-primary-color: #6b4a1f;
-$sidebar-color: #f6f2ea;
-$body-heading-color: #2b2419;
-$nav-child-link-color: #5a4a36;
+// Palette variables live in custom/setup.scss.
+
+$body-font-family: "Barlow", system-ui, -apple-system, "Segoe UI", roboto, sans-serif;
+$body-text-color: #2a241d;
+$body-heading-color: #1f1812;
+$link-color: $river;
+$nav-child-link-color: #e8dfd0;
+$sidebar-color: $soil;
+$btn-primary-color: $field;
+$feedback-color: $soil-2;
+$table-background-color: #ffffff;
+$code-background-color: #f6f2ea;
+$border-color: #e4dccd;
