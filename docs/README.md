@@ -12,6 +12,14 @@ mod: `tools/build_release.py` excludes `docs/` from the release zip.
 - Pages setting: **Settings → Pages → Deploy from a branch → `main` / `/docs`**.
   The site rebuilds a minute or two after anything under `docs/` lands on
   `main`, so site changes ship with the release PR like everything else.
+- The look: colors in `_sass/custom/setup.scss` (taken from the in-game
+  overview map), theme variables in `_sass/color_schemes/manvel.scss`, all
+  other styling in `_sass/custom/custom.scss`, fonts (Barlow, from Google
+  Fonts) in `_includes/head_custom.html`.
+- The home page uses its own layout, `_layouts/landing.html`. Its hero,
+  numbers, "ground is real" points and section links are front matter in
+  `index.md`; the Markdown below the front matter becomes the notes at the
+  bottom.
 - Navigation comes from each page's front matter (`title`, `parent`,
   `nav_order`). Section landing pages carry `has_children: true`.
 

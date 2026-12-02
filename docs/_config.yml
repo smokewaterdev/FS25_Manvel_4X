@@ -32,7 +32,7 @@ gh_edit_link_text: "Edit this page on GitHub"
 gh_edit_repository: https://github.com/smokewaterdev/FS25_Manvel_4X
 gh_edit_branch: main
 gh_edit_source: docs
-gh_edit_view_mode: tree
+gh_edit_view_mode: edit
 
 callouts:
   note:
@@ -48,6 +48,24 @@ callouts:
 footer_content: >-
   Manvel 4X is made by Smokewater. Farming Simulator is a trademark of GIANTS
   Software; this site isn't affiliated with or endorsed by GIANTS.
+
+# Every page uses the theme's default layout unless it names another
+# (index.md uses layout: landing).
+# Scoped to the content folders on purpose: a site-wide default would also
+# wrap the theme's generated CSS files in the page layout and break them.
+defaults:
+  - scope:
+      path: "play"
+    values:
+      layout: default
+  - scope:
+      path: "journal"
+    values:
+      layout: default
+  - scope:
+      path: "modding"
+    values:
+      layout: default
 
 # Dev-only helper files that shouldn't be published.
 exclude:

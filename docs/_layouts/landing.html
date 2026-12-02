@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+{% include head.html %}
+<body class="mv">
+  {%- assign base = site.baseurl -%}
+  <header class="mv-top">
+    <div class="wrap">
+      <a class="mark" href="{{ '/' | relative_url }}">Manvel 4X</a>
+      <nav aria-label="Site">
+        <a href="{{ '/play/' | relative_url }}">Playing</a>
+        <a href="{{ '/journal/' | relative_url }}">Dev journal</a>
+        <a href="{{ '/modding/' | relative_url }}">Modding notes</a>
+        <a href="https://github.com/smokewaterdev/FS25_Manvel_4X">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="mv-hero" style="background-image:url('{{ page.hero | relative_url }}')">
+    <div class="wrap">
+      <p class="coords">{{ page.coords }}</p>
+      <h1>{{ page.headline }}</h1>
+      <p class="lede">{{ page.lede }}</p>
+      <div class="mv-actions">
+        <a class="primary" href="https://github.com/smokewaterdev/FS25_Manvel_4X/releases/latest/download/FS25_Manvel_4X.zip">Download the map</a>
+        <a class="ghost" href="{{ '/play/install/' | relative_url }}">How to install</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mv-facts" aria-label="The map in numbers">
+    <div class="wrap">
+      <ul>
+        {%- for f in page.facts %}
+        <li><b>{{ f.value }}</b><span>{{ f.label }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="mv-iron">
+    <div class="wrap">
+      <h2>{{ page.iron.title }}</h2>
+      <div class="body">
+        {%- for p in page.iron.paras %}
+        <p>{{ p }}</p>
+        {%- endfor %}
+      </div>
+      <ul>
+        {%- for f in page.iron.points %}
+        <li><b>{{ f.value }}</b><span>{{ f.label }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="mv-ground">
+    <div class="wrap">
+      <div>
+        <h2>{{ page.ground.title }}</h2>
+        <p>{{ page.ground.intro }}</p>
+        <ul>
+          {%- for p in page.ground.points %}
+          <li><b>{{ p.title }}</b>{{ p.text }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <figure>
+        <img src="{{ page.ground.image | relative_url }}" alt="{{ page.ground.alt }}" width="1600" height="1600" loading="lazy">
+        <figcaption>{{ page.ground.caption }}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="mv-paths">
+    <div class="wrap">
+      <h2>Find your way around</h2>
+      <div class="cols">
+        {%- for s in page.paths %}
+        <div class="col">
+          <h3><a href="{{ s.url | relative_url }}">{{ s.title }}</a></h3>
+          <p>{{ s.text }}</p>
+          <div class="links">
+            {%- for l in s.links %}
+            <a href="{{ l.url | relative_url }}">{{ l.title }}</a>
+            {%- endfor %}
+          </div>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="mv-notes">
+    <div class="wrap">
+      {{ content }}
+    </div>
+  </section>
+
+  <footer class="mv-foot">
+    <div class="wrap">
+      <span>{{ site.footer_content }}</span>
+      <span><a href="https://github.com/smokewaterdev/FS25_Manvel_4X/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/smokewaterdev/FS25_Manvel_4X/issues">Report a problem</a></span>
+    </div>
+  </footer>
+</body>
+</html>

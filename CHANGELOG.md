@@ -45,6 +45,11 @@ this section's contents under a new version heading (and bump
   `.gitattributes` keeps `docs/` out of LFS, because Pages doesn't fetch
   LFS objects and would serve images as pointer files.
 
+  The site has its own look: colors taken from the in-game overview map,
+  Barlow / Barlow Condensed type, and a landing page (`_layouts/landing.html`,
+  content in `index.md` front matter) with a "Big equipment, big fields"
+  section on why the map exists.
+
   **Save compatibility:** n/a — nothing in the mod changes.
 
 ## [0.8.2.0] - 2026-12-01

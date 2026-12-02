@@ -1,0 +1,655 @@
+// Manvel styling on top of Just the Docs.
+// Idea: a county plat book for a farm map. Black-dirt sidebar, road-sign
+// lettering for headings (Barlow Condensed), river blue for links, wheat for
+// emphasis. Colors come from _sass/color_schemes/manvel.scss.
+
+$display: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+
+// ---------- Type ----------
+
+body {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.main-content {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: $display;
+    letter-spacing: 0.01em;
+    line-height: 1.1;
+  }
+
+  h1 {
+    font-size: clamp(2.2rem, 3.6vw, 3rem) !important;
+    font-weight: 700;
+    margin-bottom: 0.4em;
+  }
+
+  h2 {
+    font-size: 1.75rem !important;
+    font-weight: 600;
+    margin-top: 2.2em;
+    padding-top: 0.6em;
+    border-top: 1px solid $border-color;
+  }
+
+  h3 {
+    font-size: 1.3rem !important;
+    font-weight: 600;
+  }
+
+  a:not(.btn) {
+    text-decoration-color: rgba($river, 0.35);
+    text-underline-offset: 0.18em;
+
+    &:hover {
+      text-decoration-color: $river;
+    }
+  }
+
+  img {
+    border-radius: 4px;
+  }
+
+  table {
+    font-size: 0.95rem !important;
+  }
+
+  th {
+    background: #f6f2ea;
+    font-weight: 600;
+    color: $soil;
+  }
+
+  td,
+  th {
+    border-bottom-color: $border-color;
+  }
+
+  // Captions written as an italic line right under an image.
+  p > em:only-child {
+    display: block;
+    color: #6b6256;
+    font-size: 0.9rem !important;
+    margin-top: -0.5rem;
+  }
+}
+
+// ---------- Sidebar: black dirt ----------
+
+.side-bar {
+  background: $soil;
+  border-right: 0;
+}
+
+.site-header {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+.site-title {
+  font-family: $display;
+  font-weight: 700;
+  font-size: 1.6rem !important;
+  color: $wheat;
+  letter-spacing: 0.02em;
+
+  &:hover {
+    background-image: none;
+    color: lighten($wheat, 10%);
+  }
+}
+
+.site-button svg {
+  fill: $wheat;
+}
+
+.nav-list {
+  .nav-list-item {
+    .nav-list-link {
+      color: #d9cfbf;
+
+      &:hover,
+      &.active {
+        color: #fff;
+        background-image: none;
+        background-color: rgba(255, 255, 255, 0.07);
+      }
+
+      &.active {
+        box-shadow: inset 3px 0 0 $wheat;
+      }
+    }
+
+    .nav-list-expander {
+      color: #a89a85;
+
+      &:hover {
+        background-image: none;
+        background-color: rgba(255, 255, 255, 0.07);
+      }
+    }
+  }
+
+  .nav-list-item > .nav-list .nav-list-item .nav-list-link {
+    color: #bfb3a1;
+  }
+}
+
+.site-footer,
+.nav-footer {
+  color: #8c806d;
+
+  a {
+    color: #bfb3a1;
+  }
+}
+
+// ---------- Header bar and search ----------
+
+.main-header {
+  border-bottom-color: $border-color;
+}
+
+.aux-nav .aux-nav-list-link {
+  font-weight: 600;
+  color: $soil;
+}
+
+.aux-nav .aux-nav-list-item:first-child .aux-nav-list-link {
+  background: $field;
+  color: #fff;
+  border-radius: 4px;
+  padding: 0.3rem 0.8rem;
+  margin-right: 0.4rem;
+
+  &:hover {
+    background: darken($field, 6%);
+  }
+}
+
+// ---------- Buttons ----------
+
+.btn {
+  font-family: $display;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-radius: 4px;
+}
+
+// =====================================================================
+// Landing page (layout: landing)
+// =====================================================================
+
+.mv {
+  background: #fff;
+  color: $body-text-color;
+  overflow-x: clip;
+
+  a {
+    color: inherit;
+  }
+
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 max(4vw, 18px);
+  }
+}
+
+// Top bar sits over the hero photo.
+.mv-top {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 3;
+  padding: 18px 0;
+
+  .wrap {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+  }
+
+  .mark {
+    font-family: $display;
+    font-weight: 700;
+    font-size: 1.5rem !important;
+    color: $wheat;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    margin-right: auto;
+  }
+
+  nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  nav a {
+    color: #f3ece0;
+    text-decoration: none;
+    font-weight: 500;
+
+    &:hover {
+      color: #fff;
+      text-decoration: underline;
+      text-underline-offset: 0.25em;
+    }
+  }
+}
+
+// Hero: the screenshot, full bleed.
+.mv-hero {
+  position: relative;
+  min-height: min(88vh, 820px);
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+  background: $soil center 60% / cover no-repeat;
+  isolation: isolate;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(180deg, rgba($soil, 0.7) 0%, rgba($soil, 0) 22%),
+      linear-gradient(0deg, rgba($soil, 0.92) 0%, rgba($soil, 0.55) 38%, rgba($soil, 0) 70%);
+  }
+
+  .wrap {
+    width: 100%;
+    padding-bottom: clamp(36px, 7vh, 84px);
+  }
+
+  h1 {
+    font-family: $display;
+    font-weight: 700;
+    font-size: clamp(3.4rem, 9vw, 7rem) !important;
+    line-height: 0.95;
+    margin: 0 0 14px;
+    color: #fff;
+    text-wrap: balance;
+  }
+
+  .lede {
+    font-size: clamp(1.1rem, 1.8vw, 1.35rem) !important;
+    line-height: 1.45;
+    max-width: 38em;
+    color: #efe7d9;
+    margin: 0 0 26px;
+  }
+
+  .coords {
+    font-family: $display;
+    font-weight: 500;
+    font-size: 1.05rem !important;
+    color: $wheat;
+    margin: 0 0 10px;
+  }
+}
+
+.mv-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 46px;
+    padding: 0 22px;
+    border-radius: 4px;
+    font-family: $display;
+    font-weight: 600;
+    font-size: 1.15rem !important;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+  }
+
+  .primary {
+    background: $wheat;
+    color: $soil;
+
+    &:hover {
+      background: lighten($wheat, 6%);
+    }
+  }
+
+  .ghost {
+    color: #fff;
+    box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.6);
+
+    &:hover {
+      box-shadow: inset 0 0 0 1.5px #fff;
+    }
+  }
+
+  a:focus-visible {
+    outline: 3px solid $wheat;
+    outline-offset: 3px;
+  }
+}
+
+// Fact strip in black dirt.
+.mv-facts {
+  background: $soil;
+  color: #e8dfd0;
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 26px 0 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 18px 28px;
+  }
+
+  li {
+    margin: 0;
+    padding: 0;
+
+    &::before {
+      content: none;
+    }
+  }
+
+  b {
+    display: block;
+    font-family: $display;
+    font-weight: 700;
+    font-size: 2.1rem !important;
+    line-height: 1;
+    color: $wheat;
+    white-space: nowrap;
+  }
+
+  span {
+    font-size: 0.95rem !important;
+    color: #bfb3a1;
+  }
+}
+
+// "Big equipment, big fields": the reason the map exists, on field brown.
+.mv-iron {
+  background: $field;
+  color: #fbf6ec;
+  padding: clamp(48px, 8vw, 96px) 0;
+
+  .wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 18px clamp(28px, 5vw, 64px);
+    align-items: start;
+  }
+
+  h2 {
+    font-family: $display;
+    font-weight: 700;
+    font-size: clamp(2.6rem, 6vw, 4.6rem) !important;
+    line-height: 0.98;
+    color: #fff;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  .body p {
+    font-size: 1.1rem !important;
+    line-height: 1.6;
+    margin: 0 0 14px;
+    color: #f6eddc;
+  }
+
+  ul {
+    grid-column: 1 / -1;
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 22px 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.28);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 18px 28px;
+  }
+
+  li {
+    margin: 0;
+    padding: 0;
+
+    &::before {
+      content: none;
+    }
+  }
+
+  b {
+    display: block;
+    font-family: $display;
+    font-weight: 700;
+    font-size: 2.1rem !important;
+    line-height: 1;
+    color: #f3d98f; // lighter wheat: $wheat is too faint on field brown
+    white-space: nowrap;
+  }
+
+  span {
+    font-size: 0.95rem !important;
+    color: #f1e4cc;
+  }
+}
+
+@media (max-width: 760px) {
+  .mv-iron .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+// "The ground is real": prose beside the plat map.
+.mv-ground {
+  padding: clamp(48px, 8vw, 96px) 0;
+
+  .wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: clamp(28px, 5vw, 64px);
+    align-items: center;
+  }
+
+  h2 {
+    font-family: $display;
+    font-weight: 700;
+    font-size: clamp(2.2rem, 4vw, 3.1rem) !important;
+    line-height: 1.02;
+    color: $soil;
+    margin: 0 0 18px;
+  }
+
+  p,
+  li {
+    font-size: 1.07rem !important;
+  }
+
+  ul {
+    padding-left: 0;
+    margin: 18px 0 0;
+  }
+
+  li {
+    list-style: none;
+    padding: 12px 0;
+    border-top: 1px solid $border-color;
+
+    &::before {
+      content: none;
+    }
+  }
+
+  li b {
+    font-family: $display;
+    font-weight: 600;
+    font-size: 1.25rem !important;
+    color: $field;
+    display: block;
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  figure img {
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+    box-shadow:
+      0 1px 0 rgba($soil, 0.08),
+      0 18px 40px -18px rgba($soil, 0.45);
+  }
+
+  figcaption {
+    font-size: 0.88rem !important;
+    color: #6b6256;
+    margin-top: 10px;
+  }
+}
+
+// Three ways in.
+.mv-paths {
+  background: #f4efe5;
+  padding: clamp(44px, 7vw, 84px) 0;
+
+  h2 {
+    font-family: $display;
+    font-weight: 700;
+    font-size: 2rem !important;
+    color: $soil;
+    margin: 0 0 22px;
+  }
+
+  .cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0 40px;
+  }
+
+  .col {
+    border-top: 3px solid $soil;
+    padding-top: 16px;
+  }
+
+  h3 {
+    font-family: $display;
+    font-weight: 600;
+    font-size: 1.5rem !important;
+    margin: 0 0 6px;
+
+    a {
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: $river;
+    }
+  }
+
+  p {
+    margin: 0 0 12px;
+    color: #4a4237;
+  }
+
+  .links a {
+    display: block;
+    color: $river;
+    padding: 5px 0;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+// Body copy from index.md.
+.mv-notes {
+  padding: clamp(40px, 6vw, 72px) 0;
+
+  .wrap > * {
+    max-width: 44rem;
+  }
+
+  h2 {
+    font-family: $display;
+    font-weight: 600;
+    font-size: 1.6rem !important;
+    color: $soil;
+    margin: 1.6em 0 0.4em;
+
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+
+  a {
+    color: $river;
+  }
+}
+
+.mv-foot {
+  background: $soil;
+  color: #a89a85;
+  font-size: 0.92rem !important;
+  padding: 28px 0;
+
+  .wrap {
+    display: flex;
+    gap: 10px 28px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  a {
+    color: #e8dfd0;
+  }
+}
+
+@media (max-width: 760px) {
+  .mv-ground .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mv-top nav {
+    gap: 14px;
+    font-size: 0.95rem !important;
+  }
+
+  .mv-hero {
+    min-height: 78vh;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mv-hero h1,
+  .mv-hero .lede,
+  .mv-hero .coords {
+    animation: mv-rise 0.7s ease-out both;
+  }
+
+  .mv-hero .lede {
+    animation-delay: 0.08s;
+  }
+
+  @keyframes mv-rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
