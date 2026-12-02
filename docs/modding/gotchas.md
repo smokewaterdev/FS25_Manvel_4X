@@ -31,7 +31,13 @@ Things FS25 and GIANTS Editor (GE 10) do that cost us hours. Most of them fail s
 - Edit the PNG with a script and nothing changes in-game until you delete the compiled file and resave in GE.
 - The PNG can be *older* than the compiled file. Scale or reprocess the PNG and you lose every edit made since it was last written. That happened on Manvel's RCS conversion; we recovered by decoding backed-up `.gdm`s.
 
+**You can edit a `.gdm` directly instead.** The format is documented in [grleconvert](https://github.com/Paint-a-Farm/grleconvert)'s `docs/GDM_FORMAT.md`. To write files GIANTS would write byte for byte, you need two details those notes leave out: palettes are stored in order of first appearance, and any block with more than four values is written raw at the compression range's full bit width. Manvel's `tools/fieldEdges/gdm.py` does this in numpy and round-trips the map's fruit and ground layers exactly, so only the chunks you touch change.
+
+**Fruit values pack type and state.** In a fruits layer with `numTypeIndexChannels="7"`, the low 7 bits are the FoliageType's position in the `FoliageMultiLayer` (1-based) and the bits above are its growth state, numbered from the foliage XML's `<foliageState>` list (1 is the first). On Manvel, meadow greenMiddle is `3 | (3 << 7)` = 387.
+
 ## Terrain
+
+**maps4fs pads the field texture past the field outline.** It paints `mudDark` under each field and runs it 1-7 m beyond the polygon. Outside the outline that's a strip you can't farm, and it reads as mud. Meadow on it looks brown too, because grass foliage takes its color from the terrain texture underneath. Repaint the strip with your grass layer, not just the foliage.
 
 **Ship the terrain caches.** GE writes `map.i3d.terrain.lod.type.cache`, `.nmap.cache` and `.occluders.cache`. Every base map ships them. Leave them out and the engine rebuilds them on *every* load. For a 4096 terrain that's ~71 MB, and it took 10–15 minutes on an M3 Pro. The tell is `Warning: Missing terrain occluder cache` with a stall right after it. Commit the caches whenever GE resaves the terrain. Full story: [The 15-minute load]({{ site.baseurl }}/journal/load-times/).
 
