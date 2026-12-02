@@ -53,6 +53,17 @@ this section's contents under a new version heading (and bump
 
   **Save compatibility:** n/a — nothing in the mod changes.
 
+### Fixed
+- **Farmlands 41 and 42 touch now.** A strip of about 30 m between them
+  (in-game x 2232-2267, z 3121-3567) was left unowned in
+  `manvel_parcels.osm`; the parcels now meet, and the strip (about
+  0.63 ha) is split between them, with slivers taken from lots 61 and 65
+  at its ends.
+
+  **Save compatibility:** safe. No farmland ids change; owned farmlands
+  away from 41/42/61/65 are untouched, and owning 41 or 42 now includes
+  its share of the strip.
+
 ## [0.8.2.0] - 2026-12-01
 
 ### Added
