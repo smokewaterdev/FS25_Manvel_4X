@@ -54,6 +54,27 @@ this section's contents under a new version heading (and bump
   **Save compatibility:** n/a — nothing in the mod changes.
 
 ### Fixed
+- **No more mud strip around the fields.** maps4fs painted `mudDark` 1-7 m
+  past every field polygon (about 52 ha map-wide). The inner 1-3 m was bare
+  mud, and the meadow on the outer part showed up brown because FS25 tints
+  grass foliage by the terrain under it. That apron is now the `grass`
+  texture, with meadow (18.6 ha, same growth state as the existing roadside
+  meadow) planted on the bare part right up to the field edge. Field soil
+  that leaked more than 0.5 m past a polygon is cleared (1.4 ha). Nothing
+  inside a field changes. New `tools/fieldEdges/` (script, README and a
+  small GDM codec that round-trips the density maps byte for byte).
+
+  Also filled the bare grass elsewhere: 1.15 ha of grass-textured ground
+  with no foliage at all (road edges, river bank lines, the co-op yard, the
+  farmHouse04 yard, plus many specks) now has greenMiddle meadow too
+  (`tools/fieldEdges/fill_bare_grass.py`). Yards may need a hand tidy in GE
+  where meadow pokes through placeables.
+
+  **Save compatibility:** safe. Existing saves pick up the grass texture
+  but keep their own density maps, so the new meadow only appears on a
+  new save. A save's bare strip can be filled in by mowing/sowing grass,
+  or just left as it is.
+
 - **Farmlands 41 and 42 touch now.** A strip of about 30 m between them
   (in-game x 2232-2267, z 3121-3567) was left unowned in
   `manvel_parcels.osm`; the parcels now meet, and the strip (about

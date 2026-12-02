@@ -1117,7 +1117,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="358" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="-1168.52 43.9134 1700.43" rotation="-25.118 0.0218138 -1.00052e-07" visibility="false" nodeId="359" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="-65.4094 36.4824 327.292" rotation="-21.224 -45.2159 1.21199e-06" visibility="false" nodeId="359" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="361" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="42" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -38521,7 +38521,7 @@
               <TransformGroup name="06" translation="-0.0949337 9.24715 -1.42886" nodeId="146319"/>
             </TransformGroup>
           </TransformGroup>
-          <TransformGroup name="electricityPole03" lockedgroup="true" translation="-1109.98 31.7061 1445.48" rotation="-0 90 0" nodeId="146320">
+          <TransformGroup name="electricityPole03" lockedgroup="true" translation="-1109.98 31.7061 1445.48" rotation="-0 90 0" debugMarkerType="nameTag" debugMarkerColor="black" nodeId="146320">
             <TransformGroup name="visual_lod" lodDistance="0 25" clipDistance="200" nodeId="146321">
               <Shape name="LOD0" shapeId="164" nodeId="146322" castsShadows="true" receiveShadows="true" materialIds="45"/>
               <Shape name="LOD1" shapeId="165" nodeId="146323" castsShadows="true" receiveShadows="true" materialIds="45"/>
