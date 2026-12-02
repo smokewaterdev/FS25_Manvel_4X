@@ -250,7 +250,7 @@ body {
   display: flex;
   align-items: flex-end;
   color: #fff;
-  background: $soil center 60% / cover no-repeat;
+  background: $soil center 45% / cover no-repeat;
   isolation: isolate;
 
   &::before {
@@ -404,6 +404,25 @@ body {
     line-height: 1.6;
     margin: 0 0 14px;
     color: #f6eddc;
+  }
+
+  figure {
+    grid-column: 1 / -1;
+    margin: 18px 0 0;
+  }
+
+  figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 24px 48px -24px rgba($soil, 0.6);
+  }
+
+  figcaption {
+    font-size: 0.9rem !important;
+    color: #f1e4cc;
+    margin-top: 10px;
   }
 
   ul {

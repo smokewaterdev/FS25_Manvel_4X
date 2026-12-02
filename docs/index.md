@@ -5,7 +5,7 @@ nav_order: 1
 permalink: /
 description: "Manvel 4X — a Red River Valley farm map for Farming Simulator 25."
 
-hero: /assets/images/preview.jpg
+hero: /assets/images/hero-farmstead.jpg
 coords: "Grand Forks County, ND · 48.094° N, 97.111° W"
 headline: "Manvel, ND"
 lede: "A Red River Valley farm map for Farming Simulator 25. Flat black dirt, real soil under it, land priced off real county auctions, and a crop calendar a Grand Forks County farmer would recognize."
@@ -25,6 +25,9 @@ iron:
   paras:
     - "Manvel started with one question: is there a US map where running a NEXAT actually makes sense? On most maps the fields are too small and too chopped up for wide-span machines, or for a big four-wheel drive pulling a 60-foot planter. Red River Valley ground isn't like that, and neither is this map."
     - "NEXAT isn't required, and nothing on the map assumes it. Bring whatever big iron you run: articulated four-wheel drives, wide planters and drills, long booms, big draper headers. Or start with the starter fleet and grow into it."
+  image: /assets/images/big-equipment.jpg
+  alt: "A NEXAT harvesting wheat on a big Manvel field, with a combine and a grain truck working in the distance"
+  caption: "A NEXAT cutting wheat. Running one is optional; the room to run one isn't."
   points:
     - value: "~210 ac"
       label: "the biggest field"

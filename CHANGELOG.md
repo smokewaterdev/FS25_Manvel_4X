@@ -48,7 +48,8 @@ this section's contents under a new version heading (and bump
   The site has its own look: colors taken from the in-game overview map,
   Barlow / Barlow Condensed type, and a landing page (`_layouts/landing.html`,
   content in `index.md` front matter) with a "Big equipment, big fields"
-  section on why the map exists.
+  section on why the map exists. Its images are in-game screenshots of
+  Manvel (a farmstead at sunrise for the hero, a NEXAT cutting wheat).
 
   **Save compatibility:** n/a — nothing in the mod changes.
 
