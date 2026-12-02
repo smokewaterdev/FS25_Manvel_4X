@@ -33,6 +33,20 @@ Changes since `0.8.2.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Added
+- **Project website in `docs/`.** A GitHub Pages site (Jekyll, Just the
+  Docs theme) with player pages (install, map tour, starting farm, crop
+  calendar, land and soil), a dev journal written up from the build notes
+  (soil map and pricing, crop calendar, RCS conversion, farmland parcels,
+  traffic, overview map, the biogas ownership bug, the load-time
+  investigation, public-site design) and a modding reference of GIANTS
+  gotchas and the `tools/` pipelines. Published from `main` `/docs`.
+  `tools/build_release.py` excludes `docs/` and `.github/` from the zip;
+  `.gitattributes` keeps `docs/` out of LFS, because Pages doesn't fetch
+  LFS objects and would serve images as pointer files.
+
+  **Save compatibility:** n/a — nothing in the mod changes.
+
 ## [0.8.2.0] - 2026-12-01
 
 ### Added

@@ -1,0 +1,57 @@
+# Manvel 4X project site — built by GitHub Pages from /docs on main.
+# Not part of the mod: tools/build_release.py excludes docs/ from the zip.
+
+title: Manvel 4X
+description: A Red River Valley farm map for Farming Simulator 25, built on real soil, real land prices and a real crop calendar.
+lang: en-US
+
+url: https://smokewaterdev.github.io
+baseurl: /FS25_Manvel_4X
+
+permalink: pretty
+
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-include-cache
+
+color_scheme: manvel
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+aux_links:
+  "Download": https://github.com/smokewaterdev/FS25_Manvel_4X/releases/latest
+  "GitHub": https://github.com/smokewaterdev/FS25_Manvel_4X
+aux_links_new_tab: false
+
+gh_edit_link: true
+gh_edit_link_text: "Edit this page on GitHub"
+gh_edit_repository: https://github.com/smokewaterdev/FS25_Manvel_4X
+gh_edit_branch: main
+gh_edit_source: docs
+gh_edit_view_mode: tree
+
+callouts:
+  note:
+    title: Note
+    color: blue
+  warning:
+    title: Heads up
+    color: yellow
+  important:
+    title: Important
+    color: red
+
+footer_content: >-
+  Manvel 4X is made by Smokewater. Farming Simulator is a trademark of GIANTS
+  Software; this site isn't affiliated with or endorsed by GIANTS.
+
+# Dev-only helper files that shouldn't be published.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md

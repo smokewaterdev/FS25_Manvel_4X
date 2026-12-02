@@ -4,8 +4,8 @@ Build a clean, distributable FS25_Manvel_4X.zip for release.
 
 Packages the mod folder into a zip with modDesc.xml at the zip root (the
 format FS25 requires for a droppable mod zip), excluding dev-only content:
-git metadata, the tools/ pipeline, local AutoDrive test state, and other
-non-runtime files. The GE terrain caches are NOT excluded -- they ship.
+git metadata, the tools/ pipeline, the docs/ website, local AutoDrive test
+state, and other non-runtime files. The GE terrain caches are NOT excluded -- they ship.
 
 Usage (from anywhere, run with plain Python 3, no external deps):
     python tools/build_release.py
@@ -32,6 +32,8 @@ EXCLUDE_DIRS = {
     "tools",  # dev scripts, docs, source data (soil GeoJSON, etc.)
     "map/CSVdata3",  # traffic pipeline CSV/OBJ source, already merged into map.i3d
     "releases",  # build output itself
+    "docs",  # GitHub Pages site source, published from the repo, never shipped
+    ".github",  # GitHub config/workflows, if any are ever added
 }
 
 # Individual files excluded by exact repo-relative path.

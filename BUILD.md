@@ -52,6 +52,8 @@ What's excluded and why (edit `EXCLUDE_DIRS` / `EXCLUDE_FILES` /
 `EXCLUDE_PATTERNS` at the top of the script if this needs to change):
 
 - `.git/`, `tools/` — dev-only, not needed to play the map
+- `docs/`, `.github/` — the project website (GitHub Pages builds it straight
+  from `docs/` on `main`), not part of the mod
 - `map/CSVdata3/` — traffic pipeline source, already baked into `map.i3d`
 - `manvel.osm`, `manvel_parcels.osm`, `AutoDriveUsersData.xml` — dev/local state, not part of the mod
 
