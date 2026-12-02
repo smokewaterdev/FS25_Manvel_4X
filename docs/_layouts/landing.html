@@ -45,6 +45,12 @@
         <p>{{ p }}</p>
         {%- endfor %}
       </div>
+      {%- if page.iron.image %}
+      <figure>
+        <img src="{{ page.iron.image | relative_url }}" alt="{{ page.iron.alt }}" width="1920" height="1080" loading="lazy">
+        <figcaption>{{ page.iron.caption }}</figcaption>
+      </figure>
+      {%- endif %}
       <ul>
         {%- for f in page.iron.points %}
         <li><b>{{ f.value }}</b><span>{{ f.label }}</span></li>
