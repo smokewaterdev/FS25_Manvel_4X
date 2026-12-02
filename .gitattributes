@@ -39,3 +39,12 @@
 # and can be enormous (map.i3d is ~4.6MB). Left as text deliberately: diffing
 # them is how node/UserAttribute regressions get caught, which has mattered
 # repeatedly on this project.
+
+# docs/ is the GitHub Pages site. Pages' branch build doesn't fetch LFS
+# objects, so an LFS-tracked image in here would be served as a ~130-byte
+# pointer file and show up broken. Keep the whole folder out of LFS; images
+# are still marked binary so git never tries to diff or merge them.
+docs/**        -filter
+docs/**/*.png  binary
+docs/**/*.jpg  binary
+docs/**/*.webp binary

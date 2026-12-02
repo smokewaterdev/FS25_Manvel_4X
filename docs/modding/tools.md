@@ -1,0 +1,32 @@
+---
+title: The tools folder
+parent: Modding notes
+nav_order: 2
+---
+
+# The tools folder
+
+Everything in Manvel that came from data is rebuilt by a script in [`tools/`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools). They're plain Python 3 (mostly Pillow, numpy and shapely), they write into `map/` or `assets/`, and nothing in `tools/` ships in the release zip. Each folder's README has the exact command and explains what's cached and what's the real source.
+
+They're written for Manvel, with its paths and coordinates baked in, but most of the ideas carry over to any maps4fs-based map.
+
+| Folder | Builds | From |
+|---|---|---|
+| [`soilMap`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/soilMap) | PF soil map (`map/data/soilMap.png`) | USDA SSURGO polygons and attributes |
+| [`farmlandPricing`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/farmlandPricing) | Per-parcel prices in `farmlands.xml` | The same SSURGO data, plus real county land sales |
+| [`farmlandParcels`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/farmlandParcels) | Farmland layer (`infoLayer_farmlands.png`) | Hand-drawn JOSM parcels (`manvel_parcels.osm`) |
+| [`manvelCrops`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/manvelCrops) | Crop calendars in `map/foliage/`, `fruitTypes.xml`, starting field states | Base-game foliage XML |
+| [`fieldLabels`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/fieldLabels) | Field number and teleport positions in `map.i3d` | Field outlines in `map.i3d` |
+| [`traffic`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/traffic) | Traffic network and parked cars, for import into GE | Road spline centerlines exported from GE |
+| [`pda`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/pda) | The overview map (`overview.dds`) | Live terrain textures, heightmap, field outlines, OSM |
+| [`backgroundForest`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/backgroundForest) | Extra trees outside the playable area, background terrain blend mask | OSM forest polygons |
+| `build_release.py` | The release zip | The repo, minus dev files |
+
+## Read before you rerun
+
+- **`manvelCrops` resets the starting fields.** Besides crop calendars, it writes every field's opening crop and growth stage. Rerunning it to tweak one crop wipes any field states you've set since.
+- **Close GIANTS Editor** before running anything that edits `map.i3d` (`fieldLabels`, and any splice from `backgroundForest`). GE overwrites external edits on its next save.
+- **Compiled layers need a GE resave.** `farmlandParcels` and `soilMap` write PNGs. The game reads the compiled `.grle`, which GE only rebuilds when it's missing. Delete it, open the map in GE, save.
+- **The traffic and forest scripts produce something to import**, not a finished map edit. Their READMEs cover the GE steps.
+
+Releasing is its own checklist: [`BUILD.md`](https://github.com/smokewaterdev/FS25_Manvel_4X/blob/main/BUILD.md).
