@@ -84,6 +84,7 @@
 
 <!-- BIOGAS FACILITY (farmland 52) -->
     <storeItem xmlFilename="assets/bga250kwStandalone/bga250kw.xml"/>
+    <storeItem xmlFilename="assets/mainFarm/herbicideTank1630/herbicideTank1630.xml"/>
     <storeItem xmlFilename="$data/placeables/planET/bgaBunkerSilo/bgaBunkerSilo.xml"/>
     <storeItem xmlFilename="$data/placeables/planET/bgaHall/bgaHall.xml"/>
     <storeItem xmlFilename="$data/placeables/brandless/liquidManureTanks/baseTank/baseTank.xml"/>

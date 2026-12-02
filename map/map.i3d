@@ -39925,7 +39925,7 @@
       <Attribute name="boughtWithFarmlandOverwrite" type="boolean" value="false"/>
       <Attribute name="onCreate" type="scriptCallback" value="Placeable.onCreate"/>
       <Attribute name="uniqueId" type="string" value="placeable6a5165d409b54e43855fed91d51f40eb"/>
-      <Attribute name="xmlFilename" type="string" value="$data/placeables/meridian/liquidFlatBottomTank1630/liquidFlatBottomTank1630.xml"/>
+      <Attribute name="xmlFilename" type="string" value="assets/mainFarm/herbicideTank1630/herbicideTank1630.xml"/>
     </UserAttribute>
     <UserAttribute nodeId="144164">
       <Attribute name="aiSplines" type="string" value="2"/>

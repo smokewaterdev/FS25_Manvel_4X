@@ -54,6 +54,19 @@ this section's contents under a new version heading (and bump
   **Save compatibility:** n/a — nothing in the mod changes.
 
 ### Fixed
+- **One of the two farm tanks holds herbicide now.** Both tanks next to the
+  main farm's diesel tanks were the vanilla Meridian liquid fertilizer tank,
+  whose XML hard-codes LIQUIDFERTILIZER, so neither could ever take
+  herbicide. The west one (x -63, z 370) now loads
+  `assets/mainFarm/herbicideTank1630/herbicideTank1630.xml`: the same model
+  with HERBICIDE as its fill type. It's registered in `storeItems.xml` and
+  hidden from the shop. The east tank stays liquid fertilizer.
+
+  **Save compatibility:** new saves get the herbicide tank. An existing save
+  keeps the tank's uniqueId, so it should load as the herbicide tank, but
+  any liquid fertilizer already stored in it is likely lost. Not yet tested
+  on an existing save.
+
 - **No more mud strip around the fields.** maps4fs painted `mudDark` 1-7 m
   past every field polygon (about 52 ha map-wide). The inner 1-3 m was bare
   mud, and the meadow on the outer part showed up brown because FS25 tints
