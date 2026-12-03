@@ -29,9 +29,11 @@ on the new version or needs a fresh start. Don't assume — call it out.
 
 ## [Unreleased]
 
-Changes since `0.8.2.0` that haven't shipped in a tagged release yet. Move
+Changes since `0.9.0.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
+
+## [0.9.0.0] - 2026-12-03
 
 ### Added
 - **Project website in `docs/`.** A GitHub Pages site (Jekyll, Just the
@@ -53,7 +55,7 @@ this section's contents under a new version heading (and bump
 
   **Save compatibility:** n/a — nothing in the mod changes.
 
-- **Grain bin row and hopper bins at the main farm (work in progress).**
+- **Grain bin row and hopper bins at the main farm.**
   The AGI dryer (commBin48, 5.4M L) and the two 173,500 L liquid tanks next
   to the diesel tanks are gone; both were far too big for a 175-acre farm.
   In their place: a row of five base-game AGI 3605 flat-bottom bins south
@@ -62,7 +64,7 @@ this section's contents under a new version heading (and bump
   (`preplaced_hopperBin1`-`2`, 125,000 L each, for seed or fertilizer).
   Every bin is its own storage, filled by auger and emptied from its own
   outlet, the way a farm this size actually runs. The old herbicide tank
-  (`herbicideTank1630`) is unregistered from `storeItems.xml`. All the bins
+  (`herbicideTank1630`) is unregistered and its files removed. All the bins
   are owned with farmland 59.
 
   **Save compatibility:** meant for new games. Existing saves keep the dryer
@@ -146,6 +148,10 @@ this section's contents under a new version heading (and bump
   at the bin row, hitched to a new AGI Westfield MKX 13-94 swing-hopper
   auger (`auger1`) that fills the bins, and an AGI Westfield UTX 44
   conveyor (`conveyor1`) is added for loading out of them. Both base game.
+  Yard attachments added from the same save: an Albutt loader bucket
+  (`bucket1`), a Quicke dual big-bag lifter (`bagLifter1`, so the starting
+  seed bags can actually fill the drill and planter) and a Samasz Jump 320
+  snow blade (`snowBlade1`). All base game.
 
   **Save compatibility:** existing saves are unaffected; `vehicles.xml` is
   only read when a new game starts with the starting farm. Not yet tested

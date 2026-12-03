@@ -55,8 +55,9 @@ This is a small grain farm, about 175 cropped acres, and the machinery is sized 
 | Getting around | International Series 200 pickup | |
 | Filling bins | AGI Westfield MKX 13-94 swing-hopper auger | Parked at the bin row on the Challenger. The truck dumps into the swing hopper, and the auger lifts it into whichever bin it's pointed at. |
 | Emptying bins | AGI Westfield UTX 44 conveyor | Loads grain out of the bins and hopper bins into the truck. |
-| Yard work | Quicke Q4M loader with a pallet fork, Case IH 1,000 kg weight | The loader fits the Puma, which has the Quicke brackets. |
-| Seed on hand | Two big bags of seed | Parked in the yard, full. |
+| Yard work | Quicke Q4M loader with a pallet fork, Case IH 1,000 kg weight | The loader fits the Puma, which has the Quicke brackets. A bucket and a dual big-bag lifter are parked beside it. |
+| Snow | Samasz Jump 320 blade | 3.2 m. For the yard and the lane; the loader bucket handles the piles. |
+| Seed on hand | Two big bags of seed | Parked in the yard, full. Hang them on the bag lifter to fill the drill or planter. |
 
 ### How the farm got this way
 

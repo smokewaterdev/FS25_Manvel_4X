@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <vehicles xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/savegame_vehicles.xsd">
     <vehicle filename="data/vehicles/challenger/mt655/mt655.xml" uniqueId="tractor1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-82.573 32.341 455.638" rotation="-4.29 77.06 -6.59"/>
+        <component index="1" position="-82.573 32.341 455.638" rotation="-4.28 77.06 -6.59"/>
         <component index="2" position="-80.694 32.998 456.047" rotation="-2.51 77.08 -4.77"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="design" id="1" isActive="true"/>
@@ -19,8 +19,8 @@
         <configuration name="designColor" id="1" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/caseIH/puma/puma.xml" uniqueId="tractor2" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-75.302 33.023 389.270" rotation="179.66 -0.78 180.00"/>
-        <component index="2" position="-75.321 33.886 387.860" rotation="179.66 -0.78 180.00"/>
+        <component index="1" position="-75.238 33.023 388.667" rotation="179.66 -3.51 -180.00"/>
+        <component index="2" position="-75.325 33.886 387.260" rotation="179.66 -3.51 -180.00"/>
         <configuration name="cylindered" id="1" isActive="true"/>
         <configuration name="frontloader" id="1" isActive="false"/>
         <configuration name="frontloader" id="2" isActive="true"/>
@@ -36,15 +36,15 @@
         <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM900" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/johnDeere/cultivator980/cultivator980.xml" uniqueId="cultivator1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-127.420 31.930 404.949" rotation="-177.10 32.05 -177.69"/>
-        <component index="2" position="-129.055 32.335 405.077" rotation="-177.35 32.05 -177.69"/>
-        <component index="3" position="-126.848 32.424 406.460" rotation="176.62 32.05 -177.69"/>
-        <component index="4" position="-129.010 32.509 407.450" rotation="-177.10 32.05 -177.69"/>
+        <component index="1" position="-127.411 31.930 404.948" rotation="-177.10 31.81 -177.68"/>
+        <component index="2" position="-129.046 32.335 405.083" rotation="-177.36 31.81 -177.68"/>
+        <component index="3" position="-126.833 32.424 406.457" rotation="176.61 31.81 -177.68"/>
+        <component index="4" position="-128.991 32.509 407.455" rotation="-177.10 31.81 -177.68"/>
         <configuration name="folding" id="1" isActive="true"/>
         <configuration name="wheel" id="BKT_DEFAULT" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/quicke/q4M/q4M.xml" uniqueId="frontLoader1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-132.570 32.109 402.305" rotation="-6.19 -27.23 -0.00"/>
+        <component index="1" position="-133.457 32.109 402.468" rotation="-6.18 -37.81 -0.00"/>
         <configuration name="designColor" id="1" isActive="true"/>
         <configuration name="baseColor" id="1" isActive="true"/>
         <attacherJoints comboDirection="-1">
@@ -52,7 +52,7 @@
         </attacherJoints>
     </vehicle>
     <vehicle filename="data/vehicles/albutt/frontloaderPalletFork/frontloaderPalletFork.xml" uniqueId="palletFork1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-133.895 32.048 404.881" rotation="7.74 -27.25 0.16"/>
+        <component index="1" position="-135.232 32.048 404.759" rotation="7.65 -37.83 0.18"/>
     </vehicle>
     <vehicle filename="data/objects/bigBag/seeds/bigBag_seeds.xml" uniqueId="seedBag1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
         <component index="1" position="-60.437 33.087 411.000" rotation="-0.00 -37.32 0.00"/>
@@ -65,7 +65,7 @@
         <configuration name="fillUnit" id="1" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/international/series200/series200.xml" uniqueId="pickup1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-87.960 33.132 342.468" rotation="139.87 -88.25 -139.28"/>
+        <component index="1" position="-87.960 33.132 342.468" rotation="139.87 -88.25 -139.29"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="tensionBelts" id="1" isActive="true"/>
         <configuration name="motor" id="1" isActive="true"/>
@@ -112,7 +112,7 @@
         <configuration name="wheel" id="DEFAULT" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/international/transtarII/transtarIIEagle.xml" uniqueId="truck1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-125.711 32.325 466.641" rotation="40.43 89.70 40.45"/>
+        <component index="1" position="-126.172 32.325 466.641" rotation="44.74 89.72 44.77"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="sleeperCab" id="1" isActive="true"/>
         <configuration name="wheel" id="WHEELBASE_LONG" isActive="true"/>
@@ -131,7 +131,7 @@
         </attacherJoints>
     </vehicle>
     <vehicle filename="data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml" uniqueId="trailer1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-132.971 32.245 466.439" rotation="8.04 87.91 7.86"/>
+        <component index="1" position="-133.432 32.245 466.432" rotation="7.45 87.83 7.27"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="wheel" id="1" isActive="true"/>
         <configuration name="fillVolume" id="1" isActive="true"/>
@@ -149,8 +149,8 @@
         <configuration name="fillUnit" id="1" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/masseyFerguson/mf8570/mf8570.xml" uniqueId="combine1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-63.955 33.129 401.963" rotation="179.87 88.69 179.95"/>
-        <component index="2" position="-65.665 33.803 402.002" rotation="179.83 88.69 179.90"/>
+        <component index="1" position="-63.955 33.129 401.963" rotation="179.86 88.69 179.94"/>
+        <component index="2" position="-65.664 33.803 402.002" rotation="179.82 88.69 179.89"/>
         <configuration name="folding" id="1" isActive="true"/>
         <configuration name="fillVolume" id="1" isActive="true"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
@@ -162,14 +162,14 @@
         <configuration name="wheel" id="DEFAULT" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/caseIH/weight1000/weight1000.xml" uniqueId="frontWeight1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-136.488 31.921 403.756" rotation="-0.00 -26.34 0.00"/>
+        <component index="1" position="-132.765 31.921 405.633" rotation="0.00 -1.79 0.00"/>
         <configuration name="design" id="1" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/agi/mkx13/mkx13.xml" uniqueId="auger1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-92.584 33.239 454.102" rotation="-9.50 82.18 -14.23"/>
-        <component index="2" position="-89.917 33.763 454.439" rotation="-19.55 82.18 -14.28"/>
-        <component index="3" position="-86.069 33.708 456.178" rotation="-178.98 -53.27 173.61"/>
-        <component index="4" position="-87.680 32.610 458.194" rotation="178.31 84.53 178.95"/>
+        <component index="1" position="-92.603 33.237 454.100" rotation="-9.54 82.18 -14.26"/>
+        <component index="2" position="-89.920 33.763 454.439" rotation="-19.58 82.18 -14.30"/>
+        <component index="3" position="-86.086 33.707 456.176" rotation="-178.94 -53.30 173.58"/>
+        <component index="4" position="-87.696 32.609 458.193" rotation="178.43 84.50 179.05"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="fillVolume" id="1" isActive="true"/>
         <configuration name="folding" id="1" isActive="true"/>
@@ -182,5 +182,18 @@
         <configuration name="fillVolume" id="1" isActive="true"/>
         <configuration name="motor" id="1" isActive="true"/>
         <configuration name="wheel" id="DEFAULT_TRELLEBORG_SK800" isActive="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/albutt/frontloaderShovel/frontloaderShovel.xml" uniqueId="bucket1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
+        <component index="1" position="-140.312 31.972 401.403" rotation="-0.00 -6.10 0.00"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/samasz/jump320/jump320.xml" uniqueId="snowBlade1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
+        <component index="1" position="-137.346 31.980 402.261" rotation="0.54 -61.87 0.03"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT" isActive="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/quicke/bagLifterDual/bagLifterDual.xml" uniqueId="bagLifter1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
+        <component index="1" position="-58.655 33.087 394.408" rotation="-179.99 2.35 180.00"/>
     </vehicle>
 </vehicles>
