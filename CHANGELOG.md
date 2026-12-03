@@ -11,6 +11,23 @@ process this file feeds into.
 Bump whichever is the *highest* one a change qualifies for; reset everything
 below it to `0`.
 
+**Before 1.0 (now).** Major stays `0` until the map is called finished, so
+everything shifts down one place. The 0.9 line is the run-up to 1.0.0.0.
+Applies from 0.9.1.0; earlier releases followed the table further down,
+loosely.
+
+| Part  | Bump when (pre-1.0)...                                               |
+|-------|----------------------------------------------------------------------|
+| major | Stays `0`. The next step is 1.0.0.0, when the map is called finished |
+| minor | A change breaks existing saves (removed/renumbered farmland, deleted field, moved a placeable's uniqueId) |
+| patch | New content, save-compatible (new building, new field, new equipment) |
+| build | Bug fixes, balance/pricing tweaks, texture/mesh fixes, docs, dependency changes, cleanup |
+
+A save-breaking change before 1.0 either waits for 1.0.0.0 or goes out as
+0.10.0.0; decide when it comes up.
+
+**From 1.0 on.**
+
 | Part  | Bump when...                                                        |
 |-------|----------------------------------------------------------------------|
 | major | A change breaks existing saves (removed/renumbered farmland, deleted field, moved a placeable's uniqueId) |
@@ -29,9 +46,42 @@ on the new version or needs a fresh start. Don't assume — call it out.
 
 ## [Unreleased]
 
-Changes since `0.9.0.0` that haven't shipped in a tagged release yet. Move
+Changes since `0.9.1.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
+
+## [0.9.1.0] - 2026-12-03
+
+### Added
+- **Grain cart in the starting fleet.** A Demco 850 single-auger cart
+  (`grainCart1`, about 30,000 L, needs 175 hp, base game). Filling the bins
+  straight from the semi meant threading one 0.5 m hopper gate over the
+  auger's small catch area every load; the cart's spout reaches over the
+  swing hopper from above, and with all three starting fields within about
+  700 m of the yard it can run combine to bins directly. The semi stays
+  for hauling to the co-op and the barge. Fleet relaid from a fresh New
+  Farmer save, which also confirmed the 0.9.0.0 template spawns: the
+  Challenger now starts parked in the yard and the auger sits unhitched at
+  the bin row. Starting-farm page updated (the "no grain cart" story is
+  gone; the first upgrade is now a bigger cart, a corn head or more land).
+
+  **Save compatibility:** existing saves are unaffected; `vehicles.xml` is
+  only read when a new game starts with the starting farm.
+
+- **More scenery.** Utility boxes and connection cabinets
+  (`electricalBoxSet`, `electricConnection01`/`02` from mapUS), a canoe on
+  the river, a life buoy at the barge and one more street light. All
+  references to `$data`, nothing new to install.
+
+  **Save compatibility:** safe, scenery only.
+
+### Fixed
+- **Barge lime station trigger lines up with the chute.** The trigger-only
+  Lime Station under the barge chute (`preplaced_limeStation`) is turned
+  about 9.6 degrees so its loading spot sits under the chute.
+
+  **Save compatibility:** the station is a preplaced placeable; existing
+  saves keep its old angle from their own placeables list.
 
 ## [0.9.0.0] - 2026-12-03
 
