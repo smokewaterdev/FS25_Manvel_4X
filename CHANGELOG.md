@@ -53,6 +53,42 @@ this section's contents under a new version heading (and bump
 
   **Save compatibility:** n/a — nothing in the mod changes.
 
+### Changed
+- **Smaller starting fleet.** The old one was sized for a couple thousand
+  acres and the starting farm is about 175 cropped acres, so there was
+  nothing to grow into. `map/config/vehicles.xml` now starts you with:
+  Case IH Puma 185 (was a Puma 260) and a Challenger MT645 in place of the
+  Magnum; a Massey Ferguson 8570 with its 6 m header and header trailer in
+  place of the Axial-Flow 7160, TerraFlex 28 ft and Nardi cart; a John Deere
+  980 field cultivator (new, so the Maestro has worked ground to plant into);
+  the Maestro 9.75 RX without the fertilizer unit and without the Partner
+  1600 FT front tank; a Hardi MEGA 1200L (24 m) in place of the AEON 5200;
+  and an International Transtar II in place of the Mack Anthem, still pulling
+  the Lode-King triple-hopper. The J&M grain cart is gone. The no-till drill
+  and the pickup stay. All base game except the drill. New vehicles reuse
+  the old parking spots in the yard; the Transtar is placed so its fifth
+  wheel lines up with the hopper trailer, which spawns hitched as before.
+  Component offsets for the Challenger, 980 and MF 8570 come from Riverbend
+  Springs' own starting fleet. The website's starting-farm page lists the
+  new fleet.
+
+  **Save compatibility:** existing saves are unaffected; `vehicles.xml` is
+  only read when a new game starts with the starting farm. Not yet tested
+  in-game: check that all twelve vehicles spawn upright in the yard and the
+  truck and trailer come in hitched.
+
+- **New map preview, and a better loading screen.** FS25 has no separate
+  loading-screen image for mod maps: it fills the loading screen with the
+  map's `preview.dds`, cropped to a wide strip from the bottom of the square.
+  The old preview had the combine and grain cart in the middle, so the
+  loading screen only showed bean stubble and the front of a tractor.
+  `preview.dds` is now the farmstead-at-sunrise shot from the website, set
+  at the bottom of the square so the strip shows the horizon, the barn and
+  the bins, with the sky extended above it for the map-select tile. Same
+  format as before (2048 square, DXT1, 12 mipmaps).
+
+  **Save compatibility:** no effect on saves.
+
 ### Fixed
 - **One of the two farm tanks holds herbicide now.** Both tanks next to the
   main farm's diesel tanks were the vanilla Meridian liquid fertilizer tank,
