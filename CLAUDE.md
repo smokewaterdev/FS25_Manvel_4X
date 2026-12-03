@@ -11,11 +11,13 @@ logic. There is no application to run and no automated test suite; the only
 way to validate a change is to open the relevant `.i3d` in GIANTS Editor (or
 load the map in-game) and check the log/behavior directly.
 
-The mod depends on six other mods that must be installed for the map to load
-at all (declared in `modDesc.xml` `<dependencies>`): US Mailboxes, Grain Silo
-System, Liquidstorage, Precision Farming, and ThundR's [TR] Precision Farming
-Configurator and [TH] Row Crop System (the last two are Patreon-only, not
-ModHub).
+The mod depends on two other mods that must be installed for the map to
+load at all (declared in `modDesc.xml` `<dependencies>`): Grain Silo System
+(the co-op's grain silo) and Liquidstorage (the co-op's herbicide tank). US
+Mailboxes was dropped in 0.8.2.1 for a base-game letterbox. Precision Farming, ThundR's [TR] Precision
+Farming Configurator and [TH] Row Crop System are optional since 0.8.2.0 (the
+last two are Patreon-only, not ModHub). Don't preplace anything that would
+add a third dependency.
 
 ## Building a release
 

@@ -9,9 +9,9 @@
     <File fileId="54" filename="$data/maps/mapUS/textures/buildings/vehicleTrader/vehicleTraderInterior_diffuse.png"/>
     <File fileId="55" filename="$data/maps/mapUS/textures/buildings/vehicleTrader/vehicleTraderInterior_normal.png"/>
     <File fileId="56" filename="$data/maps/mapUS/textures/buildings/vehicleTrader/vehicleTraderInterior_specular.png"/>
-    <File fileId="60" filename="$data/maps/mapUS/textures/buildings/vehicleTrader/vehicleTraderLogo_diffuse.png"/>
-    <File fileId="61" filename="$data/maps/mapUS/textures/buildings/vehicleTrader/vehicleTraderLogo_normal.png"/>
-    <File fileId="62" filename="$data/maps/mapUS/textures/buildings/vehicleTrader/vehicleTraderLogo_specular.png"/>
+    <File fileId="60" filename="textures/manvelImplementLogo_diffuse.dds"/>
+    <File fileId="61" filename="textures/manvelImplementLogo_normal.dds"/>
+    <File fileId="62" filename="textures/manvelImplementLogo_specular.dds"/>
     <File fileId="1" filename="$data/maps/mapUS/textures/buildings/vehicleTrader/vehicleTrader_diffuse.png"/>
     <File fileId="58" filename="$data/maps/mapUS/textures/buildings/vehicleTrader/vehicleTrader_emissive.png"/>
     <File fileId="10" filename="$data/maps/mapUS/textures/buildings/vehicleTrader/vehicleTrader_height.png"/>
@@ -236,6 +236,96 @@
 
 
   <Shapes externalShapesFile="vehicleTrader.i3d.shapes">
+    <IndexedTriangleSet name="manvelSignBoard" shapeId="56" bvCenter="0 0 0.04" bvRadius="3.6546">
+      <Vertices count="24" normal="true" uv0="true">
+        <v p="-3.62 -0.5 0.08" n="0 0 1" t0="0.04 0"/>
+        <v p="3.62 -0.5 0.08" n="0 0 1" t0="0.98 0"/>
+        <v p="3.62 0.5 0.08" n="0 0 1" t0="0.98 0.52"/>
+        <v p="-3.62 0.5 0.08" n="0 0 1" t0="0.04 0.52"/>
+        <v p="3.62 -0.5 0" n="0 0 -1" t0="0.5 0.51"/>
+        <v p="-3.62 -0.5 0" n="0 0 -1" t0="0.5 0.51"/>
+        <v p="-3.62 0.5 0" n="0 0 -1" t0="0.5 0.51"/>
+        <v p="3.62 0.5 0" n="0 0 -1" t0="0.5 0.51"/>
+        <v p="3.62 -0.5 0.08" n="1 0 0" t0="0.5 0.51"/>
+        <v p="3.62 -0.5 0" n="1 0 0" t0="0.5 0.51"/>
+        <v p="3.62 0.5 0" n="1 0 0" t0="0.5 0.51"/>
+        <v p="3.62 0.5 0.08" n="1 0 0" t0="0.5 0.51"/>
+        <v p="-3.62 -0.5 0" n="-1 0 0" t0="0.5 0.51"/>
+        <v p="-3.62 -0.5 0.08" n="-1 0 0" t0="0.5 0.51"/>
+        <v p="-3.62 0.5 0.08" n="-1 0 0" t0="0.5 0.51"/>
+        <v p="-3.62 0.5 0" n="-1 0 0" t0="0.5 0.51"/>
+        <v p="-3.62 0.5 0.08" n="0 1 0" t0="0.5 0.51"/>
+        <v p="3.62 0.5 0.08" n="0 1 0" t0="0.5 0.51"/>
+        <v p="3.62 0.5 0" n="0 1 0" t0="0.5 0.51"/>
+        <v p="-3.62 0.5 0" n="0 1 0" t0="0.5 0.51"/>
+        <v p="-3.62 -0.5 0" n="0 -1 0" t0="0.5 0.51"/>
+        <v p="3.62 -0.5 0" n="0 -1 0" t0="0.5 0.51"/>
+        <v p="3.62 -0.5 0.08" n="0 -1 0" t0="0.5 0.51"/>
+        <v p="-3.62 -0.5 0.08" n="0 -1 0" t0="0.5 0.51"/>
+      </Vertices>
+      <Triangles count="12">
+        <t vi="0 1 2"/>
+        <t vi="0 2 3"/>
+        <t vi="4 5 6"/>
+        <t vi="4 6 7"/>
+        <t vi="8 9 10"/>
+        <t vi="8 10 11"/>
+        <t vi="12 13 14"/>
+        <t vi="12 14 15"/>
+        <t vi="16 17 18"/>
+        <t vi="16 18 19"/>
+        <t vi="20 21 22"/>
+        <t vi="20 22 23"/>
+      </Triangles>
+      <Subsets count="1">
+        <Subset firstVertex="0" numVertices="24" firstIndex="0" numIndices="36"/>
+      </Subsets>
+    </IndexedTriangleSet>
+    <IndexedTriangleSet name="manvelSignBadge" shapeId="57" bvCenter="0 0 0.04" bvRadius="0.9827">
+      <Vertices count="24" normal="true" uv0="true">
+        <v p="-0.845 -0.5 0.08" n="0 0 1" t0="0.04 0"/>
+        <v p="0.845 -0.5 0.08" n="0 0 1" t0="0.26 0"/>
+        <v p="0.845 0.5 0.08" n="0 0 1" t0="0.26 0.52"/>
+        <v p="-0.845 0.5 0.08" n="0 0 1" t0="0.04 0.52"/>
+        <v p="0.845 -0.5 0" n="0 0 -1" t0="0.5 0.51"/>
+        <v p="-0.845 -0.5 0" n="0 0 -1" t0="0.5 0.51"/>
+        <v p="-0.845 0.5 0" n="0 0 -1" t0="0.5 0.51"/>
+        <v p="0.845 0.5 0" n="0 0 -1" t0="0.5 0.51"/>
+        <v p="0.845 -0.5 0.08" n="1 0 0" t0="0.5 0.51"/>
+        <v p="0.845 -0.5 0" n="1 0 0" t0="0.5 0.51"/>
+        <v p="0.845 0.5 0" n="1 0 0" t0="0.5 0.51"/>
+        <v p="0.845 0.5 0.08" n="1 0 0" t0="0.5 0.51"/>
+        <v p="-0.845 -0.5 0" n="-1 0 0" t0="0.5 0.51"/>
+        <v p="-0.845 -0.5 0.08" n="-1 0 0" t0="0.5 0.51"/>
+        <v p="-0.845 0.5 0.08" n="-1 0 0" t0="0.5 0.51"/>
+        <v p="-0.845 0.5 0" n="-1 0 0" t0="0.5 0.51"/>
+        <v p="-0.845 0.5 0.08" n="0 1 0" t0="0.5 0.51"/>
+        <v p="0.845 0.5 0.08" n="0 1 0" t0="0.5 0.51"/>
+        <v p="0.845 0.5 0" n="0 1 0" t0="0.5 0.51"/>
+        <v p="-0.845 0.5 0" n="0 1 0" t0="0.5 0.51"/>
+        <v p="-0.845 -0.5 0" n="0 -1 0" t0="0.5 0.51"/>
+        <v p="0.845 -0.5 0" n="0 -1 0" t0="0.5 0.51"/>
+        <v p="0.845 -0.5 0.08" n="0 -1 0" t0="0.5 0.51"/>
+        <v p="-0.845 -0.5 0.08" n="0 -1 0" t0="0.5 0.51"/>
+      </Vertices>
+      <Triangles count="12">
+        <t vi="0 1 2"/>
+        <t vi="0 2 3"/>
+        <t vi="4 5 6"/>
+        <t vi="4 6 7"/>
+        <t vi="8 9 10"/>
+        <t vi="8 10 11"/>
+        <t vi="12 13 14"/>
+        <t vi="12 14 15"/>
+        <t vi="16 17 18"/>
+        <t vi="16 18 19"/>
+        <t vi="20 21 22"/>
+        <t vi="20 22 23"/>
+      </Triangles>
+      <Subsets count="1">
+        <Subset firstVertex="0" numVertices="24" firstIndex="0" numIndices="36"/>
+      </Subsets>
+    </IndexedTriangleSet>
   </Shapes>
 
   <Scene>
@@ -293,9 +383,14 @@
           <Shape name="vertexPaintWalls" translation="0 0.941518 2.18301" shapeId="24" nodeId="1073454" castsShadows="true" receiveShadows="true" materialIds="1073349"/>
         </TransformGroup>
       </TransformGroup>
-      <TransformGroup name="logo_lod" translation="-11.7714 5.73921 4.00235" lodDistance="0 50" static="true" collisionFilterMask="0xfffffbff" clipDistance="100" nodeId="1073455">
+      <TransformGroup name="logo_lod" visibility="false" translation="-11.7714 5.73921 4.00235" lodDistance="0 50" static="true" collisionFilterMask="0xfffffbff" clipDistance="100" nodeId="1073455">
         <Shape name="LOD0" translation="11.7714 -5.73921 -4.00235" shapeId="29" nodeId="1073456" castsShadows="true" receiveShadows="true" materialIds="1073353" weatherRequiredMask="0x40" renderInvisible="true"/>
         <Shape name="LOD1" translation="11.7714 -5.73921 -4.00235" shapeId="30" nodeId="1073457" castsShadows="true" receiveShadows="true" materialIds="1073353" weatherRequiredMask="0x40" renderInvisible="true"/>
+      </TransformGroup>
+      <TransformGroup name="manvelSigns" nodeId="1073606">
+        <Shape name="signBoard_north" translation="-20.05 7.365 23.995" shapeId="56" clipDistance="300" nodeId="1073607" castsShadows="true" receiveShadows="true" materialIds="1073353"/>
+        <Shape name="signBoard_east" translation="0.005 4.1 19.99" rotation="0 90 0" shapeId="56" clipDistance="300" nodeId="1073608" castsShadows="true" receiveShadows="true" materialIds="1073353"/>
+        <Shape name="signBadge_south" translation="-22.95 7.365 -15.995" rotation="0 180 0" shapeId="57" clipDistance="300" nodeId="1073609" castsShadows="true" receiveShadows="true" materialIds="1073353"/>
       </TransformGroup>
       <TransformGroup name="barrels" translation="-54.0468 0 13.146" nodeId="1073458">
         <Shape name="motorexOilBarrel" lockedgroup="true" translation="111.644 -0.076671 12.2681" rotation="0 90 0" shapeId="31" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="1073459" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1073338">

@@ -23,7 +23,7 @@ Start a **New Farmer** game and you own a working grain farm: a farmyard and thr
 
 Sizes are the whole farmland parcel, a bit more than the cropped field. Prices depend on each parcel's soil, which is why field 25 costs more per acre than field 21. See [Working the ground]({{ site.baseurl }}/play/working-the-ground/#land-prices) for how pricing works.
 
-The farmyard buildings (house, shop, grain bin, fuel tank, yard lights, mailbox) belong to farmland 59. They come with the yard rather than being handed to you separately, so in any start mode, whoever owns 59 owns the yard.
+The farmyard buildings (house, shop, grain bins, fuel tank, yard lights) belong to farmland 59. They come with the yard rather than being handed to you separately, so in any start mode, whoever owns 59 owns the yard.
 
 ## What's in the ground
 
@@ -39,21 +39,40 @@ The other fields on the map start with a mix of regional crops, so the county lo
 
 ## Starting fleet
 
-Sized for a grain farm of this acreage, mostly Case IH, with the brands you'd actually see in a Dakota yard:
+This is a small grain farm, about 175 cropped acres, and the machinery is sized for that: one newer tractor, an older one, an older combine, and no more iron than the ground pays for.
 
-| Job | Machine |
-|---|---|
-| Combine | Case IH Axial-Flow 7160 |
-| Headers | Case IH 3050 TerraFlex 28 ft draper, on a Nardi N70-30 header cart |
-| Tractors | Case IH Magnum, Case IH Puma |
-| Planting | Horsch Maestro 9.75 RX planter, Horsch Partner 1600 FT front tank |
-| Seeding small grains | Great Plains 1500 NT no-till drill (a Manvel-specific variant) |
-| Spraying | Hardi AEON 5200 |
-| Grain handling | J&M X-Tended Reach 1112 grain cart; Mack Anthem with a Lode-King Distinction triple-hopper |
-| Getting around | International Series 200 pickup |
+| Job | Machine | Notes |
+|---|---|---|
+| Main tractor | Case IH Puma 185 | The one newer machine on the place. Runs the planter. |
+| Second tractor | Challenger MT645 (MT600 series) | Early-2000s row-crop tractor, 180 hp. Starts hitched to the bin auger. Also runs the cultivator and sprayer, and has the power for a small grain cart later. |
+| Combine | Massey Ferguson 8570 | An older combine. 8,000 L tank. |
+| Header | MF 8570 6 m grain header, on its own header trailer | Cuts wheat, barley, oats, canola and soybeans. Corn and sunflowers need a corn head, which you don't have yet. |
+| Tillage | John Deere 980 field cultivator | 4 m. Works stubble before the planter goes in. |
+| Planting | Horsch Maestro 9.75 RX | Row crops: soybeans, and corn once you can harvest it. Needs worked ground. |
+| Seeding small grains | Great Plains 1500 NT no-till drill (a Manvel-specific variant) | Wheat, barley, oats and canola, straight into stubble. |
+| Spraying | Hardi MEGA 1200L | 24 m mounted boom, 1,200 L. Expect refills. |
+| Hauling grain | International Transtar II with a Lode-King Distinction triple-hopper | About 51,800 L, roughly six combine tanks. |
+| Getting around | International Series 200 pickup | |
+| Filling bins | AGI Westfield MKX 13-94 swing-hopper auger | Parked at the bin row on the Challenger. The truck dumps into the swing hopper, and the auger lifts it into whichever bin it's pointed at. |
+| Emptying bins | AGI Westfield UTX 44 conveyor | Loads grain out of the bins and hopper bins into the truck. |
+| Yard work | Quicke Q4M loader with a pallet fork, Case IH 1,000 kg weight | The loader fits the Puma, which has the Quicke brackets. |
+| Seed on hand | Two big bags of seed | Parked in the yard, full. |
+
+### How the farm got this way
+
+The farm is made up, but the machines are what a place this size around Manvel would plausibly run.
+
+- **There's no grain cart.** The combine unloads into the truck at the field edge. All three fields are within about 700 m of the yard, so it works, slowly. A cart is the first thing most players will want.
+- **The Challenger came from up the road.** Caterpillar sold its Challenger tractor line to AGCO in 2001, and the Cat dealer in Grand Forks kept selling Challengers to Red River Valley farms. The MT600 series dates from right after that sale. Around here the Challenger name mostly means big tracked tractors, so a wheeled one is a less common sight, but not an odd one.
+- **Two seeding tools, because the game splits the crops.** The drill handles small grains, canola and grass seed. Soybeans, corn, sunflowers and beets go in with a planter, and the Maestro won't plant into stubble, so the 980 goes over the ground first. That's roughly how the Valley does it too: most farms around here still work the ground before planting, to dry and warm the heavy clay.
+- **Bins, an auger and a conveyor, no pit.** Five flat-bottom bins and two hopper bins is a typical setup for a farm this size, and they're filled the way most of them are: back the truck up to a swing-hopper auger. A drive-over pit and a leg come later, if the farm grows into them.
+- **Everything is a step up away.** A grain cart, a corn head, a bigger sprayer, more land, then bigger iron. The starting fleet is where you begin, not where you end up.
+
+If you've played Riverbend Springs, the Challenger, the 980, the Massey combine and the Great Plains drill will look familiar. It's the base game's own small-farm kit, and it fits a 175-acre Grand Forks County farm just as well.
 
 ## Your first season
 
 - AutoDrive users: the shipped network already covers these three fields, the yard, and every place you'll sell or shop. Answer **No** when AutoDrive offers to generate a network on a new save, or it replaces ours.
 - Wheat goes to the co-op elevator or the barge. Check both prices.
 - Soybeans are ready in September or October. See the [calendar]({{ site.baseurl }}/play/crops/) for what to plant after.
+- Before the planter goes into harvested ground, run the 980 over it. The no-till drill doesn't need that.

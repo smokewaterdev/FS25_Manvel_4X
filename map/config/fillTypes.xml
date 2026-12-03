@@ -7,7 +7,7 @@
     mod's own filltypes.xml. That mod works, but its ModHub listing is
     currently unreachable, which would block new players entirely. Defining
     PROPANE here instead removes that dependency: none of Manvel's other
-    required mods (US Mailboxes, Grain Silo System, Liquidstorage)
+    required mods (Grain Silo System, Liquidstorage)
     define it either, so the map now owns it outright.
     See CHANGELOG.md and BUILD.md.
 -->

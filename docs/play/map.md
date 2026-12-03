@@ -33,7 +33,7 @@ There are four public sites. They're invented businesses, deliberately given dif
 The grain elevator in town, and the place for inputs.
 
 - **Sells:** field crops at the elevator, with truck scales on the way in.
-- **Buy here:** diesel, propane, herbicide and liquid fertilizer, loaded straight into your tank or sprayer.
+- **Buy here:** diesel, propane, herbicide and liquid fertilizer, loaded straight into your tank or sprayer, and loose solid lime and fertilizer from the lime silo beside the liquid tanks, at 20% under list price. Nothing hangs over the loading spot, so spreaders with fold-up covers fit.
 - **Seed & input warehouse:** walk up to the trigger and buy pallets of seed, fertilizer, lime, silage additive, mineral feed or road salt. They spawn next to the warehouse. Prices carry a 15% co-op markup.
 - The co-op's land isn't for sale.
 
@@ -43,11 +43,11 @@ Down at the river. It takes field crops, and the lime station next to it loads *
 
 ### Farmers Market
 
-The vanilla US Farmers Market: pallets, bales and loose loads of specialty crops and products. It has its own parking lot, and the town traffic parks there.
+The vanilla US Farmers Market: pallets, bales and loose loads of specialty crops and products. It has its own parking lot, and the town traffic parks there. The hives along the tree line are a nod to North Dakota being the country's top honey state; they're scenery, so bring your own hives if you want honey.
 
 ### Vehicle dealer
 
-Case IH badge, because that's who covers this part of the state. Besides the normal shop, the workshop does repairs, customizing, repainting and buying your used equipment.
+Manvel Implement, a Case IH dealer, because Case IH is who covers this part of the state. The business is made up; the badge on the sign is the real one from the game's brand files. Besides the normal shop, the workshop does repairs, customizing, repainting and buying your used equipment.
 
 ## Biogas plant
 

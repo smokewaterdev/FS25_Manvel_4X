@@ -12,7 +12,6 @@
 Manvel, ND - a Red River Valley farm map modeled on real ground northeast of the actual town of Manvel, in Grand Forks County. The Precision Farming soil map is built from real USDA soil survey data, farmland prices come from real 2026 Grand Forks County auction results, every tree species stands in for one that actually grows here, and the crop lineup is a real Red River Valley rotation: wheat, barley, oats, canola, corn, sunflowers, soybeans, potatoes and sugar beets. Built on the Row Crop System.
 
 REQUIRED MODS - the map won't load without these (all free on the official ModHub):
-- US Mailboxes
 - Grain Silo System (by celobuki)
 - Liquidstorage (by Holden / HB Modding)
 
@@ -31,7 +30,6 @@ Found a bug? Report it: github.com/smokewaterdev/FS25_Manvel_4X/issues
     <multiplayer supported="true" />
 
     <dependencies>
-        <dependency>FS25_US_Mailboxes</dependency>
         <dependency>FS25_GrainSiloSystem</dependency>
         <dependency>FS25_Liquidstorage</dependency>
     </dependencies>

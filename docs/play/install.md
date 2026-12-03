@@ -25,11 +25,10 @@ The file has to be named exactly `FS25_Manvel_4X.zip`. FS25 rejects mod zips wit
 
 ## Required mods
 
-Manvel won't load without these three. They furnish the co-op and the town buildings. All are free on ModHub.
+Manvel won't load without these two. They furnish the co-op: Grain Silo System its grain elevator, Liquidstorage its herbicide tank. Both are free on ModHub.
 
 | Mod | Where |
 |---|---|
-| US Mailboxes | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=304942&title=fs2025) |
 | Grain Silo System | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=335921&title=fs2025) |
 | Liquidstorage | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=324253&title=fs2025) |
 
@@ -58,7 +57,7 @@ Not required, but Manvel ships a starter AutoDrive network: routes from the home
 ThundR renamed the mod in v1.2.0.5 (August 2026), from `THPFConfigurator` to `[TR] Precision Farming Configurator`. The file is now `FS25_0_TRPFConfigurator.zip`. Delete any old copy and make sure the current one has exactly that name. Manvel no longer requires it at all, so if you don't run Precision Farming you can remove it.
 
 **Liquid Lime spams `constantKey (LIME)` errors and solid lime disappears.**
-Liquid Lime 1.3 and later does its own Precision Farming lime handling, and it collides with the PF Configurator's. Manvel dropped Liquid Lime in 0.8.1.0 for that reason. You can still run it, but you'll get the conflict until the two authors sort it out. Solid lime is sold at the barge terminal's lime station and on pallets at the co-op.
+Liquid Lime 1.3 and later does its own Precision Farming lime handling, and it collides with the PF Configurator's. Manvel dropped Liquid Lime in 0.8.1.0 for that reason. You can still run it, but you'll get the conflict until the two authors sort it out. Solid lime is sold loose at the co-op's lime silo and the barge terminal's lime station, and on pallets at the co-op.
 
 **The first load takes forever.**
 On 0.8.0.3 and later it shouldn't. Earlier releases left out the terrain caches, so every load rebuilt about 71 MB of terrain data, which took 10–15 minutes on some machines. If you see `Missing terrain occluder cache` in your log, you're on an old zip or the caches got stripped; re-download the release. The full story is in [The 15-minute load]({{ site.baseurl }}/journal/load-times/).

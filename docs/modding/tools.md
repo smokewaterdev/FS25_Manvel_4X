@@ -17,6 +17,7 @@ They're written for Manvel, with its paths and coordinates baked in, but most of
 | [`farmlandParcels`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/farmlandParcels) | Farmland layer (`infoLayer_farmlands.png`) | Hand-drawn JOSM parcels (`manvel_parcels.osm`) |
 | [`manvelCrops`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/manvelCrops) | Crop calendars in `map/foliage/`, `fruitTypes.xml`, starting field states | Base-game foliage XML |
 | [`fieldLabels`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/fieldLabels) | Field number and teleport positions in `map.i3d` | Field outlines in `map.i3d` |
+| [`fieldEdges`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/fieldEdges) | Grass texture and meadow up to the field edges, meadow on bare grass (`densityMap_fruits.gdm`, terrain weights) | Field outlines in `map.i3d`, the existing `.gdm` files |
 | [`traffic`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/traffic) | Traffic network and parked cars, for import into GE | Road spline centerlines exported from GE |
 | [`pda`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/pda) | The overview map (`overview.dds`) | Live terrain textures, heightmap, field outlines, OSM |
 | [`backgroundForest`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/backgroundForest) | Extra trees outside the playable area, background terrain blend mask | OSM forest polygons |
@@ -27,6 +28,7 @@ They're written for Manvel, with its paths and coordinates baked in, but most of
 - **`manvelCrops` resets the starting fields.** Besides crop calendars, it writes every field's opening crop and growth stage. Rerunning it to tweak one crop wipes any field states you've set since.
 - **Close GIANTS Editor** before running anything that edits `map.i3d` (`fieldLabels`, and any splice from `backgroundForest`). GE overwrites external edits on its next save.
 - **Compiled layers need a GE resave.** `farmlandParcels` and `soilMap` write PNGs. The game reads the compiled `.grle`, which GE only rebuilds when it's missing. Delete it, open the map in GE, save.
+- **`fieldEdges` edits the `.gdm` files directly** with its own codec (`gdm.py`), so there's no delete-and-resave dance. It does change terrain weights, though, so open the map in GE and save afterwards to rebuild the terrain caches, then commit them.
 - **The traffic and forest scripts produce something to import**, not a finished map edit. Their READMEs cover the GE steps.
 
 Releasing is its own checklist: [`BUILD.md`](https://github.com/smokewaterdev/FS25_Manvel_4X/blob/main/BUILD.md).
