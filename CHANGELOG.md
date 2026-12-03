@@ -66,6 +66,21 @@ this section's contents under a new version heading (and bump
   **Save compatibility:** existing saves are unaffected; `vehicles.xml` is
   only read when a new game starts with the starting farm.
 
+- **More scenery.** Utility boxes and connection cabinets
+  (`electricalBoxSet`, `electricConnection01`/`02` from mapUS), a canoe on
+  the river, a life buoy at the barge and one more street light. All
+  references to `$data`, nothing new to install.
+
+  **Save compatibility:** safe, scenery only.
+
+### Fixed
+- **Barge lime station trigger lines up with the chute.** The trigger-only
+  Lime Station under the barge chute (`preplaced_limeStation`) is turned
+  about 9.6 degrees so its loading spot sits under the chute.
+
+  **Save compatibility:** the station is a preplaced placeable; existing
+  saves keep its old angle from their own placeables list.
+
 ## [0.9.0.0] - 2026-12-03
 
 ### Added
