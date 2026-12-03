@@ -142,6 +142,11 @@ this section's contents under a new version heading (and bump
   1,000 kg weight and two big bags of seed. Runtime state (fuel, dirt, wear,
   AutoDrive/Courseplay settings) is stripped, as before.
 
+  Relaid again from the test save (savegame3): the Challenger now starts
+  at the bin row, hitched to a new AGI Westfield MKX 13-94 swing-hopper
+  auger (`auger1`) that fills the bins, and an AGI Westfield UTX 44
+  conveyor (`conveyor1`) is added for loading out of them. Both base game.
+
   **Save compatibility:** existing saves are unaffected; `vehicles.xml` is
   only read when a new game starts with the starting farm. Not yet tested
   from the template itself: start a fresh New Farmer game and check that
