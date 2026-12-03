@@ -53,7 +53,71 @@ this section's contents under a new version heading (and bump
 
   **Save compatibility:** n/a — nothing in the mod changes.
 
+- **Grain bin row and hopper bins at the main farm (work in progress).**
+  The AGI dryer (commBin48, 5.4M L) and the two 173,500 L liquid tanks next
+  to the diesel tanks are gone; both were far too big for a 175-acre farm.
+  In their place: a row of five base-game AGI 3605 flat-bottom bins south
+  of the yard (`preplaced_binRow1`-`5`, 13 m apart, 5 x 501,500 L =
+  2,507,500 L) and two base-game AGI 1805 hopper bins where the tanks stood
+  (`preplaced_hopperBin1`-`2`, 125,000 L each, for seed or fertilizer).
+  Every bin is its own storage, filled by auger and emptied from its own
+  outlet, the way a farm this size actually runs. The old herbicide tank
+  (`herbicideTank1630`) is unregistered from `storeItems.xml`. All the bins
+  are owned with farmland 59.
+
+  **Save compatibility:** meant for new games. Existing saves keep the dryer
+  and tanks from their own placeables list; whether the new bins show up in
+  an existing save is untested.
+
+- **Dealership lot: chain-link fence and more yard lights.** Galvanized
+  chain-link (base game US fence 08) runs along the field edge beside
+  Manvel Implement, placed in GIANTS Editor with the SplineToolkit script;
+  the front of the lot stays open to the road. Three more base-game
+  floodlights light the lot (`preplaced_floodLight1_*`, each with its own
+  `placeables.xml` entry).
+
+  **Save compatibility:** the fence is scenery and shows up in existing
+  saves. The new floodlights are placeables, so like the bins they are
+  meant for new games; existing saves keep their own placeables list.
+
+- **Beehives at the Farmers Market.** Five base-game wooden hives
+  (`beehiveGeneric01`, referenced from `$data`) along the tree line beside
+  the market, a local touch: North Dakota leads the US in honey. They're
+  scenery, not working hives.
+
+  **Save compatibility:** safe, scenery only.
+
+- **Lime and fertilizer silo at the Manvel Cooperative.** A full base-game
+  Lime Station (`preplaced_limeStationCoop`, vanilla `limeStation.xml`,
+  registered in `storeItems.xml`) in line with the co-op's liquid
+  fertilizer and herbicide tanks, so the west side of the map has its own
+  bulk lime and dry fertilizer at the same 80% price as the barge. Unlike
+  the barge chute, nothing hangs over the loading spot, so spreaders with
+  hinged covers fit. Some pallets and crates by the road for decoration.
+
+  **Save compatibility:** the silo is a placeable, so like the other new
+  placeables it's meant for new games.
+
+- **Street lights and more fencing.** Base-game street lights
+  (`streetLamp02`, `streetLight01`) at intersections, and more base-game
+  US fence runs (fence 07 and chain-link fence 08). All scenery references
+  to `$data`; the lights switch on at night by themselves.
+
+  **Save compatibility:** safe, scenery only.
+
 ### Changed
+- **US Mailboxes is no longer required.** It was a hard dependency for a
+  single decorative mailbox at the main farm. That mailbox is now the base
+  game's own rural letterbox (`letterBox06` from mapUS, a scenery
+  reference), and `FS25_US_Mailboxes` is gone from `modDesc.xml`, the
+  README and the install page. Required mods are down to two: Grain Silo
+  System and Liquidstorage, both for the co-op. `assets/mainFarm/mailboxWrapper.xml`
+  and its `storeItems.xml` / `placeables.xml` entries are removed.
+
+  **Save compatibility:** existing saves still list the old mailbox
+  placeable; it fails to load with a warning in the log and drops out.
+  Nothing else is affected.
+
 - **Smaller starting fleet.** The old one was sized for a couple thousand
   acres and the starting farm is about 175 cropped acres, so there was
   nothing to grow into. `map/config/vehicles.xml` now starts you with:
@@ -72,10 +136,17 @@ this section's contents under a new version heading (and bump
   Springs' own starting fleet. The website's starting-farm page lists the
   new fleet.
 
+  Then laid out in a real save: positions, rotations and configurations now
+  come straight from a fresh game with the fleet parked by hand, and the
+  start adds a Quicke Q4M loader with pallet fork (fits the Puma), a Case IH
+  1,000 kg weight and two big bags of seed. Runtime state (fuel, dirt, wear,
+  AutoDrive/Courseplay settings) is stripped, as before.
+
   **Save compatibility:** existing saves are unaffected; `vehicles.xml` is
   only read when a new game starts with the starting farm. Not yet tested
-  in-game: check that all twelve vehicles spawn upright in the yard and the
-  truck and trailer come in hitched.
+  from the template itself: start a fresh New Farmer game and check that
+  everything spawns where it was parked and the truck and trailer come in
+  hitched.
 
 - **New map preview, and a better loading screen.** FS25 has no separate
   loading-screen image for mod maps: it fills the loading screen with the
@@ -89,20 +160,24 @@ this section's contents under a new version heading (and bump
 
   **Save compatibility:** no effect on saves.
 
+- **The dealership has a real Case IH sign.** The building still carried
+  the base game's made-up "Axle's Tractor Center" branding. The dealer is
+  now Manvel Implement. The old name was modelled as raised 3D letters, so a
+  new texture can't change what it says; that lettering (`logo_lod` in
+  `vehicleTrader.i3d`) is now hidden and replaced by flat white sign boards:
+  the IH mark, "Manvel Implement" and the Case IH wordmark on the two
+  lettered walls, and an IH badge on the back wall. The new texture keeps
+  the vanilla atlas layout, so the painted wall decals (door labels, the
+  "Sales - Service - Parts" strips, the logos on the garage walls) pick up
+  the new name too. The Case IH art comes from the game's own
+  `store/brands/brand_caseIH.dds`. New files in
+  `assets/vehicleDealer/textures/`; the website's map page names the
+  dealer.
+
+  **Save compatibility:** safe, visual only. The dealership is a preplaced
+  placeable, so existing saves pick up the change on load.
+
 ### Fixed
-- **One of the two farm tanks holds herbicide now.** Both tanks next to the
-  main farm's diesel tanks were the vanilla Meridian liquid fertilizer tank,
-  whose XML hard-codes LIQUIDFERTILIZER, so neither could ever take
-  herbicide. The west one (x -63, z 370) now loads
-  `assets/mainFarm/herbicideTank1630/herbicideTank1630.xml`: the same model
-  with HERBICIDE as its fill type. It's registered in `storeItems.xml` and
-  hidden from the shop. The east tank stays liquid fertilizer.
-
-  **Save compatibility:** new saves get the herbicide tank. An existing save
-  keeps the tank's uniqueId, so it should load as the herbicide tank, but
-  any liquid fertilizer already stored in it is likely lost. Not yet tested
-  on an existing save.
-
 - **No more mud strip around the fields.** maps4fs painted `mudDark` 1-7 m
   past every field polygon (about 52 ha map-wide). The inner 1-3 m was bare
   mud, and the meadow on the outer part showed up brown because FS25 tints

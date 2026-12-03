@@ -11,9 +11,9 @@
     <storeItem xmlFilename="assets/manvelCoop/dieselBuyPoint.xml"/>
     <storeItem xmlFilename="assets/manvelCoop/propaneBuyPoint.xml"/>
     <storeItem xmlFilename="assets/manvelCoop/warehouseSeedBuyPoint.xml"/>
+    <storeItem xmlFilename="$data/placeables/brandless/limeStation/limeStation.xml"/> <!-- co-op lime and fertilizer silo; hidden from the shop -->
     <storeItem xmlFilename="assets/limeStationTrigger/limeStationTrigger.xml"/>
 
-    <storeItem xmlFilename="assets/mainFarm/mailboxWrapper.xml"/>
     <storeItem xmlFilename="assets/mainFarm/homeWorkshopTrigger.xml"/>
 
     <storeItem xmlFilename="assets/vehicleDealer/workshopTrigger.xml"/>
@@ -84,7 +84,6 @@
 
 <!-- BIOGAS FACILITY (farmland 52) -->
     <storeItem xmlFilename="assets/bga250kwStandalone/bga250kw.xml"/>
-    <storeItem xmlFilename="assets/mainFarm/herbicideTank1630/herbicideTank1630.xml"/>
     <storeItem xmlFilename="$data/placeables/planET/bgaBunkerSilo/bgaBunkerSilo.xml"/>
     <storeItem xmlFilename="$data/placeables/planET/bgaHall/bgaHall.xml"/>
     <storeItem xmlFilename="$data/placeables/brandless/liquidManureTanks/baseTank/baseTank.xml"/>

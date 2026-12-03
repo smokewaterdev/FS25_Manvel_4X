@@ -23,7 +23,7 @@ Start a **New Farmer** game and you own a working grain farm: a farmyard and thr
 
 Sizes are the whole farmland parcel, a bit more than the cropped field. Prices depend on each parcel's soil, which is why field 25 costs more per acre than field 21. See [Working the ground]({{ site.baseurl }}/play/working-the-ground/#land-prices) for how pricing works.
 
-The farmyard buildings (house, shop, grain bin, fuel tank, yard lights, mailbox) belong to farmland 59. They come with the yard rather than being handed to you separately, so in any start mode, whoever owns 59 owns the yard.
+The farmyard buildings (house, shop, grain bins, fuel tank, yard lights) belong to farmland 59. They come with the yard rather than being handed to you separately, so in any start mode, whoever owns 59 owns the yard.
 
 ## What's in the ground
 
@@ -53,6 +53,8 @@ This is a small grain farm, about 175 cropped acres, and the machinery is sized 
 | Spraying | Hardi MEGA 1200L | 24 m mounted boom, 1,200 L. Expect refills. |
 | Hauling grain | International Transtar II with a Lode-King Distinction triple-hopper | About 51,800 L, roughly six combine tanks. |
 | Getting around | International Series 200 pickup | |
+| Yard work | Quicke Q4M loader with a pallet fork, Case IH 1,000 kg weight | The loader fits the Puma, which has the Quicke brackets. |
+| Seed on hand | Two big bags of seed | Parked in the yard, full. |
 
 ### How the farm got this way
 

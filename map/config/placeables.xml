@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <placeables version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/savegame_placeables.xsd">
-    <placeable isPreplaced="true" uniqueId="preplaced_mailbox_four_9643fdc95a3d4740bf84a04812445426" boughtWithFarmlandOverwrite="true">
-        <configuration name="color" id="SHARED_WHITE2" isActive="false"/>
-        <configuration name="color" id="27" isActive="true"/>
-    </placeable>
     <placeable isPreplaced="true" uniqueId="preplaced_garage01_043144f7db581ea5f0d744c10b8f6499e" boughtWithFarmlandOverwrite="true"/>
     <placeable isPreplaced="true" uniqueId="preplaced_farmHouse04_205689fe4164f5a651c4444666d13e8da" boughtWithFarmlandOverwrite="true"/>
-    <placeable isPreplaced="true" uniqueId="preplaced_commBin48_0a895ab47ebf822e9e36e8f1d55e85a13" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_binRow1_68f2043885e95e0953aef21a72f213d27" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_binRow2_a2c67ee00c8e5ec0e23e4058b00bbb5e5" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_binRow3_38cd9e91f6980af985b1058977c583b3e" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_binRow4_fdd9a93be467260064851daef2fdb2e36" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_binRow5_cc5c936eed9e15fea6ec72eac903e3984" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_hopperBin1_a2bc271752c8c35fef17d6271ff22409c" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_hopperBin2_2a361d87b715f14c5c94378a56e33e24c" boughtWithFarmlandOverwrite="true"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_54a7d2c91e8b4f60a3c5d7192b46e08f" boughtWithFarmlandOverwrite="true"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_c4729a5e16d84b30f6917c25a8e043bd" boughtWithFarmlandOverwrite="true"/>
     <placeable isPreplaced="true" uniqueId="preplaced_dieselTanks02_1dd8843cc673ffc62027ecce2b93790c2" boughtWithFarmlandOverwrite="true"/>
@@ -39,14 +41,17 @@
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_e5290a7d3c164f8b91d642be750ca389"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_f64c2e918b3a47d5a0e7391c6d8254bf"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_3b91d6f4a8274ce0b5a163e98d72f04c"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_00e35e09d3f74062a557f977f43a8030"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_5851b5bc852a44e8aa2b3ba1070d40ae"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_ecb3cbd529354feab7ef3021395d5123"/>
     <placeable isPreplaced="true" uniqueId="preplaced_warehouseSeedBuyPoint_7d5ac149e8b34f60a291c763be05482f"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_limeStationCoop_8b79d2b28f6d4fba9ea2306898c41935"/>
     <placeable isPreplaced="true" uniqueId="placeable1d99d8b6940640ecb807f584fe74e551"/>
-    <placeable isPreplaced="true" uniqueId="placeable0ba5a64df3654d3096951f90e5c5acb3" boughtWithFarmlandOverwrite="true"/>
-    <placeable isPreplaced="true" uniqueId="placeable6a5165d409b54e43855fed91d51f40eb" boughtWithFarmlandOverwrite="true"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_d6ff5f05530a48d09e0202b6b62f6532" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_08b2112fc7c24570a564f42199485aef" farmId="0"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_f3b4eb01180e4250b88da1c4f3d622af" farmId="0"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_ae1d4ab5add142c79df9d2189ffd6e57" farmId="0"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_b151b5c80ee84caaa441c09d11346349" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_99ec706a3f0a47c8965afe11a82668d4" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_chargingStation_b45bb8c431644e21b18825107abbb843" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_easyShed01_cc711b795fc54bb1a1c0b18244b16191" farmId="0"/>
