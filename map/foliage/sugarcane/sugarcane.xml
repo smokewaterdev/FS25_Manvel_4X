@@ -5,7 +5,7 @@
         <harvest litersPerSqm="11.34" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="false" increasesDensity="true" consumesLime="true" startSprayLevel="0" />
-        <seeding directionSnapAngle="0" needsRolling="false" litersPerSqm="1.20" isAvailable="true" />
+        <seeding directionSnapAngle="0" needsRolling="false" litersPerSqm="1.20" isAvailable="false" />
         <cultivation isAllowed="true" />
         <haulm layerName="sugarCane_haulm" />
     </fruitType>
@@ -86,44 +86,44 @@
     </foliageLayer>
     <growth>
         <seasonal initialState="greenMiddle2">
-            <period name="EARLY_SPRING">
+            <period name="EARLY_SPRING" plantingAllowed="false">
                 <update startState="invisible" endState="greenSmall" />
                 <update startState="cut" endState="greenSmall" />
             </period>
-            <period name="MID_SPRING">
+            <period name="MID_SPRING" plantingAllowed="false">
                 <update startState="invisible" endState="greenSmall" />
                 <update startState="greenSmall" endState="greenSmall2" />
                 <update startState="cut" endState="greenSmall" />
             </period>
-            <period name="LATE_SPRING">
+            <period name="LATE_SPRING" plantingAllowed="false">
                 <update startState="greenSmall" endState="greenSmall2" />
                 <update startState="greenSmall2" endState="greenMiddle" />
             </period>
-            <period name="EARLY_SUMMER">
+            <period name="EARLY_SUMMER" plantingAllowed="false">
                 <update startState="greenSmall2" endState="greenMiddle" />
                 <update startState="greenMiddle" endState="greenMiddle2" />
             </period>
-            <period name="MID_SUMMER">
+            <period name="MID_SUMMER" plantingAllowed="false">
                 <update startState="greenMiddle" endState="greenMiddle2" />
                 <update startState="greenMiddle2" endState="greenBig" />
             </period>
-            <period name="LATE_SUMMER">
+            <period name="LATE_SUMMER" plantingAllowed="false">
                 <update startState="greenMiddle2" endState="greenBig" />
                 <update startState="greenBig" endState="greenBig2" />
             </period>
-            <period name="EARLY_AUTUMN">
+            <period name="EARLY_AUTUMN" plantingAllowed="false">
                 <update startState="greenBig" endState="greenBig2" />
                 <update startState="greenBig2" endState="harvestReady" />
             </period>
-            <period name="MID_AUTUMN">
+            <period name="MID_AUTUMN" plantingAllowed="false">
                 <update startState="greenBig2" endState="harvestReady" />
             </period>
-            <period name="LATE_AUTUMN">
+            <period name="LATE_AUTUMN" plantingAllowed="false">
                 <update startState="harvestReady" endState="dead" />
             </period>
-            <period name="EARLY_WINTER" />
-            <period name="MID_WINTER" />
-            <period name="LATE_WINTER" />
+            <period name="EARLY_WINTER" plantingAllowed="false" />
+            <period name="MID_WINTER" plantingAllowed="false" />
+            <period name="LATE_WINTER" plantingAllowed="false" />
         </seasonal>
     </growth>
 </foliageType>

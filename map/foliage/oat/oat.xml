@@ -3,7 +3,7 @@
     <fruitType name="oat" shownOnMap="true" useForFieldMissions="true">
         <mapColors default="0.4508 0.1442 0.0285 1" colorBlind="0.1221 0.1221 0.1221 1" />
         <windrow fillType="straw" litersPerSqm="3.68" cutFillType="OAT_CUT" windrowCutFactor="1.25" />
-        <harvest litersPerSqm="0.57" cutHeight="0.15" chopperType="CHOPPER_STRAW" />
+        <harvest litersPerSqm="0.898" cutHeight="0.15" chopperType="CHOPPER_STRAW" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="true" increasesDensity="false" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="0" needsRolling="true" litersPerSqm="0.034" isAvailable="true" />

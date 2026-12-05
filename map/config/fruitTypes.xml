@@ -44,25 +44,25 @@
     </fruitTypeCategories>
     <fruitTypeConverters>
         <fruitTypeConverter name="FORAGEHARVESTER">
-            <converter from="MAIZE" to="CHAFF" factor="7.8" />
+            <converter from="MAIZE" to="CHAFF" factor="5.347" />
             <converter from="GRASS" to="GRASS_WINDROW" factor="1.0" />
-            <converter from="WHEAT" to="CHAFF" factor="4.0" />
-            <converter from="BARLEY" to="CHAFF" factor="4.0" />
-            <converter from="OAT" to="CHAFF" factor="4.0" />
-            <converter from="CANOLA" to="CHAFF" factor="4.0" />
-            <converter from="SUNFLOWER" to="CHAFF" factor="6.0" />
-            <converter from="SOYBEAN" to="CHAFF" factor="4.0" />
+            <converter from="WHEAT" to="CHAFF" factor="6.323" />
+            <converter from="BARLEY" to="CHAFF" factor="5.533" />
+            <converter from="OAT" to="CHAFF" factor="2.539" />
+            <converter from="CANOLA" to="CHAFF" factor="5.757" />
+            <converter from="SUNFLOWER" to="CHAFF" factor="4.122" />
+            <converter from="SOYBEAN" to="CHAFF" factor="4.627" />
             <converter from="SORGHUM" to="CHAFF" factor="4.0" />
             <converter from="POPLAR" to="WOODCHIPS" factor="3.0" />
         </fruitTypeConverter>
         <fruitTypeConverter name="MOWER">
             <converter from="GRASS" to="GRASS_WINDROW" factor="1.0" />
             <converter from="MEADOW" to="GRASS_WINDROW" factor="1.0" />
-            <converter from="WHEAT" to="STRAW" factor="1.0" />
-            <converter from="BARLEY" to="STRAW" factor="1.0" />
-            <converter from="OAT" to="STRAW" factor="1.0" />
-            <converter from="CANOLA" to="STRAW" factor="1.0" />
-            <converter from="SOYBEAN" to="STRAW" factor="1.0" />
+            <converter from="WHEAT" to="STRAW" factor="1.581" />
+            <converter from="BARLEY" to="STRAW" factor="1.383" />
+            <converter from="OAT" to="STRAW" factor="0.635" />
+            <converter from="CANOLA" to="STRAW" factor="1.439" />
+            <converter from="SOYBEAN" to="STRAW" factor="1.157" />
         </fruitTypeConverter>
         <fruitTypeConverter name="COMBINE_MOWER">
             <converter from="WHEAT" to="WHEAT_CUT" factor="1.0" />

@@ -25,7 +25,7 @@ The base game charges $60,000 a hectare everywhere, about $24,000 an acre, with 
 
 A parcel's price is the blend of whatever zones it covers. The anchors are real: a March 2026 county auction sold a top-quality tract at $9,500 an acre and a poor one at $3,000. Details in [Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/).
 
-The rest of the economy (equipment, crop prices, wages) is base-game, so land goes a lot further here than you may be used to.
+Equipment, seed, fertilizer and wages are base-game, and crop prices and yields are scaled to base-game income, so land goes a lot further here than you may be used to. See [Prices and yields]({{ site.baseurl }}/play/prices/) for what's real and what's scaled.
 
 ## The soil under you
 

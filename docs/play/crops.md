@@ -10,7 +10,7 @@ nav_order: 4
 1. TOC
 {:toc}
 
-Manvel uses the base game's crops, on a planting and harvest calendar matched to northeastern North Dakota. The calendar was checked against NDSU Extension guidance and Red River Valley practice; [Building the crop calendar]({{ site.baseurl }}/journal/crop-calendar/) has the reasoning.
+Manvel uses the base game's crops, on a planting and harvest calendar matched to northeastern North Dakota. The calendar was checked against NDSU Extension guidance and Red River Valley practice; [Building the crop calendar]({{ site.baseurl }}/journal/crop-calendar/) has the reasoning. Grain and oilseed yields and prices follow Grand Forks County too: see [Prices and yields]({{ site.baseurl }}/play/prices/).
 
 ## The calendar
 

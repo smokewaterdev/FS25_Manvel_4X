@@ -3,7 +3,7 @@
     <fruitType name="barley" shownOnMap="true" useForFieldMissions="true">
         <mapColors default="0.2502 0.1683 0.0612 1" colorBlind="0.6795 0.6867 0.7231 1" />
         <windrow fillType="straw" litersPerSqm="3.68" cutFillType="BARLEY_CUT" windrowCutFactor="1.25" />
-        <harvest litersPerSqm="0.96" cutHeight="0.15" chopperType="CHOPPER_STRAW">
+        <harvest litersPerSqm="0.694" cutHeight="0.15" chopperType="CHOPPER_STRAW">
             <transition src="greenBig2" target="harvestedGreen" />
             <transition src="harvestReady" target="harvested" />
         </harvest>
