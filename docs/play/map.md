@@ -16,6 +16,10 @@ Manvel is a real town in Grand Forks County, North Dakota, north of Grand Forks.
 
 This is the bed of glacial Lake Agassiz: dead flat, fine-textured, very productive soil that drains slowly. The Red River of the North winds through the middle of the map and is the state line, with North Dakota to the west and Minnesota to the east. The river bridge is fictional; we added it so the two halves of the map connect.
 
+![A self-propelled sprayer with a wide boom crossing stubble, flat ground to the horizon and an elevator on the skyline]({{ site.baseurl }}/assets/images/flat-horizon.jpg)
+
+*Flat to the horizon. That's an elevator on the skyline at left.*
+
 Gravel section roads run on the mile grid, fields are big, and the timber is mostly along the river and in shelterbelts around farmyards. Every tree on the map stands in for a species that grows here: American elm, boxelder, bur oak, cottonwood, green ash and basswood.
 
 ## Room for big equipment

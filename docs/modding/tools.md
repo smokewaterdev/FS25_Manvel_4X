@@ -21,6 +21,7 @@ They're written for Manvel, with its paths and coordinates baked in, but most of
 | [`traffic`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/traffic) | Traffic network and parked cars, for import into GE | Road spline centerlines exported from GE |
 | [`pda`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/pda) | The overview map (`overview.dds`) | Live terrain textures, heightmap, field outlines, OSM |
 | [`backgroundForest`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/backgroundForest) | Extra trees outside the playable area, background terrain blend mask | OSM forest polygons |
+| [`docsImages`](https://github.com/smokewaterdev/FS25_Manvel_4X/tree/main/tools/docsImages) | The website's soil-zone field map (`docs/assets/images/yield-zones.jpg`) | `overview.dds`, `soilMap.png`, field labels in `map.i3d`, the farmland layer |
 | `build_release.py` | The release zip | The repo, minus dev files |
 
 ## Read before you rerun

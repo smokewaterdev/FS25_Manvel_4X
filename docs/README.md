@@ -35,6 +35,10 @@ The current images were made from the shipped assets:
 - `preview.jpg` — `preview.dds`, resized to 1200 px.
 - `overview.jpg` — the center (playable) half of `map/overview.dds`, 1600 px.
 - `soil-classes.png` — `map/data/soilMap.png` with one color per PF class.
+- `yield-zones.jpg` — the playable half of `map/overview.dds` with each
+  field tinted by its soil zone and numbered. Rebuild with
+  `python tools/docsImages/build_yield_zone_map.py` after the soil map,
+  the overview or the fields change.
 
 ## Previewing locally (optional)
 

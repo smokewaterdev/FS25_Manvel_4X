@@ -60,6 +60,10 @@ FS25's peas are vegetable peas, not the dry field peas North Dakota actually gro
 
 Cotton, sugarcane, rice and long-grain rice exist in the game files but have no planting window on Manvel. You can't plant them. Grapes and olives keep their base-game behavior and never appear in field missions.
 
+![A farmstead with red barns and grain bins in winter, stubble rows showing through the snow]({{ site.baseurl }}/assets/images/winter-stubble.jpg)
+
+*Stubble under the first snow. Nothing gets planted again until April.*
+
 ## What we simplified
 
 - **April planting.** Real Red River Valley planting often slips into May, because heavy clay is slow to dry and spring floods come first. With whole-month windows, April stays open.

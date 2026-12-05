@@ -29,15 +29,28 @@ The rest of the economy (equipment, crop prices, wages) is base-game, so land go
 
 ## The soil under you
 
-With Precision Farming installed, Manvel's soil map comes from USDA soil survey data for this ground. In practice:
+With Precision Farming installed, Manvel's soil map comes from USDA soil survey data for this ground. Here's every field on the in-game map, colored by its soil zone and labeled with its in-game number.
 
-- **River bottoms and wet depressions** are the poorest zone: slow to dry, prone to flooding, sometimes saline. If your yield map looks patchy in the low spots, that's the Red River Valley, not a bug.
-- **Silt-loam levee ground** along the river is the best.
-- Most fields are a mix, so soil sampling and variable-rate lime, seed and fertilizer pay off.
+![The in-game map with each field colored by its Precision Farming soil zone]({{ site.baseurl }}/assets/images/yield-zones.jpg)
 
-![Manvel's Precision Farming soil zones]({{ site.baseurl }}/assets/images/soil-classes.png)
+*Fields colored by soil zone. North is up; the river is the state line.*
 
-*Soil zones across the playable map: dark green is prime, light green normal, tan moderately limited, blue wet or flood-prone. North is up.*
+Precision Farming names its four soil types by texture. On Manvel they stand for how the ground performs, so the name PF shows you won't match the zone's name here:
+
+| Zone | PF calls it | What it is |
+|---|---|---|
+| Prime | Loam | Well-drained silt loam and levee ground |
+| Normal | Sandy loam | The baseline: ordinary good cropland |
+| Moderately limited | Loamy sand | Mixed drainage, salinity, flood-prone ground |
+| Wet or flood-prone | Silty clay | Wet depressions, old channels, the river bottom |
+
+So when PF says part of a field is silty clay, read it as "the wet spot." The reasoning behind the table is in [Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/).
+
+What that means for farming it:
+
+- **West of the river, most fields are one zone, fence to fence.** Nearly all of that ground is moderately limited. It's even, cheaper to buy, and yields a step below baseline. Variable-rate has little to work with there.
+- **East of the river is where the zones break up.** Prime ground is cut by wet swales and old channels, with fields like 13, 22, 23 and 36 a quarter wet or more. That's where soil sampling and variable-rate lime, seed and fertilizer pay off, and where a patchy yield map is the Red River Valley, not a bug.
+- **The starting farm sits on good river ground.** Field 25 is almost all prime, 21 mostly normal, 32 normal.
 
 ## Merging fields
 
