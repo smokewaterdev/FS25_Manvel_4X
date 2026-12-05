@@ -84,8 +84,15 @@ def set_planting_window(root: ET.Element, window: tuple[int, int]) -> None:
 
 
 def disable_planting(root: ET.Element) -> None:
+    # An explicit "false" on every period, not just no "true": with no
+    # plantingAllowed anywhere, the crop calendar drew planting and harvest
+    # bars across the whole year. Seeding is switched off too, so no seeder
+    # offers the crop.
     for period in root.findall("./growth/seasonal/period"):
-        period.attrib.pop("plantingAllowed", None)
+        period.set("plantingAllowed", "false")
+    seeding = root.find("./fruitType/seeding")
+    if seeding is not None:
+        seeding.set("isAvailable", "false")
 
 
 def set_oilseed(root: ET.Element) -> None:

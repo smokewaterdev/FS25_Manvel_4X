@@ -60,4 +60,4 @@ The $3,000 tier is pinned to the real PI 58.8 sale. The base price is set so a m
 {: .note }
 The SSURGO polygons don't cover the whole map. Where they're missing, the script falls back to "normal". Parcels with poor coverage are rough estimates; the starting-farm parcels are fully covered.
 
-This makes land much cheaper relative to the rest of the economy, which is still vanilla. That was a conscious choice: the map is supposed to feel like a place where expanding the farm is a real decision about *which* ground, not just how much money you have.
+This makes land much cheaper relative to the rest of the economy: equipment and inputs are base-game, and crop prices and yields are scaled to base-game income ([Yields and crop prices]({{ site.baseurl }}/journal/crop-prices/)). That was a conscious choice: the map is supposed to feel like a place where expanding the farm is a real decision about *which* ground, not just how much money you have.

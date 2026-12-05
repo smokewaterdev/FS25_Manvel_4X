@@ -5,7 +5,7 @@
         <harvest litersPerSqm="0.66" cutHeight="0.15" chopperUseHaulm="true" />
         <growth resetsSpray="true" growthRequiresLime="false" />
         <soil lowDensityRequired="true" increasesDensity="false" consumesLime="false" startSprayLevel="1" />
-        <seeding directionSnapAngle="0" needsRolling="false" litersPerSqm="0.015625" isAvailable="true" plantsWeed="false" requiredFieldType="RICE" />
+        <seeding directionSnapAngle="0" needsRolling="false" litersPerSqm="0.015625" isAvailable="false" plantsWeed="false" requiredFieldType="RICE" />
         <cultivation isAllowed="true" />
         <mulcher chopperType="CHOPPER_STRAW" />
         <haulm layerName="rice_haulm" />
@@ -76,33 +76,33 @@
     </foliageLayer>
     <growth>
         <seasonal initialState="greenSmall">
-            <period name="EARLY_SPRING" />
-            <period name="MID_SPRING">
+            <period name="EARLY_SPRING" plantingAllowed="false" />
+            <period name="MID_SPRING" plantingAllowed="false">
                 <update startState="greenSmall" endState="greenMiddle" />
             </period>
-            <period name="LATE_SPRING">
+            <period name="LATE_SPRING" plantingAllowed="false">
                 <update startState="greenSmall" endState="greenMiddle" />
                 <update startState="greenMiddle" endState="greenMiddle2" />
             </period>
-            <period name="EARLY_SUMMER">
+            <period name="EARLY_SUMMER" plantingAllowed="false">
                 <update startState="greenMiddle" endState="greenMiddle2" />
                 <update startState="greenMiddle2" endState="greenBig" />
             </period>
-            <period name="MID_SUMMER">
+            <period name="MID_SUMMER" plantingAllowed="false">
                 <update startState="greenMiddle2" endState="greenBig" />
                 <update startState="greenBig" endState="harvestReady" />
             </period>
-            <period name="LATE_SUMMER">
+            <period name="LATE_SUMMER" plantingAllowed="false">
                 <update startState="greenBig" endState="harvestReady" />
             </period>
-            <period name="EARLY_AUTUMN">
+            <period name="EARLY_AUTUMN" plantingAllowed="false">
                 <update startState="harvestReady" endState="dead" />
             </period>
-            <period name="MID_AUTUMN" />
-            <period name="LATE_AUTUMN" />
-            <period name="EARLY_WINTER" />
-            <period name="MID_WINTER" />
-            <period name="LATE_WINTER" />
+            <period name="MID_AUTUMN" plantingAllowed="false" />
+            <period name="LATE_AUTUMN" plantingAllowed="false" />
+            <period name="EARLY_WINTER" plantingAllowed="false" />
+            <period name="MID_WINTER" plantingAllowed="false" />
+            <period name="LATE_WINTER" plantingAllowed="false" />
         </seasonal>
     </growth>
 </foliageType>

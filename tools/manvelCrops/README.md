@@ -1,5 +1,9 @@
 # Manvel crop definitions
 
+**After running this, rerun `tools/cropEconomy/build_crop_economy.py`.** This
+script copies the base game's yields and forage/mower conversions back into
+`map/foliage` and `map/config/fruitTypes.xml`; `cropEconomy` sets Manvel's.
+
 Regenerates every crop's foliage XML in `map/foliage/*/` from the base
 game, rewritten with this map's own regional planting/harvest calendar,
 then syncs `map/config/fruitTypes.xml` to point at those local copies.

@@ -61,6 +61,7 @@ paths:
       - { title: "Around the map", url: /play/map/ }
       - { title: "Starting farm", url: /play/starting-farm/ }
       - { title: "Crops and calendar", url: /play/crops/ }
+      - { title: "Prices and yields", url: /play/prices/ }
   - title: "Dev journal"
     url: /journal/
     text: "How it was built, and what broke on the way."

@@ -46,11 +46,38 @@ on the new version or needs a fresh start. Don't assume — call it out.
 
 ## [Unreleased]
 
-Changes since `0.9.1.0` that haven't shipped in a tagged release yet. Move
+Changes since `0.9.1.1` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+## [0.9.1.1] - 2026-12-05
+
 ### Changed
+- **Grain and oilseed yields and prices follow Grand Forks County.** For
+  wheat, barley, oats, canola, corn, soybeans and sunflowers:
+  - Yields are the county's recent averages (USDA NASS county estimates
+    2021-2025, NDSU North Valley budget where NASS doesn't publish), all
+    times 1.17 so total output matches the base game. Wheat -37%, barley
+    -28%, canola -31%, soybeans -14%, corn +46%, sunflowers +46%,
+    oats +58%. Forage-harvester and mower conversions are scaled back so
+    silage and straw from a field are unchanged.
+  - Prices are priced against each other the way northern Red River Valley
+    elevators price them (NDSU 2026 North Valley budget), times one scale
+    factor that keeps average income per acre at the base game's: 5.4x
+    real per bushel on Normal. Seasonal swings are now about +/-7%, lowest
+    at Manvel's harvest, instead of up to 2.5x.
+  - Net effect on Normal, per acre: corn +36%, barley +8%, sunflowers +7%,
+    wheat -6%, canola -9%, soybeans -16%, oats -22%, the same order these
+    crops gross in the county.
+  Sugar beets, potatoes and specialty crops are unchanged. Set by the new
+  `tools/cropEconomy/build_crop_economy.py` (rerun it after
+  `tools/manvelCrops`). New website pages: Prices and yields (player) and
+  Yields and crop prices (dev journal).
+
+  **Save compatibility:** safe to continue. Prices change as soon as the
+  save loads, including for grain already in storage; new yields apply
+  from the next harvest.
+
 - **Website soil map shows the fields.** "Working the ground" now uses
   the in-game overview map with each field tinted by its Precision
   Farming soil zone and labeled with its field number, in place of the
@@ -68,6 +95,26 @@ this section's contents under a new version heading (and bump
   and calendar" a winter one.
 
   **Save compatibility:** website only.
+
+### Fixed
+- **Cotton, rice, long grain rice and sugarcane in the crop calendar.**
+  These have no planting window on Manvel, but the calendar drew planting
+  and harvest bars across the whole year for them until the list was
+  scrolled. Their crop files now mark every month as not plantable
+  (instead of just leaving the setting out) and switch seeding off, so no
+  seeder offers them either. `tools/manvelCrops` writes it the same way.
+
+  **Save compatibility:** safe to continue. No field on the map grows
+  these crops.
+
+- **Hand cleanup of road and grass edges in GIANTS Editor.** Terrain paint
+  (grass, gravel, small gravel and patchy mud layers) and meadow touched up
+  by hand along road edges, starting east of the bridge, where the
+  generated paint and meadow stair-stepped. Terrain caches resaved in GE.
+
+  **Save compatibility:** safe to continue. Existing saves get the terrain
+  paint; meadow is stored in each save, so the meadow touch-ups only show
+  in new games.
 
 ## [0.9.1.0] - 2026-12-03
 
