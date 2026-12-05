@@ -50,6 +50,55 @@ Changes since `0.9.1.1` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Changed
+- **Field crops at real numbers, calibrated for Precision Farming.**
+  `tools/cropEconomy/build_crop_economy.py` now drops the 0.9.1.1 scaling:
+  - Base yields are half the real average, so 100% on the PF yield map is
+    the Grand Forks County average (PF 100% = 2x base). Sugar beets
+    (American Crystal 2020-24, 28.8 t/ac) and potatoes (ND 2021-25,
+    327 cwt/ac) are included now. Forage and mower conversions are
+    rescaled so silage and straw per field stay at base-game amounts.
+  - Sell prices are real on Hard (NDSU 2026 North Valley for grain and
+    oilseeds, American Crystal's 2020-24 mean final payment of
+    $71.47/t for beets, ND average $12.20/cwt for potatoes); Normal pays
+    1.8x. Seasonal curves unchanged (+/-7%, lowest at harvest), beets
+    flat. Cut sugar beets keep the base game's ratio to beets.
+  - Input prices overridden in `fillTypes.xml`, set so the county's
+    acre-weighted crop mix costs what NDSU budgets: seed $0.70/L (was
+    0.90), fertilizer $0.54/L (1.60), liquid fertilizer $0.78/L (1.20,
+    same $ per kg N as solid under PF), herbicide $0.27/L (1.20), lime
+    $0.053/L (0.225, $40/t), diesel $0.67/L (1.50, $2.55/gal).
+  - Net effect on Normal: grain grosses an eighth to a fifth of the base
+    game per acre (wheat about $585/ac at PF 100%, corn $990); a wheat
+    acre's seed, fertilizer and herbicide drop from about $640 to $250.
+    Machinery and wages stay base game, so equipment pays off over years.
+  Specialty crops, livestock products, production chains and contract
+  rewards are still base game and now pay several times more than field
+  crops; the website says so. Pages rewritten: Prices and yields, Yields
+  and crop prices.
+
+  **Save compatibility:** safe to continue. Sell and input prices change
+  as soon as the save loads, including for crops already in storage; new
+  yields apply from the next harvest. The price screen's history graph
+  shows the old prices for each month until that month comes round
+  again.
+
+- **Precision Farming soil classes for wet and moderately limited ground
+  swapped.** Wet or flood-prone ground is now PF loamy sand (yield
+  potential 0.8) and moderately limited ground silty clay (0.9), so the
+  four zones rank by yield the way they rank by quality (previously the
+  wet spots out-yielded moderately limited ground). `soilMap.png` values
+  0 and 3 swapped; `tools/soilMap`, `tools/farmlandPricing` and
+  `tools/docsImages` updated to match. Land prices are per zone, not per
+  PF label, so `farmlands.xml` is unchanged, and so are the website's
+  soil images. Soil tables on "Working the ground" and "Soil map and land
+  prices" updated.
+
+  **Save compatibility:** safe to continue, but an existing save keeps
+  the old classes: PF copies the soil map into the save
+  (`precisionFarming_soilMap.grle`) when a career starts. Only a new
+  career gets the swap.
+
 ## [0.9.1.1] - 2026-12-05
 
 ### Changed

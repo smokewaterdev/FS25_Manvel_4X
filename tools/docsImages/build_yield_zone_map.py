@@ -43,8 +43,8 @@ ZONES = [
     # (soilMap value, colour, name, PF label)
     (2, (31, 122, 140), "Prime", "Loam"),
     (1, (236, 230, 212), "Normal", "Sandy loam"),
-    (0, (227, 153, 77), "Moderately limited", "Loamy sand"),
-    (3, (176, 65, 44), "Wet or flood-prone", "Silty clay"),
+    (3, (227, 153, 77), "Moderately limited", "Silty clay"),
+    (0, (176, 65, 44), "Wet or flood-prone", "Loamy sand"),
 ]
 
 FONT_CANDIDATES = [
