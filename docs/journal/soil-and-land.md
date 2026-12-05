@@ -16,14 +16,16 @@ Precision Farming gives a map four soil types: loam, sandy loam, loamy sand and 
 
 So we treated the four classes as **management zones**, not texture labels:
 
-| PF class | What it means on Manvel |
-|---|---|
-| Loam | Prime: well or moderately drained silt loam and levee ground |
-| Sandy loam | Normal productive ground |
-| Loamy sand | Moderately limited: mixed poor drainage, salinity inclusions, flood-prone units |
-| Silty clay | Strongly limited: wet, hydric, channeled, frequently flooded, or water |
+| PF class | PF yield potential | What it means on Manvel |
+|---|---:|---|
+| Loam | 1.25 | Prime: well or moderately drained silt loam and levee ground |
+| Sandy loam | 1.0 | Normal productive ground |
+| Silty clay | 0.9 | Moderately limited: mixed poor drainage, salinity inclusions, flood-prone units |
+| Loamy sand | 0.8 | Strongly limited: wet, hydric, channeled, frequently flooded, or water |
 
-The labels are a game abstraction. Prime Manvel ground isn't literally loam. The table maps how a field *performs* onto the closest PF class.
+The labels are a game abstraction. Prime Manvel ground isn't literally loam. The table maps how a field *performs* onto the PF class whose yield potential fits.
+
+Until 0.9.2.0 the bottom two were the other way round: wet ground was silty clay and moderately limited ground loamy sand. That followed texture (the wet spots really are the heaviest clay) but not yield, and PF gives silty clay the higher potential, so the wet spots out-yielded the merely limited ground. Once [yields and prices went real]({{ site.baseurl }}/journal/crop-prices/), that mattered, and the two swapped. Land prices follow the zone, not the PF label, so they didn't change. Saves started before 0.9.2.0 keep the old assignment, because PF copies the soil map into the save when a career starts.
 
 ## Where the data comes from
 
@@ -60,4 +62,4 @@ The $3,000 tier is pinned to the real PI 58.8 sale. The base price is set so a m
 {: .note }
 The SSURGO polygons don't cover the whole map. Where they're missing, the script falls back to "normal". Parcels with poor coverage are rough estimates; the starting-farm parcels are fully covered.
 
-This makes land much cheaper relative to the rest of the economy: equipment and inputs are base-game, and crop prices and yields are scaled to base-game income ([Yields and crop prices]({{ site.baseurl }}/journal/crop-prices/)). That was a conscious choice: the map is supposed to feel like a place where expanding the farm is a real decision about *which* ground, not just how much money you have.
+Land, yields, crop prices and inputs are all at real levels now ([Yields and crop prices]({{ site.baseurl }}/journal/crop-prices/)), so a parcel pays for itself over about the same span of years it would here. That was a conscious choice: the map is supposed to feel like a place where expanding the farm is a real decision about *which* ground, not just how much money you have.

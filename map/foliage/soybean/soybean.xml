@@ -3,7 +3,7 @@
     <fruitType name="soybean" shownOnMap="true" useForFieldMissions="true">
         <mapColors default="0.2195 0.2346 0.0273 1" colorBlind="0.3564 0.3095 0.0437 1" />
         <windrow litersPerSqm="3.68" cutFillType="SOYBEAN_CUT" windrowCutFactor="1.25" />
-        <harvest litersPerSqm="0.389" cutHeight="0.20" chopperType="CHOPPER_STRAW" forageCutHeight="0.15" />
+        <harvest litersPerSqm="0.166" cutHeight="0.20" chopperType="CHOPPER_STRAW" forageCutHeight="0.15" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="true" increasesDensity="false" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="0" needsRolling="true" litersPerSqm="0.0214" isAvailable="true" />

@@ -1,9 +1,10 @@
 # Crop economy
 
-`build_crop_economy.py` sets yields, sell prices and seasonal price curves
-for Manvel's seven grain and oilseed crops (wheat, barley, oats, canola,
-corn, soybeans, sunflowers) from real Grand Forks County / northern Red
-River Valley numbers.
+`build_crop_economy.py` puts Manvel's field crops on real Grand Forks
+County / northern Red River Valley numbers: yields, sell prices, seasonal
+price curves, and the price of seed, fertilizer, liquid fertilizer,
+herbicide, lime and diesel. Crops covered: wheat, barley, oats, canola,
+corn, soybeans, sunflowers, sugar beets and potatoes.
 
 ```
 python tools/cropEconomy/build_crop_economy.py --game "C:/Farming Simulator 2025"
@@ -12,7 +13,7 @@ python tools/cropEconomy/build_crop_economy.py --game "C:/Farming Simulator 2025
 
 `--game` is the FS25 install folder. Pure Python 3, no packages. Every
 number is computed from the base game's own values, so reruns don't
-compound. The script prints a before/after table.
+compound. The script prints a table of yields, prices and input costs.
 
 **Rerun it after `tools/manvelCrops/build_manvel_crops.py`**, which
 regenerates the foliage files and `fruitTypes.xml` from the base game.
@@ -23,69 +24,80 @@ regenerates the foliage files and `fruitTypes.xml` from the base game.
 |---|---|
 | `map/foliage/<crop>/<crop>.xml` | `<harvest litersPerSqm>`: the crop's base yield |
 | `map/config/fruitTypes.xml` | `FORAGEHARVESTER` and `MOWER` converter factors for these crops |
-| `map/config/fillTypes.xml` | `<fillType>` overrides with new prices and seasonal factors, between the `cropEconomy` marker comments |
+| `map/config/fillTypes.xml` | `<fillType>` overrides for the crops, `SUGARBEET_CUT` and the six inputs, between the `cropEconomy` marker comments |
 
 FS25 lets a map's fillTypes file replace a base-game fill type of the
 same name. Several published maps do it.
 
 ## How the numbers are made
 
-**Yields.** Real yields, from USDA NASS county estimates for Grand Forks
-County (average of the published years 2021–2025) where NASS still
-publishes them, and from NDSU's North Valley budget (Grand Forks, Pembina
-and Walsh counties, 2018–2024 with the high and low years dropped) where
-it doesn't:
+It's calibrated for Precision Farming. PF's yield map runs 50–125%, and
+100% is twice the crop file's base yield.
+
+**Yields.** Base yield = half the real average, so PF 100% is the real
+average. A perfectly managed sandy-loam field (PF potential 1.0) reaches
+it; loam (1.25), silty clay (0.9) and loamy sand (0.8) top out above or
+below.
 
 | Crop | Real yield | Source |
 |---|---:|---|
 | Spring wheat | 55.8 bu | NASS Grand Forks, 2021–23 and 2025 (2024 not published) |
 | Barley | 75 bu | NDSU North Valley (malting) |
 | Oats | 107 bu | NDSU North Valley |
-| Canola | 1,845 lb | NASS Grand Forks, 2021–24 (2025 not published) |
+| Canola | 18.45 cwt | NASS Grand Forks, 2021–24 (2025 not published) |
 | Corn | 146.2 bu | NASS Grand Forks, 2021–25 |
 | Soybeans | 34.6 bu | NASS Grand Forks, 2021–25 |
-| Sunflowers (oil) | 2,020 lb | NDSU North Valley |
+| Sunflowers (oil) | 20.2 cwt | NDSU North Valley |
+| Sugar beets | 28.8 t | American Crystal, 2020–24 crops |
+| Potatoes | 327 cwt | NASS North Dakota, 2021–25 |
 
-Every crop gets the same game-to-real ratio, 1.17, so the game's yields
-rank like the county's. The ratio keeps total output across the seven
-crops equal to the base game's, so overall harvest workload doesn't
-change; individual crops move a lot (wheat −37%, corn +46%).
+NDSU North Valley = the 2026 budget for Grand Forks, Pembina and Walsh
+counties (EC1656), 2018–2024 with the high and low years dropped.
+Conversion to liters is by weight, with the game's density for each crop.
 
 **Converters.** Chopping a crop for silage or mowing it for straw goes
 through a fixed factor on the grain yield. Those factors are scaled the
 other way so silage and straw output stay where the base game has them.
 
-**Prices.** NDSU's 2026 North Valley market prices ($5.81 wheat, $4.97
-barley, $2.53 oats, $19.70/cwt canola, $3.75 corn, $9.77 soybeans, $21.20/cwt
-oil sunflowers), converted to per-liter with each crop's in-game density,
-then scaled so the seven crops' average income per acre equals the base
-game's. Income per acre is 3.53× real gross on Hard; since game yields
-are 1.17× real, that's about 3.0× the real price per bushel on Hard and
-5.4× on Normal (which multiplies sell prices by 1.8), the same for every
-crop.
+**Sell prices.** Real on Hard; Normal's 1.8× sits on top. Grain and
+oilseeds use NDSU's 2026 North Valley market prices. Sugar beets use
+American Crystal's mean final payment for 2020–24 ($71.47/t), potatoes the
+North Dakota average ($12.20/cwt). `SUGARBEET_CUT` keeps the base game's
+ratio to `SUGARBEET`.
 
 **Seasonal curve.** Lowest in the crop's Manvel harvest months, rising for
-eight months, easing back over the four before the next harvest, ±7%.
+eight months, easing back over the four before the next harvest, ±7%,
+normalized so the year averages to the real price. Sugar beets are flat.
 
-## `--basis net`
+**Inputs.** Buy prices aren't scaled by difficulty. Each is set so the
+county's typical acre costs what NDSU budgets, weighting crops by Grand
+Forks County acres (2022 Census of Agriculture; constants `ACRES`,
+`NDSU_INPUTS`):
 
-An alternative that makes each crop's income per acre, net of what the game
-charges for its seed and fertilizer, proportional to its real return over
-direct costs (NDSU North Valley budget). It ranks crops like real farm
-returns, but the game charges nearly the same costs whatever you grow, so
-the only way to get there is to bend prices: on Normal, soybeans would
-show about 3.3× wheat per bushel where real is 1.7×. Not used; kept for
-comparison.
+| Fill type | How |
+|---|---|
+| `SEEDS` | Acre-weighted NDSU seed $/ha ÷ acre-weighted game seed L/ha |
+| `FERTILIZER` | Acre-weighted NDSU fertilizer $/ha ÷ acre-weighted PF N removal (kg/ha, sandy loam), × 0.27 kg N/L |
+| `LIQUIDFERTILIZER` | Same $ per kg N, × 0.39 kg N/L |
+| `HERBICIDE` | Acre-weighted NDSU herbicide $/ha ÷ the game's herbicide rate (sprayType litersPerSecond × 36,000 = 292 L/ha) |
+| `LIME` | $40 per short ton at the game's 1.2 kg/L |
+| `DIESEL` | NDSU 2026, $2.55/gal |
+
+NDSU's fertilizer dollars include P and K, which FS25 doesn't track, so
+the price per kg of N ($2.01) is above N alone ($1.28). FS25 has one seed
+for every crop, so per acre small grains pay too much for seed and corn
+and canola too little; the script prints the per-crop comparison.
 
 ## Not touched
 
-Sugar beets and potatoes (contract crops here, with growing costs the game
-doesn't model), specialty crops, seeding rates, straw yields from the
-combine, and input prices.
+Specialty crops and vegetables, livestock products, production chains,
+contract rewards, seeding rates, straw yields from the combine, machinery
+and wages.
 
 ## Checking it in game
 
-Changes apply to existing saves on load. On Normal the price screen should
-show wheat around $850–960 per 1,000 L through the year, lowest in August
-and September. A harvested wheat field should yield about a third less per
-acre than before, and corn about half again more.
+Prices apply to existing saves on load; yields from the next harvest. On
+Hard the price screen should show wheat around $5.81 a bushel ($166 per
+1,000 L) averaged over the year, lowest in August and September; on
+Normal, $300 per 1,000 L. A sandy-loam wheat field at 100% on the PF yield
+map should harvest about 55.8 bu/ac, roughly 3.75 t/ha.

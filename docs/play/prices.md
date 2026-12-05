@@ -10,93 +10,143 @@ nav_order: 6
 1. TOC
 {:toc}
 
-Manvel prices land and crops from real North Dakota numbers and sets crop yields from Grand Forks County's own. It doesn't try to be a real farm's balance sheet, though. Here's what's real, what's scaled, and what's still base game.
+Manvel runs field crops at real North Dakota numbers: yields, sell prices, and the seed, fertilizer, herbicide, lime and diesel that go into them. It's calibrated for Precision Farming, which is optional but the way this map is meant to be played. Here's what's real, what isn't, and what that does to the pace of the game.
 
 ## The short version
 
 | | On Manvel |
 |---|---|
 | **Land** | Real. Priced from each parcel's soil, anchored to 2026 Grand Forks County auction results. |
-| **Grain and oilseed yields** | Real *ratios*. Each crop yields 1.17 times its Grand Forks County average, so they rank the way the county's do. |
-| **Grain and oilseed prices** | Real *ratios*. Each crop is priced against the others the way northern Red River Valley elevators price them, then scaled up so overall income matches the base game. |
-| **Seasonal price swings** | Realistic: lowest at harvest, a few percent higher by spring and early summer. |
-| **Sugar beets, potatoes, specialty crops** | Base game. |
-| **Equipment, seed, fertilizer, fuel, wages** | Base game. |
+| **Yields** | Real. 100% on the Precision Farming yield map is the Grand Forks County average. Better ground beats it, worse ground doesn't reach it. |
+| **Crop prices** | Real on Hard. Normal pays 1.8× real, the game's own difficulty multiplier. |
+| **Seasonal price swings** | Lowest at harvest, about 6% above average by spring or early summer. Sugar beets pay one contract price all year. |
+| **Seed, fertilizer, herbicide, lime, diesel** | Real on every difficulty, set so an average acre costs what NDSU budgets for this area. |
+| **Equipment, wages** | Base game. Close to real for small and mid-size machines. |
+| **Specialty crops, livestock products** | Base game, so they pay several times real. See [what's still not real](#whats-still-not-real). |
+
+The result: income per acre is a fraction of the base game's, and machinery takes years to pay off instead of a season. That's the point.
 
 ## Land
 
-Every parcel is priced from the USDA soil survey ground under it, from $3,000 an acre for wet river-bottom clay to $9,000 for prime levee ground, with ordinary ground at $6,500. The anchors are real: a March 2026 Grand Forks County auction sold a top tract at $9,500 an acre and a poor one at $3,000. That's a fraction of the base game's flat $24,000 an acre.
+Every parcel is priced from the USDA soil survey ground under it, from $3,000 an acre for wet river-bottom ground to $9,000 for prime levee ground, with ordinary ground at $6,500. The anchors are real: a March 2026 Grand Forks County auction sold a top tract at $9,500 an acre and a poor one at $3,000. The base game charges a flat $24,000.
 
 The table is in [Working the ground]({{ site.baseurl }}/play/working-the-ground/#land-prices), and how it was built is in [Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/).
 
-## Crops
+## Yields
 
-### Yields
+Precision Farming's yield map runs from 50% to 125%. At 100% a field harvests twice its crop's base yield: the base plus the full bonus for nitrogen, pH and the rest. Manvel sets each base yield to half the county average, so **100% on the yield map is a real Grand Forks County crop**.
 
-The base game's yields were off in both directions: its wheat yielded almost twice what Grand Forks County wheat does, its corn about three quarters. So wheat out-earned corn, which isn't how it goes here.
+How high you can get depends on the soil zone. PF gives each soil type its own potential:
 
-Manvel's grain and oilseed yields are now the county's averages over recent years, all multiplied by the same 1.17. That keeps the map's total harvest about the same as before while putting each crop in its real place. Before fertilizer and the game's other yield bonuses, per acre:
+| Soil zone | PF calls it | Best possible, perfectly managed |
+|---|---|---:|
+| Prime | Loam | 125% of the county average |
+| Normal | Sandy loam | 100% |
+| Moderately limited | Silty clay | 90% |
+| Wet or flood-prone | Loamy sand | 80% |
 
-| Crop | Grand Forks average | Manvel base yield | Change from base game |
+Short on nitrogen or off on pH, you land below that. Per acre:
+
+| Crop | Grand Forks average (PF 100%) | Manvel base yield | Base game base yield |
 |---|---:|---:|---:|
-| Spring wheat | 55.8 bu | 65 bu | −37% |
-| Barley | 75 bu | 88 bu | −28% |
-| Oats | 107 bu | 125 bu | +58% |
-| Canola | 1,845 lb | 2,160 lb | −31% |
-| Corn | 146 bu | 171 bu | +46% |
-| Soybeans | 34.6 bu | 40.5 bu | −14% |
-| Sunflowers | 2,020 lb | 2,360 lb | +46% |
+| Spring wheat | 55.8 bu | 28 bu | 103 bu |
+| Barley | 75 bu | 37.5 bu | 121 bu |
+| Oats | 107 bu | 53.5 bu | 80 bu |
+| Canola | 1,845 lb | 920 lb | 3,100 lb |
+| Corn | 146 bu | 73 bu | 117 bu |
+| Soybeans | 34.6 bu | 17.3 bu | 46.8 bu |
+| Sunflowers | 2,020 lb | 1,010 lb | 1,620 lb |
+| Sugar beets | 28.8 t | 14.4 t | 18 t |
+| Potatoes | 327 cwt | 164 cwt | 276 cwt |
 
-Chopping a crop for silage or mowing it for straw gives the same amount as before; those were adjusted to match.
+Fully managed, the base game's wheat and canola yielded three and a half to nearly four times the county. Chopping a crop for silage or mowing it for straw gives the same amount as in the base game; those conversions were adjusted to match.
 
-### Prices
+Without Precision Farming, the base game's own bonuses for fertilizer, lime, plowing and the rest still lift yields above base. Manvel isn't tuned for that case.
 
-Real grain sells for a fraction of what FS25 pays, and real prices would cut crop income to about a third while tractors and seed still cost base-game money. So Manvel keeps the base game's overall income and fixes the parts that were wrong:
+## Crop prices
 
-- **Prices relative to each other are real.** Per bushel, oats sell for less than half of wheat, corn for about two thirds, soybeans for about 1.7 times. Those ratios come from NDSU Extension's 2026 prices for the northern Red River Valley.
-- **Everything is scaled by the same factor:** about 3× the real price on Hard, and 5.4× on Normal, which multiplies sell prices by 1.8.
-- **Seasonal swings are realistic.** The base game moved some prices by half or more through the year (soybeans peaked in July at 2.5 times their February price). On Manvel each crop is lowest in its harvest months and 6–7% above average by spring or early summer. Storing grain still pays, just not double.
+On Hard you get what a northern Red River Valley elevator pays; Normal multiplies every sell price by 1.8. Year-round averages, before the game's day-to-day fluctuations:
 
-What you'll see on Normal, as a year-round average, before the game's own day-to-day fluctuations:
+| Crop | Real price (Hard) | Normal | Per 1,000 L, Normal | Base game, per 1,000 L | Lowest months |
+|---|---:|---:|---:|---:|---|
+| Spring wheat | $5.81/bu | $10.46/bu | $300 | $607 | Aug–Sep |
+| Barley | $4.97/bu | $8.95/bu | $279 | $564 | Jul–Aug |
+| Oats | $2.53/bu | $4.55/bu | $157 | $958 | Aug–Sep |
+| Canola | $19.70/cwt | $35.46/cwt | $469 | $1,086 | Aug–Sep |
+| Corn | $3.75/bu | $6.75/bu | $213 | $690 | Oct–Nov |
+| Soybeans | $9.77/bu | $17.59/bu | $452 | $1,405 | Sep–Oct |
+| Sunflowers (oil) | $21.20/cwt | $38.16/cwt | $294 | $1,211 | Oct–Nov |
+| Sugar beets | $71.47/t | $128.65/t | $99 | $316 | flat all year |
+| Potatoes | $12.20/cwt | $21.96/cwt | $363 | $408 | Sep–Oct |
 
-| Crop | Real price used | Manvel, Normal | Base game, Normal | Lowest months |
-|---|---:|---:|---:|---|
-| Spring wheat | $5.81/bu | $904 per 1,000 L (~$31.50/bu) | $607 | Aug–Sep |
-| Barley | $4.97/bu | $844 (~$27/bu) | $564 | Jul–Aug |
-| Oats | $2.53/bu | $473 (~$13.75/bu) | $958 | Aug–Sep |
-| Canola | $19.70/cwt | $1,417 (~$107/cwt) | $1,086 | Aug–Sep |
-| Corn | $3.75/bu | $641 (~$20.35/bu) | $690 | Oct–Nov |
-| Soybeans | $9.77/bu | $1,364 (~$53/bu) | $1,405 | Sep–Oct |
-| Sunflowers (oil) | $21.20/cwt | $888 (~$115/cwt) | $1,211 | Oct–Nov |
+Grain prices are NDSU Extension's 2026 planning prices for the North Valley. Sugar beets are American Crystal's average final payment for the 2020–2024 crops; potatoes are the North Dakota average.
 
-### Which crop pays
+Storing grain pays a little: each crop is lowest in its harvest months and its best month pays about 13% more. The base game moved some crops by half or more through the year.
 
-With real price ratios and real yield ratios, crops gross per acre in the same order they do in the county. On Normal, at base yield and average prices:
+## Inputs
 
-| Crop | Per acre | Base game |
-|---|---:|---:|
-| Corn | $3,480 | $2,568 |
-| Sunflowers | $2,720 | $2,549 |
-| Barley | $2,371 | $2,191 |
-| Canola | $2,310 | $2,550 |
-| Soybeans | $2,148 | $2,559 |
-| Spring wheat | $2,059 | $2,187 |
-| Oats | $1,720 | $2,211 |
+Buy prices aren't scaled by difficulty, so these are real on Normal too:
 
-Corn is the money crop, as it is on paper here. The starting farm's wheat and soybeans earn a little less than in the base game, and a corn head is the obvious first upgrade.
+| Input | Manvel | Base game | Set from |
+|---|---:|---:|---|
+| Seed | $0.70/L | $0.90/L | NDSU seed cost per acre, averaged over the county's crop mix |
+| Fertilizer (solid) | $0.54/L | $1.60/L | NDSU fertilizer cost per acre ÷ the nitrogen PF says each crop removes |
+| Liquid fertilizer | $0.78/L | $1.20/L | Same cost per kg of nitrogen as solid |
+| Herbicide | $0.27/L | $1.20/L | NDSU herbicide cost per acre, one pass |
+| Lime | $0.053/L | $0.225/L | $40 a ton |
+| Diesel | $0.67/L | $1.50/L | $2.55 a gallon (NDSU 2026) |
 
-{: .note }
-This is gross income. Real corn also costs far more to grow (nitrogen, drying), and FS25 charges the same fertilizer whatever you plant. On a real Grand Forks County farm the gap between corn and soybeans after costs is much smaller than it is here.
+FS25 has one seed for every crop, so one price has to cover all of them. It's set so the county's crop mix costs what it really does. Small grains pay too much for seed, corn and canola too little:
 
-Sugar beets and potatoes keep base-game prices and yields. Around Manvel both are grown under contract (sugar beets through the American Crystal co-op), and their very high real growing costs aren't in the game, so "real" numbers would mean little.
+| Crop | Seed, Manvel | Seed, NDSU | Fertilizer, Manvel | Fertilizer, NDSU | Herbicide, Manvel | Herbicide, NDSU |
+|---|---:|---:|---:|---:|---:|---:|
+| Spring wheat | $88 | $26 | $130 | $112 | $32 | $24 |
+| Barley | $75 | $20 | $98 | $76 | $32 | $23 |
+| Oats | $97 | $16 | $65 | $98 | $32 | $6 |
+| Canola | $14 | $75 | $130 | $107 | $32 | $16 |
+| Corn | $15 | $95 | $98 | $131 | $32 | $36 |
+| Soybeans | $61 | $66 | $8 | $4 | $32 | $35 |
+| Sunflowers | $41 | $41 | $41 | $64 | $32 | $29 |
 
-## Equipment and inputs
+Per acre. Manvel's fertilizer column is what PF needs to put back the nitrogen a sandy-loam crop removes. Its price carries the phosphorus and potassium NDSU budgets too, since FS25 doesn't track them. Under PF, liquid costs the same per kg of nitrogen as solid. Without PF the base game spreads a fixed rate per pass, and a pass of liquid costs about twice a pass of solid.
 
-Machinery, seed, fertilizer, fuel and wages are base game. As of late 2026, base-game machinery prices sit close to real dealer prices for small and mid-size equipment and roughly 25–40% under real list for the biggest four-wheel drives and combines. Older models like the starting Massey combine are priced as if new.
+## Which crop pays
+
+On Normal, a sandy-loam acre at 100% on the yield map, average price:
+
+| Crop | Gross | After seed, fertilizer, herbicide | Base game gross, same acre |
+|---|---:|---:|---:|
+| Potatoes | $7,180 | see below | $13,640 |
+| Sugar beets | $3,710 | ~$3,570 | $14,790 |
+| Corn | $990 | ~$845 | $5,140 |
+| Sunflowers | $770 | ~$660 | $5,100 |
+| Barley | $670 | ~$470 | $4,380 |
+| Canola | $650 | ~$480 | $5,100 |
+| Soybeans | $610 | ~$510 | $5,120 |
+| Spring wheat | $585 | ~$335 | $4,370 |
+| Oats | $490 | ~$295 | $4,420 |
+
+Grain earns an eighth to a fifth of what it did in the base game. Diesel, wages and machinery still come out of what's left.
+
+Corn leads soybeans by more than it really does, because the game doesn't charge for corn's expensive seed or for drying. Sugar beets and potatoes lead everything by far more than on a real farm: most of their real costs (seed potatoes, fungicide programs, storage, the co-op's processing share) aren't in the game, though both need expensive equipment to get into. Potatoes are planted from potatoes, so their seed is bought at the potato price.
+
+## Equipment and wages
+
+Machinery and wages are base game. As of late 2026, base-game machinery sits close to real dealer prices for small and mid-size equipment and roughly 25–40% under real list for the biggest four-wheel drives and combines. Older models like the starting Massey combine are priced as if new.
+
+With real crop income, that makes equipment a long-term decision. A combine that a few fields used to pay for in one season now takes years, as it does here.
+
+## What's still not real
+
+- **Specialty crops, vegetables, grapes and olives, and livestock products** (milk, eggs, wool and the rest) keep base-game prices, several times real. They out-earn field crops by far more than they would in the Valley.
+- **Contracts** pay base-game rewards, which may now be worth more than farming the same field yourself.
+- **Production chains** (flour, bakery, oil mill and the rest) buy and sell at base-game prices.
+- **One seed price** for every crop, as above.
+- **Inputs added by other mods** (urea, starter fertilizer, seed treatment and the like) keep their own prices, which may now be several times the map's.
 
 ## Existing saves and economy mods
 
-All of this applies to your save as soon as you load the new version: prices immediately, including grain already in your bins, and yields from your next harvest.
+Prices change as soon as you load the new version, including for grain already in your bins. Yields change from your next harvest. Soil zones on an existing save stay as they were; see [Working the ground]({{ site.baseurl }}/play/working-the-ground/#the-soil-under-you).
 
 Economy mods that rebalance prices (Farm Economy, Volatile Economy and the like) replace these prices with their own.
 
