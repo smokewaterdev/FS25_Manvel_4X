@@ -12,6 +12,10 @@ nav_order: 3
 
 Start a **New Farmer** game and you own a working grain farm: a farmyard and three fields, with a crop ready to cut and two more coming on. In the harder start modes you begin with cash instead, and the same land is on the market like any other parcel.
 
+![The starting combine unloading wheat into the red grain cart on the go, with the farm's grain bins in the trees behind]({{ site.baseurl }}/assets/images/starting-farm-cart.jpg)
+
+*The Massey filling the grain cart on the go. The bin row is in the trees behind.*
+
 ## The land
 
 | Farmland | What it is | Size | Price if you buy it |
@@ -69,6 +73,10 @@ The farm is made up, but the machines are what a place this size around Manvel w
 - **Two seeding tools, because the game splits the crops.** The drill handles small grains, canola and grass seed. Soybeans, corn, sunflowers and beets go in with a planter, and the Maestro won't plant into stubble, so the 980 goes over the ground first. That's roughly how the Valley does it too: most farms around here still work the ground before planting, to dry and warm the heavy clay.
 - **Bins, an auger and a conveyor, no pit.** Five flat-bottom bins and two hopper bins is a typical setup for a farm this size, and they're filled the way most of them are: a swing-hopper auger, fed by the cart or the truck. Use the normal unload, not "unload here", or the grain goes on the ground. A drive-over pit and a leg come later, if the farm grows into them.
 - **Everything is a step up away.** A bigger cart, a corn head, a bigger sprayer, more land, then bigger iron. The starting fleet is where you begin, not where you end up.
+
+![The grain cart emptying into the swing-hopper auger at the bins on a foggy morning]({{ site.baseurl }}/assets/images/starting-farm-bins.jpg)
+
+*The cart emptying into the swing-hopper auger, with the Challenger running the auger.*
 
 If you've played Riverbend Springs, the Challenger, the 980, the Massey combine and the Great Plains drill will look familiar. It's the base game's own small-farm kit, and it fits a 175-acre Grand Forks County farm just as well.
 

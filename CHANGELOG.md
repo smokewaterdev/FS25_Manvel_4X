@@ -50,6 +50,25 @@ Changes since `0.9.1.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Changed
+- **Website soil map shows the fields.** "Working the ground" now uses
+  the in-game overview map with each field tinted by its Precision
+  Farming soil zone and labeled with its field number, in place of the
+  bare soil raster. The page also gives the PF name for each zone (PF
+  shows "silty clay" for the wet zone, for example) and corrects the
+  claim that most fields are a mix: west of the river most are one zone.
+  New script `tools/docsImages/build_yield_zone_map.py` rebuilds the
+  image; `overview.dds` and the soil map are unchanged.
+
+  **Save compatibility:** website only, nothing in the mod changed.
+
+- **New screenshots on the website.** The starting farm page shows the
+  combine unloading into the new grain cart and the cart emptying into
+  the bin auger; "Around the map" gets a flat-horizon shot and "Crops
+  and calendar" a winter one.
+
+  **Save compatibility:** website only.
+
 ## [0.9.1.0] - 2026-12-03
 
 ### Added
