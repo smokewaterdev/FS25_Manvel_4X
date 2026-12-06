@@ -107,6 +107,16 @@ this section's contents under a new version heading (and bump
   existing saves keep them where they were, since the savegame stores
   placeable positions; new careers get the new layout.
 
+### Fixed
+- **Traffic dead-end at the map edge** (`primaryRoad09_seg0_laneA` into
+  its U-turn): the primaryRoad08/09 lanes had been snapped onto the
+  flattened roadbed in 0.9.2 while their U-turns and connectors kept the
+  old terrain + 0.2 m height, leaving vertical gaps up to 0.275 m, past the
+  engine's join tolerance. All 133 traffic splines are now re-snapped to
+  terrain + 0.2 m (bridges at their ends only); the check script reports 0
+  unmatched ends. **Save-safe:** traffic splines live in the map, not the
+  savegame, so existing saves pick up the fix.
+
 ## [0.9.2.0] - 2026-12-06
 
 ### Added
