@@ -34,10 +34,12 @@ There are four public sites. They're invented businesses, deliberately given dif
 
 ### Manvel Cooperative
 
-The grain elevator in town, and the place for inputs.
+The grain elevator in town, and the place for inputs. Trucks run one way through the yard: in over a scale, through the elevator's drive-through, out over a second scale.
 
-- **Sells:** field crops at the elevator, with truck scales on the way in.
-- **Buy here:** diesel, propane, herbicide and liquid fertilizer, loaded straight into your tank or sprayer, and loose solid lime and fertilizer from the lime silo beside the liquid tanks, at 20% under list price. Nothing hangs over the loading spot, so spreaders with fold-up covers fit.
+- **Sells:** field crops into the pit in the elevator's shed.
+- **Stores:** dump into the grate under the elevator's middle spout and load it back out from that spout later. 500,000 L per farm, for anything a tipper carries, with a small daily fee.
+- **Loads from the spouts:** loose solid lime and fertilizer at 20% under list price, and bulk seed at list, from the west spout. TMR and pig food from the hopper spout.
+- **Loads at the tanks:** diesel, propane, anhydrous ammonia, herbicide and liquid fertilizer, straight into your tank, nurse tank or sprayer.
 - **Seed & input warehouse:** walk up to the trigger and buy pallets of seed, fertilizer, lime, silage additive, mineral feed or road salt. They spawn next to the warehouse. Prices carry a 15% co-op markup.
 - The co-op's land isn't for sale.
 

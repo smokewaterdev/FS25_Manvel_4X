@@ -130,10 +130,17 @@ this section's contents under a new version heading (and bump
   before. Grain Silo System was then the only required mod (now none, see above). **Save-safe:** the
   tank keeps its placeable uniqueId, so existing saves continue fine and
   Liquidstorage can be removed from the mods folder.
+- **Website and docs updated** for the rebuilt co-op (selling, storage,
+  spouts, tanks, scales), the starting fleet, anhydrous pricing and the
+  public-sites design notes. The modding gotchas gained three entries:
+  existing saves deleting preplaced placeables they don't know, splitting
+  one GIANTS trigger set across placeables, and `../` paths in `map.i3d`.
+  Docs only.
 - **Starting farm fleet updated** (`map/config/vehicles.xml`, rebuilt from
   the staged savegame): adds a Bredal K105 spreader, a Case IH RB456 round
   baler and a Farmtech DPW 1800 trailer, and repositions the loader set,
-  header and header trailer, front weight, snow blade, sprayer and auger.
+  front weight, snow blade, sprayer and auger. The combine now starts
+  hitched to the header trailer with the header loaded on it.
   Equipment, spec, positions and hitches only; machines start new, with no
   wear, dirt or fill levels. **Save-safe:** the file is only read when a new
   career starts with the existing farm.

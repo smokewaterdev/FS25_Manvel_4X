@@ -50,11 +50,13 @@ This is a small grain farm, about 175 cropped acres, and the machinery is sized 
 | Main tractor | Case IH Puma 185 | The one newer machine on the place. Runs the planter, and the grain cart at harvest. |
 | Second tractor | Challenger MT645 (MT600 series) | Early-2000s row-crop tractor, 180 hp. Runs the cultivator and sprayer, and the bin auger at harvest. |
 | Combine | Massey Ferguson 8570 | An older combine. 8,000 L tank. |
-| Header | MF 8570 6 m grain header, on its own header trailer | Cuts wheat, barley, oats, canola and soybeans. Corn and sunflowers need a corn head, which you don't have yet. |
+| Header | MF 8570 6 m grain header, loaded on its own header trailer behind the combine | Cuts wheat, barley, oats, canola and soybeans. Corn and sunflowers need a corn head, which you don't have yet. |
 | Tillage | John Deere 980 field cultivator | 4 m. Works stubble before the planter goes in. |
 | Planting | Horsch Maestro 9.75 RX | Row crops: soybeans, and corn once you can harvest it. Needs worked ground. |
 | Seeding small grains | Great Plains 1500 NT no-till drill (a Manvel-specific variant) | Wheat, barley, oats and canola, straight into stubble. |
 | Spraying | Hardi MEGA 1200L | 24 m mounted boom, 1,200 L. Expect refills. |
+| Lime and fertilizer | Bredal K105 trailed spreader | About 9,000 L. Loads at the co-op elevator's west spout or the barge's lime station. |
+| Straw and hay | Case IH RB456 round baler, Farmtech DPW 1800 bale trailer | For the wheat straw behind the combine, and grass hay once you have a mower. |
 | Grain cart | Demco 850 single-auger cart | About 30,000 L. Shuttles from the combine to the truck, or straight to the bin auger when you're cutting close to home. Needs 175 hp, so it's a Puma job. |
 | Hauling grain | International Transtar II with a Lode-King Distinction triple-hopper | About 51,800 L, roughly six combine tanks. |
 | Getting around | International Series 200 pickup | |
@@ -72,6 +74,8 @@ The farm is made up, but the machines are what a place this size around Manvel w
 - **The Challenger came from up the road.** Caterpillar sold its Challenger tractor line to AGCO in 2001, and the Cat dealer in Grand Forks kept selling Challengers to Red River Valley farms. The MT600 series dates from right after that sale. Around here the Challenger name mostly means big tracked tractors, so a wheeled one is a less common sight, but not an odd one.
 - **Two seeding tools, because the game splits the crops.** The drill handles small grains, canola and grass seed. Soybeans, corn, sunflowers and beets go in with a planter, and the Maestro won't plant into stubble, so the 980 goes over the ground first. That's roughly how the Valley does it too: most farms around here still work the ground before planting, to dry and warm the heavy clay.
 - **Bins, an auger and a conveyor, no pit.** Five flat-bottom bins and two hopper bins is a typical setup for a farm this size, and they're filled the way most of them are: a swing-hopper auger, fed by the cart or the truck. Use the normal unload, not "unload here", or the grain goes on the ground. A drive-over pit and a leg come later, if the farm grows into them.
+- **A spreader, because the ground needs lime.** With Precision Farming, the first job on new ground is a soil sample and a pass of lime, so the farm starts with a spreader instead of renting one.
+- **A baler for the straw.** The first crop is wheat, and its straw is worth baling. There's no mower yet; hay is a step up.
 - **Everything is a step up away.** A bigger cart, a corn head, a bigger sprayer, more land, then bigger iron. The starting fleet is where you begin, not where you end up.
 
 ![The grain cart emptying into the swing-hopper auger at the bins on a foggy morning]({{ site.baseurl }}/assets/images/starting-farm-bins.jpg)
