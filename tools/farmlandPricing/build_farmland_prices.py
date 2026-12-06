@@ -24,10 +24,12 @@ Method
    from that sale and NDSU Extension's ND cropland survey.
 
 Price ladder ($/acre), and multiplier relative to the class-1 baseline:
-    class 0 (loamy sand,  moderate limitation): $4,500/ac -> 0.692
+    class 0 (loamy sand/water, strong limit):    $3,000/ac -> 0.462
     class 1 (sandy loam,  normal):              $6,500/ac -> 1.000  (baseline)
     class 2 (loam,        prime):               $9,000/ac -> 1.385
-    class 3 (silty clay/water, strong limit):    $3,000/ac -> 0.462
+    class 3 (silty clay,  moderate limitation): $4,500/ac -> 0.692
+(0 and 3 swapped in 0.9.2.0 to follow PF's yield potentials; same prices
+per zone, so farmlands.xml comes out unchanged.)
 
 pricePerHa is set so priceScale=1.0 == $6,500/ac exactly:
     16062 $/ha = $6,500/ac x 2.47105 ac/ha
@@ -58,16 +60,16 @@ FULL_EAST, FULL_NORTH = -97.0559409, 48.1324952
 
 # Same mapping as tools/soilMap/build_soil_map.py CLASSES.
 CLASSES = {
-    "2642511": 3, "2799686": 3,
-    "2642538": 3, "2642582": 3, "2799639": 3, "2799668": 3,
-    "2642581": 0, "2799637": 0, "2799711": 0,
+    "2642511": 0, "2799686": 0,
+    "2642538": 0, "2642582": 0, "2799639": 0, "2799668": 0,
+    "2642581": 3, "2799637": 3, "2799711": 3,
     "2642540": 1, "2642567": 1, "2799698": 1, "2799703": 1,
     "2799706": 1, "2799718": 1,
     "2642597": 2, "2799636": 2, "2799709": 2, "2799710": 2,
     "2799715": 2, "2799719": 2, "2799720": 2,
 }
 
-CLASS_ACRE_PRICE = {0: 4500, 1: 6500, 2: 9000, 3: 3000}
+CLASS_ACRE_PRICE = {0: 3000, 1: 6500, 2: 9000, 3: 4500}
 BASE_ACRE_PRICE = CLASS_ACRE_PRICE[1]
 CLASS_MULT = {c: round(p / BASE_ACRE_PRICE, 3) for c, p in CLASS_ACRE_PRICE.items()}
 PRICE_PER_HA = round(BASE_ACRE_PRICE * 2.47105)

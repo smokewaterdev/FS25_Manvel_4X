@@ -25,7 +25,7 @@ The base game charges $60,000 a hectare everywhere, about $24,000 an acre, with 
 
 A parcel's price is the blend of whatever zones it covers. The anchors are real: a March 2026 county auction sold a top-quality tract at $9,500 an acre and a poor one at $3,000. Details in [Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/).
 
-Equipment, seed, fertilizer and wages are base-game, and crop prices and yields are scaled to base-game income, so land goes a lot further here than you may be used to. See [Prices and yields]({{ site.baseurl }}/play/prices/) for what's real and what's scaled.
+Crop yields, crop prices and inputs are at real levels too, so land is cheap next to base-game maps but crops earn far less. See [Prices and yields]({{ site.baseurl }}/play/prices/) for what's real and what isn't.
 
 ## The soil under you
 
@@ -37,14 +37,17 @@ With Precision Farming installed, Manvel's soil map comes from USDA soil survey 
 
 Precision Farming names its four soil types by texture. On Manvel they stand for how the ground performs, so the name PF shows you won't match the zone's name here:
 
-| Zone | PF calls it | What it is |
-|---|---|---|
-| Prime | Loam | Well-drained silt loam and levee ground |
-| Normal | Sandy loam | The baseline: ordinary good cropland |
-| Moderately limited | Loamy sand | Mixed drainage, salinity, flood-prone ground |
-| Wet or flood-prone | Silty clay | Wet depressions, old channels, the river bottom |
+| Zone | PF calls it | Best yield, perfectly managed | What it is |
+|---|---|---:|---|
+| Prime | Loam | 125% | Well-drained silt loam and levee ground |
+| Normal | Sandy loam | 100% | The baseline: ordinary good cropland |
+| Moderately limited | Silty clay | 90% | Mixed drainage, salinity, flood-prone ground |
+| Wet or flood-prone | Loamy sand | 80% | Wet depressions, old channels, the river bottom |
 
-So when PF says part of a field is silty clay, read it as "the wet spot." The reasoning behind the table is in [Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/).
+100% is the Grand Forks County average yield. So when PF says part of a field is loamy sand, read it as "the wet spot." The reasoning behind the table is in [Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/).
+
+{: .note }
+Saves started before version 0.9.2.0 have the bottom two the other way round: silty clay is the wet spot and loamy sand the moderately limited ground. Precision Farming copies the soil map into a save when the career starts, so only a new career picks up the change. Land prices are the same either way.
 
 What that means for farming it:
 
@@ -57,6 +60,9 @@ What that means for farming it:
 The grass strips between neighboring fields belong to the farmland on one side or the other. Once you own both parcels, turn on **Allow create field**, plow the strip under, and the two fields become one. Gravel roads and ditches stay public, so you farm around those like everybody else.
 
 ## Lime, fertilizer and bags
+
+{: .note }
+Precision Farming starts prime and moderately limited ground below its target pH. Soil-sample and lime those zones before your first crop, or they yield as little as half. At co-op prices that's roughly $60–110 an acre once, then a top-up every few harvests as the pH drifts down.
 
 - **Loose solid lime and fertilizer:** the lime silo at the co-op and the lime station at the barge terminal load them straight into your spreader at 20% off. The co-op's is the one to use with a tall spreader: nothing hangs over it.
 - **Pallets:** the co-op's seed & input warehouse sells big-bag pallets of seed, fertilizer, lime, silage additive, mineral feed and road salt.

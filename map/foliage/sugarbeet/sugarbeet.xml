@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="sugarBeet" shownOnMap="true" useForFieldMissions="true">
         <mapColors default="0.6939 0.3663 0.2747 1" colorBlind="0.1329 0.2664 0.9911 1" />
-        <harvest litersPerSqm="5.78" />
+        <harvest litersPerSqm="4.615" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="true" increasesDensity="true" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="0" needsRolling="true" litersPerSqm="0.0034" isAvailable="true" />

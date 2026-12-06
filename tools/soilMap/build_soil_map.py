@@ -14,12 +14,14 @@ FULL_EAST, FULL_NORTH = -97.0559409, 48.1324952
 CENTER_LON, CENTER_LAT = -97.11109399999998, 48.09429
 
 # Precision Farming pixel values:
-# 0 loamy sand = moderate limitation; 1 sandy loam = normal productivity;
-# 2 loam = prime productivity; 3 silty clay = strong wet/flood limitation.
+# 0 loamy sand = strong wet/flood limitation; 1 sandy loam = normal productivity;
+# 2 loam = prime productivity; 3 silty clay = moderate limitation.
+# Ordered so PF's yield potentials (0.8, 1.0, 1.25, 0.9) rank like the zones.
+# Before 0.9.2.0, 0 and 3 were the other way round.
 CLASSES = {
-    "2642511": 3, "2799686": 3,  # water
-    "2642538": 3, "2642582": 3, "2799639": 3, "2799668": 3,
-    "2642581": 0, "2799637": 0, "2799711": 0,
+    "2642511": 0, "2799686": 0,  # water
+    "2642538": 0, "2642582": 0, "2799639": 0, "2799668": 0,
+    "2642581": 3, "2799637": 3, "2799711": 3,
     "2642540": 1, "2642567": 1, "2799698": 1, "2799703": 1,
     "2799706": 1, "2799718": 1,
     "2642597": 2, "2799636": 2, "2799709": 2, "2799710": 2,
@@ -86,7 +88,7 @@ if 0 in coverage.getextrema():
 output = REPO / "map" / "data" / "soilMap.png"
 soil.save(output, format="PNG", compress_level=9)
 
-palette = [(225, 202, 112), (126, 174, 105), (92, 161, 194), (164, 113, 166)]
+palette = [(164, 113, 166), (126, 174, 105), (92, 161, 194), (225, 202, 112)]
 preview = Image.new("RGB", soil.size)
 preview.putdata([palette[value] for value in soil.getdata()])
 preview.save(Path(__file__).with_name("soilMap_preview.png"), format="PNG", compress_level=9)
