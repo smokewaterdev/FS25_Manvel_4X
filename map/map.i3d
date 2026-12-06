@@ -2149,7 +2149,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="371" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="1069.51 63.626 77.8283" rotation="148.441 58.19 180" visibility="false" nodeId="372" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="972.252 134.545 131.339" rotation="158.733 50.1237 -180" visibility="false" nodeId="372" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="374" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="45" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -37750,7 +37750,7 @@
       <ReferenceNode name="shagbarkHickory_stage04" translation="635.687 10.395 -2839.05" rotation="0 69.29 0" scale="1.0067 1.0067 1.0067" referenceId="661" nodeId="138211"/>
     </TransformGroup>
     <TransformGroup name="roadSystem" translation="274.869 32.16 -177.953" nodeId="138215">
-      <TransformGroup name="stop" lockedgroup="true" translation="-1485 -0.371738 -1151.95" rotation="0 -90 0" nodeId="138216">
+      <TransformGroup name="stop" lockedgroup="true" translation="-1483.49 -0.395111 -1149.76" rotation="0 -90 0" nodeId="138216">
         <TransformGroup name="joint" joint="true" breakableJoint="true" jointBreakForce="25" jointBreakTorque="25" rotMinX="0" rotMaxX="0" transMinX="0" transMaxX="0" rotMinY="0" rotMaxY="0" transMinY="0" transMaxY="0" rotMinZ="0" rotMaxZ="0" transMinZ="0" transMaxZ="0" clipDistance="88" nodeId="138217">
           <Shape name="colMain" translation="-1.62773e-05 -1.90735e-06 0" rotation="0.000605447 5.00896e-06 1.0422e-10" shapeId="2" dynamic="true" collisionFilterMask="0xfffffbff" nodeId="138218" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="34">
             <Shape name="octagonalSign" translation="0 -0.125 0" shapeId="3" clipDistance="120" nodeId="138219" castsShadows="true" receiveShadows="true" materialIds="46"/>
@@ -37758,7 +37758,7 @@
           </Shape>
         </TransformGroup>
       </TransformGroup>
-      <TransformGroup name="yield" lockedgroup="true" translation="-1430.86 0.381214 449.949" rotation="-0 90 0" nodeId="138221">
+      <TransformGroup name="yield" lockedgroup="true" translation="-1430.73 0.312481 449.431" rotation="-0 90 0" nodeId="138221">
         <TransformGroup name="joint" joint="true" breakableJoint="true" jointBreakForce="25" jointBreakTorque="25" rotMinX="0" rotMaxX="0" transMinX="0" transMaxX="0" rotMinY="0" rotMaxY="0" transMinY="0" transMaxY="0" rotMinZ="0" rotMaxZ="0" transMinZ="0" transMaxZ="0" clipDistance="88" nodeId="138222">
           <Shape name="colMain" translation="9.50722e-06 0 0" rotation="0.000625728 -5.14962e-06 -6.66986e-09" shapeId="5" dynamic="true" collisionFilterMask="0xfffffbff" nodeId="138223" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="34">
             <Shape name="triangleSign" shapeId="6" clipDistance="120" nodeId="138224" castsShadows="true" receiveShadows="true" materialIds="46"/>
@@ -37766,7 +37766,7 @@
           </Shape>
         </TransformGroup>
       </TransformGroup>
-      <TransformGroup name="yield" lockedgroup="true" translation="-1447.29 0.368423 462.355" rotation="-0 -90 0" nodeId="138226">
+      <TransformGroup name="yield" lockedgroup="true" translation="-1446.93 0.341496 463.201" rotation="-0 -90 0" nodeId="138226">
         <TransformGroup name="joint" joint="true" breakableJoint="true" jointBreakForce="25" jointBreakTorque="25" rotMinX="0" rotMaxX="0" transMinX="0" transMaxX="0" rotMinY="0" rotMaxY="0" transMinY="0" transMaxY="0" rotMinZ="0" rotMaxZ="0" transMinZ="0" transMaxZ="0" clipDistance="88" nodeId="138227">
           <Shape name="colMain" translation="0.00056026 0.00935745 -0.0012207" rotation="2.90827 -1.28092 -7.51395" shapeId="5" dynamic="true" collisionFilterMask="0xfffffbff" nodeId="138228" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="34">
             <Shape name="triangleSign" shapeId="6" clipDistance="120" nodeId="138229" castsShadows="true" receiveShadows="true" materialIds="46"/>
@@ -37774,7 +37774,7 @@
           </Shape>
         </TransformGroup>
       </TransformGroup>
-      <TransformGroup name="twoDirection" lockedgroup="true" translation="-1470.9 -0.368855 -1157.99" rotation="0 -90 0" nodeId="138231">
+      <TransformGroup name="twoDirection" lockedgroup="true" translation="-1469.94 -0.482016 -1157.09" rotation="0 -90 0" nodeId="138231">
         <TransformGroup name="joint" joint="true" breakableJoint="true" jointBreakForce="25" jointBreakTorque="25" rotMinX="0" rotMaxX="0" transMinX="0" transMaxX="0" rotMinY="0" rotMaxY="0" transMinY="0" transMaxY="0" rotMinZ="0" rotMaxZ="0" transMinZ="0" transMaxZ="0" clipDistance="88" nodeId="138232">
           <Shape name="colMain" translation="-1.751e-05 0 0" rotation="0.000368244 -1.53017e-05 1.00053e-08" shapeId="8" dynamic="true" collisionFilterMask="0xfffffbff" nodeId="138233" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="34">
             <Shape name="rectangularSign" translation="-1e-06 0 0.018245" shapeId="9" clipDistance="120" nodeId="138234" castsShadows="true" receiveShadows="true" materialIds="46"/>
@@ -37791,7 +37791,7 @@
           </Shape>
         </TransformGroup>
       </TransformGroup>
-      <TransformGroup name="yield" lockedgroup="true" translation="-1415.72 0.469715 2066" rotation="180 -83.2823 -180" nodeId="138242">
+      <TransformGroup name="yield" lockedgroup="true" translation="-1415.27 0.448784 2067.29" rotation="-180 -83.2823 180" nodeId="138242">
         <TransformGroup name="joint" joint="true" breakableJoint="true" jointBreakForce="25" jointBreakTorque="25" rotMinX="0" rotMaxX="0" transMinX="0" transMaxX="0" rotMinY="0" rotMaxY="0" transMinY="0" transMaxY="0" rotMinZ="0" rotMaxZ="0" transMinZ="0" transMaxZ="0" clipDistance="88" nodeId="138243">
           <Shape name="colMain" translation="0.000289917 0 -0.00012207" rotation="0.000626166 -3.15896e-05 -1.46631e-09" shapeId="5" dynamic="true" collisionFilterMask="0xfffffbff" nodeId="138244" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="34">
             <Shape name="triangleSign" shapeId="6" clipDistance="120" nodeId="138245" castsShadows="true" receiveShadows="true" materialIds="46"/>
@@ -37912,7 +37912,7 @@
           </Shape>
         </TransformGroup>
       </TransformGroup>
-      <TransformGroup name="stop" lockedgroup="true" translation="770.168 -0.513685 275.953" rotation="6.33448e-07 -0.825254 -2.73288e-05" nodeId="138321">
+      <TransformGroup name="stop" lockedgroup="true" translation="770.798 -0.572401 275.367" rotation="6.33448e-07 -0.825254 -2.73288e-05" nodeId="138321">
         <TransformGroup name="joint" joint="true" breakableJoint="true" jointBreakForce="25" jointBreakTorque="25" rotMinX="0" rotMaxX="0" transMinX="0" transMaxX="0" rotMinY="0" rotMaxY="0" transMinY="0" transMaxY="0" rotMinZ="0" rotMaxZ="0" transMinZ="0" transMaxZ="0" clipDistance="88" nodeId="138322">
           <Shape name="colMain" translation="0 0 -3.24249e-05" rotation="0.000604858 -7.47052e-07 -2.38225e-08" shapeId="2" dynamic="true" collisionFilterMask="0xfffffbff" nodeId="138323" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="34">
             <Shape name="octagonalSign" translation="0 -0.125 0" shapeId="3" clipDistance="120" nodeId="138324" castsShadows="true" receiveShadows="true" materialIds="46"/>
@@ -40087,10 +40087,10 @@
           <TransformGroup name="aiSplines" nodeId="146716"/>
         </TransformGroup>
         <ReferenceNode name="easyShed01" translation="-37.5392 -0.465134 1.04514" rotation="-180 32.0369 -180" referenceId="845" nodeId="146717"/>
-        <ReferenceNode name="letterBox06" translation="46.0293 0.21925 -123.02" rotation="180 -1.86693e-05 180" referenceId="853" nodeId="146762"/>
+        <ReferenceNode name="letterBox06" translation="45.9537 0.119694 -121.756" rotation="-180 -1.86693e-05 -180" referenceId="853" nodeId="146762"/>
         <ReferenceNode name="streetLight01" translation="45.5699 0.0326424 -83.6604" referenceId="854" nodeId="146797"/>
         <ReferenceNode name="streetLight01" translation="45.5699 0.0326424 -70.8203" referenceId="854" nodeId="146817"/>
-        <ReferenceNode name="streetLamp02" translation="47.5794 0.146282 -121.379" rotation="0 88.9437 0" referenceId="796" nodeId="146837"/>
+        <ReferenceNode name="streetLamp02" translation="58.5721 0.0689659 -119.389" rotation="0 -90 0" referenceId="796" nodeId="146837"/>
         <ReferenceNode name="streetLamp02" translation="106.395 0.0584602 -1.1868" rotation="180 -21.678 -180" referenceId="796" nodeId="146854"/>
         <ReferenceNode name="electricalBox01" translation="31.137 0.167538 -119.314" rotation="0 -10.1982 0" referenceId="855" nodeId="146996" referenceChildPath="0>"/>
       </TransformGroup>
@@ -40113,7 +40113,7 @@
           <Shape name="barbedWire" shapeId="151" clipDistance="65" nodeId="147015" castsShadows="true" receiveShadows="true" materialIds="14"/>
           <Shape name="col" shapeId="152" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="147016" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="34"/>
         </TransformGroup>
-        <ReferenceNode name="bridgeRiver_lod" translation="291.947 7.4 571.955" rotation="0.0197823 58.0396 0" referenceId="865" nodeId="147049"/>
+        <ReferenceNode name="bridgeRiver_lod" translation="291.947 7.2 571.955" rotation="0.0197823 58.0396 0" referenceId="865" nodeId="147049"/>
         <ReferenceNode name="vehicleBarge" translation="435.032 -4.1633 685.43" rotation="-180 -36.5048 -180" referenceId="866" nodeId="147130"/>
         <ReferenceNode name="grainBargeTerminal02" translation="427.904 1.2503 620.204" rotation="180 53.2292 180" referenceId="867" nodeId="147227"/>
         <Shape name="ShipMover_bargeRiverManvel" translation="-1154.88 -4.5666 -1877.59" shapeId="153" nodeId="147259" castsShadows="false" receiveShadows="false" nonRenderable="true" distanceBlending="false" renderedInViewports="false">

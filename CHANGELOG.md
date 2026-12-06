@@ -50,6 +50,19 @@ Changes since `0.9.1.1` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Added
+- **GIANTS Editor scripts for road cleanup** in `tools/geScripts/`:
+  `Manvel_FlattenRoadBySpline.lua` levels the terrain across a road along
+  its centerline spline (smoothed profile, blended shoulders), and
+  `Manvel_CleanRoadFoliageBySpline.lua` clears foliage off the road with a
+  natural edge and can refill a grass band beside it, and
+  `Manvel_PaintRoadTextureBySpline.lua` paints a terrain texture along it by
+  width, optionally only over one kind of ground (grass to gravel, say),
+  with a scattered edge. Authoring tools only;
+  nothing ships in the mod.
+
+  **Save compatibility:** n/a, tools only.
+
 ### Changed
 - **Field crops at real numbers, calibrated for Precision Farming.**
   `tools/cropEconomy/build_crop_economy.py` now drops the 0.9.1.1 scaling:
