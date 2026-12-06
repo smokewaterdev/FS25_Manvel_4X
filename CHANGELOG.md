@@ -57,6 +57,20 @@ this section's contents under a new version heading (and bump
   the base for automated meadow/edge cleanup along fields. Splines are
   editor reference only, with no gameplay effect. **Save-safe:** existing
   saves continue fine.
+- **GE script to paint field edges** (`tools/geScripts/Manvel_PaintFieldEdgeFoliageBySpline.lua`):
+  paints meadow outward from the crop edge along those splines to a set
+  width, only on grass ground by default, stopping at the neighbouring
+  field's edge, then clears ground cover 0.5 m inside the edge (crops are
+  never touched). Tool only; nothing in the map changes until it's run in
+  GE. **Save-safe.**
+
+### Changed
+- **Clean meadow edges on every field**: meadow repainted along all field
+  edges with the new script, starting exactly at the crop edge, so the old
+  stair-stepped meadow along field borders is gone, including around
+  field21's forest island. **Save-safe:** existing saves continue fine but keep their
+  old edges, since foliage is stored in the savegame; the new edges show in
+  new careers.
 
 ## [0.9.2.0] - 2026-12-06
 
