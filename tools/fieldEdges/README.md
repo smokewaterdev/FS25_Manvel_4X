@@ -47,6 +47,30 @@ bank, and the yard by farmHouse04. Placeables are not excluded, so tidy
 yards by hand in GE where meadow shows through. Running it again does
 nothing once everything is filled.
 
+## `build_edge_splines.py`
+
+    python tools/fieldEdges/build_edge_splines.py
+
+Writes `tools/fieldEdges/fieldEdgeSplines.i3d`: a `fieldEdgeSplines` group
+with one closed spline exactly on the edge of every field polygon in
+`map.i3d`, for spline-based edge tools in GE (clear/paint foliage along a
+spline). It doesn't touch `map.i3d`. In GE, use File > Import on the file,
+then save, and the curves land in `map.i3d.shapes` like any other spline.
+The output file is gitignored, like the traffic staging files.
+
+- No offset. The splines sit right on the edge because some fields are only
+  ~10 m apart (fields 32/34, 30/31 and others) and the map is built for
+  merging fields, so an outward offset would push into the neighbour.
+- Linear, not cubic, so corners and utility-pole notches stay sharp. Every
+  original polygon vertex is kept; straight sides get extra points every 2 m
+  so the curve follows the terrain (heights from `dem.png`).
+- Field21's forest island becomes a second loop, `field21EdgeHole1`. The
+  zero-width keyhole slit that joins it to the outside gets no spline.
+
+On 2026-12-06: 41 splines on 40 fields, 105.9 km of edge, 54,616 control
+points. Each loop matches its polygon to under 0.001 m^2. When fields
+change, delete the `fieldEdgeSplines` group in GE, rerun, and import again.
+
 ## `gdm.py`
 
 A small numpy GDM codec written from the format notes in

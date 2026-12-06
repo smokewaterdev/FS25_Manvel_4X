@@ -50,6 +50,14 @@ Changes since `0.9.2.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Added
+- **Field-edge splines** (`tools/fieldEdges/build_edge_splines.py`): one
+  closed spline exactly on every field edge (41 loops on 40 fields, including
+  field21's forest island), written to an import file for GIANTS Editor as
+  the base for automated meadow/edge cleanup along fields. Splines are
+  editor reference only, with no gameplay effect. **Save-safe:** existing
+  saves continue fine.
+
 ## [0.9.2.0] - 2026-12-06
 
 ### Added
