@@ -41,9 +41,7 @@ Grab the zip from the [Releases page](https://github.com/smokewaterdev/FS25_Manv
 
 ## You'll also need
 
-One mod fills out the co-op. Manvel won't load without it:
-
-- [Grain Silo System](https://www.farming-simulator.com/mod.php?mod_id=335921&title=fs2025) (ModHub)
+Nothing. Since 0.9.3 Manvel has no required mods.
 
 ## Recommended, not required
 

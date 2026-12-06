@@ -72,9 +72,10 @@ this section's contents under a new version heading (and bump
   sets every control point of the selected splines to terrain height plus
   a lift, so traffic splines that meet in x/z also meet in height after
   terrain edits. Tool only. **Save-safe.**
-- **Anhydrous ammonia at the co-op.** Loaded from the road side of the
-  propane tanks: a second trigger outside the east fence, while propane
-  keeps its trigger on the yard side and the tank model is unchanged. The
+- **Anhydrous ammonia at the co-op**, from its own bulk tank beside the
+  propane tank (relabelled ANHYDROUS AMMONIA with UN 1005 placards, its own
+  texture in `assets/manvelCoop/`), loaded from the yard side of the
+  bollards. The
   map defines the `ANHYDROUS` fill and spray types itself
   (`map/config/fillTypes.xml`, `map/config/sprayTypes.xml`), so anhydrous
   equipment mods (nurse tanks, toolbars) work without a separate anhydrous
@@ -84,10 +85,38 @@ this section's contents under a new version heading (and bump
   Configurator it counts as 82% nitrogen fertilizer; the Configurator also
   offers it at the liquid fertilizer tank and in liquid fertilizer
   sprayers. If a player also runs an anhydrous add-on, FS25 merges the two
-  definitions. **Save-safe:** a new preplaced placeable, so it appears in
-  existing saves too.
+  definitions. **New careers only:** existing saves delete preplaced
+  placeables they don't already have (`No entry defined for map preplaced
+  placeable ... Deleting preplaced placeable!` in the log), so a save started
+  on 0.9.2 or earlier won't get the anhydrous trigger. Everything else in the
+  save is unaffected.
+- **Grain storage at the co-op elevator.** Dump into the grate under the
+  elevator's middle spout and load it back out from that spout; 500,000 L
+  per farm, with a small daily storage fee. Takes anything a tipper can
+  carry (FS25's bulk category): grain, root crops, seed, fertilizer, lime,
+  feed, silage, chaff and the rest. **New careers only**, for the same
+  reason as the anhydrous trigger; existing saves continue fine without it.
+- **Bulk seed at the co-op**, from the elevator's lime and fertilizer
+  spout at base price, cheaper than the warehouse's big bags (1.15).
+  Reaches existing saves (same placeable as lime and fertilizer).
+- **TMR and pig food at the co-op**, loaded in bulk from the elevator's
+  truck spout over the concrete, at base price. Part of the same placeable
+  as lime and fertilizer, so it reaches existing saves too.
 
 ### Changed
+- **The co-op is now the base-game mapUS grain elevator, and Manvel has no
+  required mods.** Grain Silo System only furnished the co-op's silo model,
+  so it's gone. The elevator runs on GIANTS' own trigger set for that model
+  (`grainElevatorTriggers.i3d`), split into four placeables by spot along the
+  drive-through: grain sells into the pit in the shed (same prices and
+  price-drop behaviour as before), lime and fertilizer load from the west
+  spout (replacing the co-op lime station, still 0.8 price), storage sits at
+  the middle spout, and TMR and pig food at the truck spout. **Save-safe**
+  (tested in an existing save): the selling point and the inputs point
+  (lime, fertilizer, TMR, pig food) reuse the old co-op silo's and lime
+  station's placeable uniqueIds, so existing saves keep them, and they load
+  at the new spots, not where the old silo and lime station stood. Storage
+  is new careers only (see Added).
 - **Clean meadow edges on every field**: meadow repainted along all field
   edges with the new script, starting exactly at the crop edge, so the old
   stair-stepped meadow along field borders is gone, including around
@@ -98,14 +127,21 @@ this section's contents under a new version heading (and bump
   the base-game Meridian liquid flat-bottom tank, the same model
   Liquidstorage's herbicide tank was built on and the one the liquid
   fertilizer buy point already uses. It still sells herbicide exactly as
-  before. Grain Silo System is now the only required mod. **Save-safe:** the
+  before. Grain Silo System was then the only required mod (now none, see above). **Save-safe:** the
   tank keeps its placeable uniqueId, so existing saves continue fine and
   Liquidstorage can be removed from the mods folder.
+- **Co-op propane rebuilt and the yard reworked**: propane and anhydrous
+  each have a single bulk tank in its own bollarded bay,
+  with the fill trigger on the yard side; the diesel tank moved; the
+  single large scale is replaced by two small ones, inbound on the entry
+  and outbound on the exit leg of the one-way loop through the elevator.
+  **Save-safe** except the outbound scale, which is new careers only: the
+  propane, anhydrous and inbound-scale placeables keep their uniqueIds.
 - **Co-op tank row moved toward the road**: the herbicide and liquid
-  fertilizer tanks and the lime station now sit 11-17 m further east at the
+  fertilizer tanks now sit 11-17 m further east at the
   north edge of the yard, opening up the middle of the yard. **Save-safe:**
-  existing saves keep them where they were, since the savegame stores
-  placeable positions; new careers get the new layout.
+  preplaced placeables load at the map's positions, so existing saves get
+  the new layout too (seen with the co-op elevator conversion).
 
 ### Fixed
 - **Traffic dead-end at the map edge** (`primaryRoad09_seg0_laneA` into

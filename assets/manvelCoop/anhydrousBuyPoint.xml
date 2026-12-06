@@ -9,9 +9,8 @@
 <placeable type="buyingStation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/placeable.xsd">
     <storeData><name>Manvel Cooperative - Anhydrous Ammonia</name><image>$data/placeables/meridian/fuelTank25000L/store_fuelTank25000L.png</image><price>0</price><canBeSold>false</canBeSold><showInStore>false</showInStore><lifetime>1000</lifetime><rotation>0</rotation><brand>NONE</brand><species>PLACEABLE</species><category>placeableMisc</category></storeData>
     <base><filename>assets/manvelCoop/propaneBuyPoint.i3d</filename><boughtWithFarmland>false</boughtWithFarmland><canBeRenamed>false</canBeRenamed></base>
-    <deletedNodes><deletedNode node="tanks"/><deletedNode node="poles"/></deletedNodes>
     <buyingStation node="buyingStation" supportsExtension="false"><loadTrigger triggerNode="gasStationTrigger" fillTypes="ANHYDROUS" fillLitersPerSecond="500" infiniteCapacity="true"/><fillType name="ANHYDROUS" priceScale="1"/></buyingStation>
     <hotspots><hotspot type="LOADING" linkNode="mapPosition" teleportNode="mapPosition"/></hotspots>
     <triggerMarkers><triggerMarker node="gasStationTrigger" filename="$data/shared/assets/marker/markerIconLoad.i3d"/></triggerMarkers>
-    <i3dMappings><i3dMapping id="buyingStation" node="0>0"/><i3dMapping id="gasStationTrigger" node="0>0|0"/><i3dMapping id="mapPosition" node="0>0|1"/><i3dMapping id="tanks" node="0>1"/><i3dMapping id="poles" node="0>2"/></i3dMappings>
+    <i3dMappings><i3dMapping id="buyingStation" node="0>0"/><i3dMapping id="gasStationTrigger" node="0>0|0"/><i3dMapping id="mapPosition" node="0>0|1"/></i3dMappings>
 </placeable>

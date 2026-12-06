@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeable type="silo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="$data/shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>Manvel Cooperative Storage</name>
+        <image>$data/store/store_empty.png</image>
+        <price>0</price>
+        <canBeSold>false</canBeSold>
+        <showInStore>false</showInStore>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>placeableMisc</category>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>$data/placeables/mapUS/sellingPoints/grainElevatorTriggers/grainElevatorTriggers.i3d</filename>
+        <canBeDeleted>false</canBeDeleted>
+    </base>
+
+    <!-- One of four placeables on GIANTS' trigger set for the mapUS grain elevator
+         (grainElevatorTriggers.i3d), which is laid out in the elevator model's own
+         coordinates. Each keeps only the nodes for its spot and deletes the rest:
+           spots 1 and 3, both spouts:       elevatorInputsBuyPoint.xml
+               (train spout 7.1 m: lime, fertilizer; truck spout 5.8 m: TMR, pig food)
+           spot 2, middle spout and grate:   elevatorStorage.xml (shifted 6.7 m along the lane)
+           spot 4, truck pit in the shed:    manvelCoop.xml
+         The other three sit exactly on the elevator's transform. The grain grates are
+         placed in map.i3d as references, so nothing here loads a second one. -->
+
+    <deletedNodes>
+        <deletedNode node="trailerLoading"/>
+        <deletedNode node="trailerUnloading"/>
+        <deletedNode node="teleportNode"/>
+    </deletedNodes>
+
+    <placement useRandomYRotation="false" useManualYRotation="true"/>
+    <clearAreas/>
+    <leveling/>
+    <indoorAreas/>
+
+    <hotspots>
+        <hotspot type="UNLOADING" linkNode="unloadMarkerTrain" teleportNode="unloadMarkerTrain"/>
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="unloadMarkerTrain" filename="$data/shared/assets/marker/markerIconUnload.i3d" adjustToGround="true"/>
+    </triggerMarkers>
+
+    <infoTrigger triggerNode="infoTrigger" showAllPlayers="true"/>
+
+    <silo>
+        <loadingStation supportsExtension="false">
+            <loadTrigger triggerNode="loadingTriggerTrain" dischargeNode="dischargeNodeTrain" fillLitersPerSecond="1500" fillTypeCategories="BULK">
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffectTrain" materialType="pipe" fadeTime="0.5" maxBending="0" shapeScaleSpread="1 1 1 0" controlPoint="7.25 0 0 0"/>
+                <effectNode effectNode="pipeEffectSmokeTrain" materialType="unloadingSmoke" fadeTime="0.5"/>
+            </loadTrigger>
+        </loadingStation>
+        <unloadingStation supportsExtension="false">
+            <unloadTrigger exactFillRootNode="unloadNodeTrain" fillTypeCategories="BULK"/>
+        </unloadingStation>
+        <storages perFarm="true">
+            <storage fillTypeCategories="BULK" capacity="500000" costsPerFillLevelAndDay="0.005" isExtension="false"/>
+        </storages>
+    </silo>
+
+    <i3dMappings>
+        <i3dMapping id="trainLoading" node="0>0"/>
+        <i3dMapping id="loadingTriggerTrain" node="0>0|0"/>
+        <i3dMapping id="dischargeNodeTrain" node="0>0|1"/>
+        <i3dMapping id="pipeEffectTrain" node="0>0|2|0"/>
+        <i3dMapping id="pipeEffectSmokeTrain" node="0>0|2|1"/>
+        <i3dMapping id="trainUnloading" node="0>1"/>
+        <i3dMapping id="unloadNodeTrain" node="0>1|0"/>
+        <i3dMapping id="unloadMarkerTrain" node="0>1|1"/>
+        <i3dMapping id="trailerLoading" node="0>2"/>
+        <i3dMapping id="loadingTriggerTrailer" node="0>2|0"/>
+        <i3dMapping id="dischargeNodeTrailer" node="0>2|1"/>
+        <i3dMapping id="loadNodeAI" node="0>2|2"/>
+        <i3dMapping id="pipeEffectTrailer" node="0>2|3|0"/>
+        <i3dMapping id="pipeEffectSmokeTrailer" node="0>2|3|1"/>
+        <i3dMapping id="trailerUnloading" node="0>3"/>
+        <i3dMapping id="unloadNodeTrailer" node="0>3|0"/>
+        <i3dMapping id="unloadMarkerTrailer" node="0>3|1"/>
+        <i3dMapping id="unloadNodeAI" node="0>3|2"/>
+        <i3dMapping id="unloadAISpline" node="0>3|3"/>
+        <i3dMapping id="palletTrigger" node="0>3|4"/>
+        <i3dMapping id="baleTrigger" node="0>3|5"/>
+        <i3dMapping id="teleportNode" node="0>4"/>
+        <i3dMapping id="infoTrigger" node="0>5"/>
+    </i3dMappings>
+</placeable>

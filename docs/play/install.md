@@ -25,13 +25,7 @@ The file has to be named exactly `FS25_Manvel_4X.zip`. FS25 rejects mod zips wit
 
 ## Required mods
 
-Manvel won't load without this one. Grain Silo System furnishes the co-op's grain elevator. It's free on ModHub.
-
-| Mod | Where |
-|---|---|
-| Grain Silo System | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=335921&title=fs2025) |
-
-FS25 doesn't download dependencies for you in single player. The game will tell you one is missing, but you have to put the zip in your mods folder yourself.
+None. Since 0.9.3 Manvel loads with nothing but the base game.
 
 ## Recommended mods
 
