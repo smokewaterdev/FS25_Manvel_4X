@@ -46,9 +46,11 @@ on the new version or needs a fresh start. Don't assume — call it out.
 
 ## [Unreleased]
 
-Changes since `0.9.1.1` that haven't shipped in a tagged release yet. Move
+Changes since `0.9.2.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
+
+## [0.9.2.0] - 2026-12-06
 
 ### Added
 - **GIANTS Editor scripts for road cleanup** in `tools/geScripts/`:
@@ -64,6 +66,27 @@ this section's contents under a new version heading (and bump
   **Save compatibility:** n/a, tools only.
 
 ### Changed
+- **Road visual overhaul.** Roadbeds flattened across their width with
+  blended shoulders, roadside grass and meadow cleared off the gravel with a
+  natural edge, and road textures repainted, all done along the road
+  splines with the new `tools/geScripts` scripts. Touches `dem.png`, the
+  terrain weight maps, `densityMap_fruits.gdm`,
+  `densityMap_groundFoliage.gdm`, `map.i3d` and the terrain caches.
+
+  **Save compatibility:** safe to continue, but an existing save only picks
+  up the new road textures. A save keeps its own copy of the terrain and of
+  the foliage (crops included), so the flattened roadbeds and cleaned verges
+  appear in new careers only.
+
+- **Website: "How real is it?" page** under Playing Manvel, sorting what's
+  real, what's translated to fit FS25, what's plausible but invented (the
+  public sites, the river bridge, the starting farm) and what still isn't
+  real. "Working the ground" now tells players that Precision Farming starts
+  prime and moderately limited ground below target pH, so soil-sample and
+  lime before the first crop.
+
+  **Save compatibility:** website only, nothing in the mod changed.
+
 - **AutoDrive network updated from playtesting.** `AutoDrive_init_config.xml`
   replaced with the network from the test save: 3,864 waypoints (was 3,897),
   and the "Farm Silo" marker renamed "Farm Grain Bins".
