@@ -63,6 +63,29 @@ this section's contents under a new version heading (and bump
   field's edge, then clears ground cover 0.5 m inside the edge (crops are
   never touched). Tool only; nothing in the map changes until it's run in
   GE. **Save-safe.**
+- **GE script to check traffic splines** (`tools/geScripts/Manvel_CheckTrafficSplineEnds.lua`):
+  read-only; lists every traffic spline end that doesn't meet another
+  spline's start (FS25's "dead-end found" rule) with the nearest candidate
+  and the gap, so broken joins show up in the editor instead of only in
+  the game log. Tool only. **Save-safe.**
+- **GE script to snap splines to terrain** (`tools/geScripts/Manvel_SnapSplinesToTerrain.lua`):
+  sets every control point of the selected splines to terrain height plus
+  a lift, so traffic splines that meet in x/z also meet in height after
+  terrain edits. Tool only. **Save-safe.**
+- **Anhydrous ammonia at the co-op.** Loaded from the road side of the
+  propane tanks: a second trigger outside the east fence, while propane
+  keeps its trigger on the yard side and the tank model is unchanged. The
+  map defines the `ANHYDROUS` fill and spray types itself
+  (`map/config/fillTypes.xml`, `map/config/sprayTypes.xml`), so anhydrous
+  equipment mods (nurse tanks, toolbars) work without a separate anhydrous
+  add-on, and nothing new is required. Priced from DTN's November 2026
+  retail average ($1,011/ton, $0.62/lb N), cheaper per pound of N than the
+  map's other fertilizers. With Precision Farming and the [TR] PF
+  Configurator it counts as 82% nitrogen fertilizer; the Configurator also
+  offers it at the liquid fertilizer tank and in liquid fertilizer
+  sprayers. If a player also runs an anhydrous add-on, FS25 merges the two
+  definitions. **Save-safe:** a new preplaced placeable, so it appears in
+  existing saves too.
 
 ### Changed
 - **Clean meadow edges on every field**: meadow repainted along all field
@@ -78,6 +101,11 @@ this section's contents under a new version heading (and bump
   before. Grain Silo System is now the only required mod. **Save-safe:** the
   tank keeps its placeable uniqueId, so existing saves continue fine and
   Liquidstorage can be removed from the mods folder.
+- **Co-op tank row moved toward the road**: the herbicide and liquid
+  fertilizer tanks and the lime station now sit 11-17 m further east at the
+  north edge of the yard, opening up the middle of the yard. **Save-safe:**
+  existing saves keep them where they were, since the savegame stores
+  placeable positions; new careers get the new layout.
 
 ## [0.9.2.0] - 2026-12-06
 

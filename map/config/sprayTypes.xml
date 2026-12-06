@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!--
+    Manvel's extra spray types, loaded from map.xml <sprayTypes>. The base
+    game's own spray types load first and aren't repeated here.
+
+    ANHYDROUS: anhydrous ammonia (82% N), applied as fertilizer. Its fill type
+    is in fillTypes.xml. litersPerSecond 0.0066 = about 238 L/ha (the game's
+    L/ha is litersPerSecond x 36,000), 147 kg NH3 or 121 kg N per hectare,
+    roughly 108 lb N per acre. With Precision Farming, map.xml sets the rate.
+-->
+<map>
+    <sprayTypes>
+        <sprayType name="ANHYDROUS" litersPerSecond="0.0066" type="FERTILIZER" sprayGroundType="FERTILIZER" />
+    </sprayTypes>
+</map>
