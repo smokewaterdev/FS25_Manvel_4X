@@ -64,6 +64,13 @@ this section's contents under a new version heading (and bump
   **Save compatibility:** n/a, tools only.
 
 ### Changed
+- **AutoDrive network updated from playtesting.** `AutoDrive_init_config.xml`
+  replaced with the network from the test save: 3,864 waypoints (was 3,897),
+  and the "Farm Silo" marker renamed "Farm Grain Bins".
+
+  **Save compatibility:** safe to continue. AutoDrive only loads this file
+  into a new save; existing saves keep their own network.
+
 - **Field crops at real numbers, calibrated for Precision Farming.**
   `tools/cropEconomy/build_crop_economy.py` now drops the 0.9.1.1 scaling:
   - Base yields are half the real average, so 100% on the PF yield map is

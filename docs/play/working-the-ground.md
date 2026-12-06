@@ -61,6 +61,9 @@ The grass strips between neighboring fields belong to the farmland on one side o
 
 ## Lime, fertilizer and bags
 
+{: .note }
+Precision Farming starts prime and moderately limited ground below its target pH. Soil-sample and lime those zones before your first crop, or they yield as little as half. At co-op prices that's roughly $60–110 an acre once, then a top-up every few harvests as the pH drifts down.
+
 - **Loose solid lime and fertilizer:** the lime silo at the co-op and the lime station at the barge terminal load them straight into your spreader at 20% off. The co-op's is the one to use with a tall spreader: nothing hangs over it.
 - **Pallets:** the co-op's seed & input warehouse sells big-bag pallets of seed, fertilizer, lime, silage additive, mineral feed and road salt.
 - **Single bags:** seed, fertilizer, lime and road salt bags are in the shop under Objects, bought 1–8 at a time and hauled home yourself.
