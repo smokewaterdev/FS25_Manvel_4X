@@ -762,7 +762,6 @@
     <File fileId="638" filename="$data/shared/groundHeightNoise.dds"/>
     <File fileId="872" filename="$data/shared/window_diffuse.dds"/>
     <File fileId="718" filename="../../FS25_GrainSiloSystem/grainSilo.i3d"/>
-    <File fileId="714" filename="../../FS25_Liquidstorage/Herbizid.i3d"/>
     <File fileId="645" filename="../assets/background_terrain/background_terrain.i3d"/>
     <File fileId="792" filename="../assets/manvelCoop/buyPointTrigger.i3d"/>
     <File fileId="716" filename="../assets/manvelCoop/dieselBuyPoint.i3d"/>
@@ -2149,7 +2148,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="412" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="727.575 31.1783 -736.962" rotation="165.604 -14.1427 -180" visibility="false" nodeId="413" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="641.696 503.365 -785.479" rotation="-55.8782 -44.532 1.68423e-07" visibility="false" nodeId="413" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="415" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="45" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -38016,7 +38015,7 @@
         </TransformGroup>
         <TransformGroup name="preplaced_Herbizid" lockedgroup="true" translation="34.7722 0.0594905 -133.56" nodeId="139150">
           <TransformGroup name="placeable" nodeId="139151">
-            <ReferenceNode name="Herbizid" rotation="3.20834e-16 0 -1.19531e-10" referenceId="714" nodeId="139342"/>
+            <ReferenceNode name="herbicideTank" rotation="3.20834e-16 0 -1.19531e-10" referenceId="715" nodeId="139342"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="139464"/>
           <TransformGroup name="aiSplines" nodeId="139465"/>
@@ -42510,7 +42509,7 @@
         <TransformGroup name="parkedCar" translation="-1314 32.206 363" nodeId="149599"/>
       </TransformGroup>
     </TransformGroup>
-    <TransformGroup name="fieldEdgeSplines" nodeId="149600">
+    <TransformGroup name="fieldEdgeSplines" visibility="false" nodeId="149600">
       <Shape name="field1Edge" translation="-148.505 0 -1493.65" shapeId="317" nodeId="149601" castsShadows="false" receiveShadows="false"/>
       <Shape name="field2Edge" translation="95.8566 0 1549.04" shapeId="318" nodeId="149602" castsShadows="false" receiveShadows="false"/>
       <Shape name="field3Edge" translation="271.958 0 1554.76" shapeId="319" nodeId="149603" castsShadows="false" receiveShadows="false"/>

@@ -71,6 +71,13 @@ this section's contents under a new version heading (and bump
   field21's forest island. **Save-safe:** existing saves continue fine but keep their
   old edges, since foliage is stored in the savegame; the new edges show in
   new careers.
+- **Liquidstorage is no longer required.** The co-op's herbicide tank is now
+  the base-game Meridian liquid flat-bottom tank, the same model
+  Liquidstorage's herbicide tank was built on and the one the liquid
+  fertilizer buy point already uses. It still sells herbicide exactly as
+  before. Grain Silo System is now the only required mod. **Save-safe:** the
+  tank keeps its placeable uniqueId, so existing saves continue fine and
+  Liquidstorage can be removed from the mods folder.
 
 ## [0.9.2.0] - 2026-12-06
 
