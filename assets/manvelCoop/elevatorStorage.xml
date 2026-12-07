@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
-<placeable type="silo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="$data/shared/xml/schema/placeable.xsd">
+<placeable type="manvelElevatorStorage" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="$data/shared/xml/schema/placeable.xsd">
     <storeData>
         <name>Manvel Cooperative Storage</name>
         <image>$data/store/store_empty.png</image>
@@ -54,6 +54,12 @@
     </triggerMarkers>
 
     <infoTrigger triggerNode="infoTrigger" showAllPlayers="true"/>
+
+    <!-- "Sell from co-op storage" walk-up trigger by the co-op office
+         (scripts/ManvelStorageSale.lua). Position is in this placeable's own
+         frame, which is rotated 180 degrees: world (-1182, 1785), in-game
+         readout 866, 3833. -->
+    <manvelStorageSale triggerFilename="assets/manvelCoop/storageSaleTrigger.i3d" markerFilename="$data/shared/assets/marker/markerIconWrench.i3d" position="-0.36 0 11.81"/>
 
     <silo>
         <loadingStation supportsExtension="false">

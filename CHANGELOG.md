@@ -50,6 +50,29 @@ Changes since `0.9.3.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Added
+- **Sell grain straight from co-op storage.** A walk-up prompt by the co-op
+  office ("Sell from co-op storage", wrench marker on the ground) sells what
+  your farm has stored at the elevator without loading it out: pick a crop
+  (skipped when only one is stored, shown with the co-op's price today), then
+  the liters to sell, pre-filled with everything you hold. The sale goes through the
+  co-op sell pit's own selling station, so price, price drop, income statistic
+  and money popup match tipping the same grain at the pit. Stored grain does
+  not count toward delivery contracts. First script in the map
+  (`scripts/ManvelStorageSale.lua`, a placeable specialization on the
+  elevator storage, new placeable type `manvelElevatorStorage`); no second
+  mod. **Save note:** needs the co-op storage, which only exists in careers
+  started on 0.9.3.0 or later (older saves deleted it when they loaded
+  0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
+
+### Changed
+- **Co-op outbound scale moved** about 11 m east and turned square to the lane (rotation -90°, was -45°), with a
+  street lamp moved alongside it and the gravel and grass ground paint
+  touched up around the co-op. **Save note:** saves that have the outbound
+  scale (careers from 0.9.3.0 on) take the new position, since the map's
+  position wins for preplaced placeables; ground paint is map data, so every
+  save shows it. Saves stay compatible.
+
 ## [0.9.3.0] - 2026-12-06
 
 ### Added

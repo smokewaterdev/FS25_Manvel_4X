@@ -2177,7 +2177,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="423" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="-1194.28 36.486 1726.81" rotation="-15.3334 25.8288 -2.07492e-07" visibility="false" nodeId="424" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="-1206.07 45.3799 1764.29" rotation="147.477 -29.7246 180" visibility="false" nodeId="424" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="426" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="48" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -38267,25 +38267,25 @@
           <TransformGroup name="props" nodeId="139467"/>
           <TransformGroup name="aiSplines" nodeId="139468"/>
         </TransformGroup>
-        <Shape name="seedBags" translation="-10.2504 0.058944 -90.9327" rotation="-1.73043e-05 -0.934602 0.00890135" shapeId="80" nodeId="139473" castsShadows="true" receiveShadows="true" materialIds="39"/>
-        <Shape name="seedBags" translation="-11.5718 0.058738 -90.9763" rotation="-1.73043e-05 -0.935094 0.00890135" shapeId="80" nodeId="139474" castsShadows="true" receiveShadows="true" materialIds="39"/>
-        <Shape name="seedBags" translation="-14.2714 0.0583186 -91.1085" rotation="-1.73043e-05 -0.934602 0.00890135" shapeId="80" nodeId="139485" castsShadows="true" receiveShadows="true" materialIds="39"/>
-        <Shape name="seedBags" translation="-12.9341 0.0585283 -91.0192" rotation="-1.73043e-05 -0.935094 0.00890135" shapeId="80" nodeId="139486" castsShadows="true" receiveShadows="true" materialIds="39"/>
-        <Shape name="pioneerPallet_main_component1" translation="-1.98975 0.0602226 -87.8549" rotation="0.00890107 -90 0" shapeId="81" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.1" clipDistance="150" nodeId="139469" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
-          <Shape name="dynamicMountTrigger" translation="0 0.175 0" shapeId="82" kinematic="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x20000" nodeId="139470" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
-          <Shape name="fillTrigger" shapeId="83" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" clipDistance="300" nodeId="139471" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
-          <Shape name="tensionBeltNode" translation="0.016019 0.200271 0.012051" shapeId="84" clipDistance="100" nodeId="139472" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
-          <TransformGroup name="fillCollisions" translation="0 0.118392 0" nodeId="139475">
-            <Shape name="fillCollision01" translation="0 0.094759 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139476" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
-            <Shape name="fillCollision02" translation="0 0.187222 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139477" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
-            <Shape name="fillCollision03" translation="0 0.283555 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139478" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
-            <Shape name="fillCollision04" translation="0 0.373 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139479" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
-            <Shape name="fillCollision05" translation="0 0.469573 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139480" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
-            <Shape name="fillCollision06" translation="0 0.567467 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139481" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+        <Shape name="seedBags" translation="-10.2504 0.058944 -90.9327" rotation="-1.73043e-05 -0.934602 0.00890135" shapeId="80" nodeId="139469" castsShadows="true" receiveShadows="true" materialIds="39"/>
+        <Shape name="seedBags" translation="-11.5718 0.058738 -90.9763" rotation="-1.73043e-05 -0.935094 0.00890135" shapeId="80" nodeId="139470" castsShadows="true" receiveShadows="true" materialIds="39"/>
+        <Shape name="seedBags" translation="-14.2714 0.0583186 -91.1085" rotation="-1.73043e-05 -0.934602 0.00890135" shapeId="80" nodeId="139471" castsShadows="true" receiveShadows="true" materialIds="39"/>
+        <Shape name="seedBags" translation="-12.9341 0.0585283 -91.0192" rotation="-1.73043e-05 -0.935094 0.00890135" shapeId="80" nodeId="139472" castsShadows="true" receiveShadows="true" materialIds="39"/>
+        <Shape name="pioneerPallet_main_component1" translation="-1.98975 0.0602226 -87.8549" rotation="0.00890107 -90 0" shapeId="81" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.1" clipDistance="150" nodeId="139473" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
+          <Shape name="dynamicMountTrigger" translation="0 0.175 0" shapeId="82" kinematic="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x20000" nodeId="139474" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+          <Shape name="fillTrigger" shapeId="83" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" clipDistance="300" nodeId="139475" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+          <Shape name="tensionBeltNode" translation="0.016019 0.200271 0.012051" shapeId="84" clipDistance="100" nodeId="139476" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+          <TransformGroup name="fillCollisions" translation="0 0.118392 0" nodeId="139477">
+            <Shape name="fillCollision01" translation="0 0.094759 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139478" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+            <Shape name="fillCollision02" translation="0 0.187222 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139479" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+            <Shape name="fillCollision03" translation="0 0.283555 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139480" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+            <Shape name="fillCollision04" translation="0 0.373 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139481" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+            <Shape name="fillCollision05" translation="0 0.469573 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139482" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+            <Shape name="fillCollision06" translation="0 0.567467 0" shapeId="85" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" nodeId="139483" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
           </TransformGroup>
-          <TransformGroup name="collisions" nodeId="139482">
-            <Shape name="floorCollision01" translation="0.3 0 0" shapeId="86" compoundChild="true" collisionFilterGroup="0x10000" collisionFilterMask="0xfe3dfb83" staticFriction="1" dynamicFriction="1" density="0.0001" clipDistance="50" nodeId="139483" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
-            <Shape name="floorCollision02" translation="-0.3 0 0" shapeId="86" compoundChild="true" collisionFilterGroup="0x10000" collisionFilterMask="0xfe3dfb83" staticFriction="1" dynamicFriction="1" density="0.0001" clipDistance="50" nodeId="139484" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+          <TransformGroup name="collisions" nodeId="139484">
+            <Shape name="floorCollision01" translation="0.3 0 0" shapeId="86" compoundChild="true" collisionFilterGroup="0x10000" collisionFilterMask="0xfe3dfb83" staticFriction="1" dynamicFriction="1" density="0.0001" clipDistance="50" nodeId="139485" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
+            <Shape name="floorCollision02" translation="-0.3 0 0" shapeId="86" compoundChild="true" collisionFilterGroup="0x10000" collisionFilterMask="0xfe3dfb83" staticFriction="1" dynamicFriction="1" density="0.0001" clipDistance="50" nodeId="139486" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
           </TransformGroup>
         </Shape>
         <Shape name="trafficCone" lockedgroup="true" translation="-13.4103 0.0660896 33.3729" rotation="0.000703278 -0.00452202 0.000156377" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="139487" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
@@ -38420,14 +38420,14 @@
         <ReferenceNode name="pallet01" translation="56.9049 0.332272 -82.2335" rotation="-140.018 87.1953 161.636" referenceId="790" nodeId="139867"/>
         <ReferenceNode name="boxPlastic02" translation="49.87 0.0676994 -27.96" rotation="0 -15.076 0" referenceId="791" nodeId="139881"/>
         <ReferenceNode name="boxPlastic02" translation="49.39 0.0676994 -27.7999" rotation="0 -3.17278 0" referenceId="791" nodeId="139886"/>
-        <ReferenceNode name="streetLamp02" translation="58.0929 0.0482292 -54.1843" rotation="-180 -1.86693e-05 -180" referenceId="792" nodeId="139916"/>
+        <ReferenceNode name="streetLamp02" translation="55.8193 0.0471992 -50.5132" rotation="180 -1.86693e-05 180" referenceId="792" nodeId="139916"/>
         <ReferenceNode name="streetLamp02" translation="55.4957 -0.0168304 -140.768" rotation="0 29.283 0" referenceId="792" nodeId="139933"/>
         <ReferenceNode name="streetLamp02" translation="-16.9882 0.321163 60.4767" rotation="-0 90 0" referenceId="792" nodeId="139950"/>
         <ReferenceNode name="electricConnection01" translation="-16.4512 0.0368843 49.8455" rotation="-0 90 0" referenceId="793" nodeId="139983"/>
         <ReferenceNode name="grainElevator" translation="9.08264 0.0677147 -20.3556" rotation="180 -1.86693e-05 180" referenceId="794" nodeId="140123"/>
         <ReferenceNode name="storageGrate" translation="0.816772 0.0716057 -20.3876" rotation="-0 90 0" referenceId="795" nodeId="140201"/>
         <ReferenceNode name="sellGrate" translation="15.0535 0.424068 -20.3714" rotation="-0 90 0" referenceId="795" nodeId="140204"/>
-        <TransformGroup name="preplaced_weighingStationOut" lockedgroup="true" translation="30.8375 0.0677147 -52.9614" rotation="0 -44.9239 0" nodeId="140207">
+        <TransformGroup name="preplaced_weighingStationOut" lockedgroup="true" translation="41.8854 0.0677147 -56.8063" rotation="0 -90 0" nodeId="140207">
           <TransformGroup name="placeable" nodeId="140208">
             <ReferenceNode name="weighingStationSmall" referenceId="796" nodeId="140283"/>
           </TransformGroup>
@@ -43212,16 +43212,16 @@
       <Attribute name="uniqueId" type="string" value="preplaced_palletTruck_019151c3ee2f198d38c12469a7dd7bc5b"/>
       <Attribute name="xmlFilename" type="string" value="$data/placeables/brandless/decoration/palletTruck/palletTruck.xml"/>
     </UserAttribute>
-    <UserAttribute nodeId="139473">
+    <UserAttribute nodeId="139469">
       <Attribute name="hideByIndexMaxIndex" type="integer" value="42"/>
     </UserAttribute>
-    <UserAttribute nodeId="139474">
+    <UserAttribute nodeId="139470">
       <Attribute name="hideByIndexMaxIndex" type="integer" value="42"/>
     </UserAttribute>
-    <UserAttribute nodeId="139485">
+    <UserAttribute nodeId="139471">
       <Attribute name="hideByIndexMaxIndex" type="integer" value="42"/>
     </UserAttribute>
-    <UserAttribute nodeId="139486">
+    <UserAttribute nodeId="139472">
       <Attribute name="hideByIndexMaxIndex" type="integer" value="42"/>
     </UserAttribute>
     <UserAttribute nodeId="139523">
