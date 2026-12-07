@@ -46,9 +46,11 @@ on the new version or needs a fresh start. Don't assume — call it out.
 
 ## [Unreleased]
 
-Changes since `0.9.2.0` that haven't shipped in a tagged release yet. Move
+Changes since `0.9.3.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
+
+## [0.9.3.0] - 2026-12-06
 
 ### Added
 - **Field-edge splines** (`tools/fieldEdges/build_edge_splines.py`): one
