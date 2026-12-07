@@ -8,12 +8,17 @@ Calibrated for Precision Farming (optional, but the map is built around it):
 PF's yield map runs 50-125%, where 100% is twice the crop file's base yield
 (base plus the full management bonus). So:
 
-1. Yields: <harvest litersPerSqm> in map/foliage/<crop>/<crop>.xml is half
-   the real average. 100% on the PF yield map = the county average. Sandy
-   loam (PF potential 1.0) managed perfectly reaches 100%; loam (1.25) can
-   beat the county by a quarter, loamy sand (0.8) and silty clay (0.9) trail
-   it. Without PF, a fully managed field (fertilized, limed, plowed or
-   mulched, rolled, weeded) also lands near 2x base: the county average.
+1. Yields: <harvest litersPerSqm> in map/foliage/<crop>/<crop>.xml is set so
+   a typically managed field yields the county average: half the real
+   average, divided by TYPICAL_MANAGEMENT (0.85). The county average is a
+   mix of good and average farmers on every kind of ground, so it should be
+   what an average player gets, not a perfect one. Manvel's cropland soil
+   mix averages out to PF potential 1.0 (silty clay 46%, sandy loam 26%,
+   loam 22%, loamy sand 7%), so soil needs no correction. Management does:
+   two fertilizer passes, weeds controlled and the plow bonus, with lime
+   now and then, is about 85% of the full +100% bonus. So 85% on the PF
+   yield map (or the same management without PF) = the county average;
+   a perfect sandy-loam field reaches 100% = 1.18x the county, loam more.
 2. Forage and mower converters in map/config/fruitTypes.xml, scaled so
    chopping or mowing a crop yields the same silage or straw as before.
 3. Sell prices: <fillType> overrides in map/config/fillTypes.xml. Hard pays
@@ -42,7 +47,8 @@ M2_PER_ACRE = 4046.86
 HA_PER_ACRE = M2_PER_ACRE / 10000
 L_PER_GAL = 3.78541
 NORMAL = 1.8                 # Normal multiplies sell prices by 1.8 (checked on the price screen)
-YIELD_RATIO = 0.5            # base yield = half the real average (PF 100% = 2x base)
+TYPICAL_MANAGEMENT = 0.85     # share of the full management bonus a typical player reaches
+YIELD_RATIO = 0.5 / TYPICAL_MANAGEMENT  # base yield; typical management (0.85 x 2x base) = real average
 SEASON_AMPLITUDE = 0.07
 RISE_PERIODS = 8
 SPRAY_L_HA = 36000           # sprayType litersPerSecond x 36000 = L/ha (PF: lime 0.09 -> 3240 L/ha)

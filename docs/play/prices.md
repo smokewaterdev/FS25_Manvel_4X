@@ -17,7 +17,7 @@ Manvel runs field crops at real North Dakota numbers: yields, sell prices, and t
 | | On Manvel |
 |---|---|
 | **Land** | Real. Priced from each parcel's soil, anchored to 2026 Grand Forks County auction results. |
-| **Yields** | Real. 100% on the Precision Farming yield map is the Grand Forks County average. Better ground beats it, worse ground doesn't reach it. |
+| **Yields** | Real. A typically managed field grows the Grand Forks County average: 85% on the Precision Farming yield map. Manage better or farm better ground and you beat it. |
 | **Crop prices** | Real on Hard. Normal pays 1.8× real, the game's own difficulty multiplier. |
 | **Seasonal price swings** | Lowest at harvest, about 6% above average by spring or early summer. Sugar beets pay one contract price all year. |
 | **Seed, fertilizer, herbicide, lime, diesel** | Real on every difficulty, set so an average acre costs what NDSU budgets for this area. |
@@ -34,34 +34,36 @@ The table is in [Working the ground]({{ site.baseurl }}/play/working-the-ground/
 
 ## Yields
 
-Precision Farming's yield map runs from 50% to 125%. At 100% a field harvests twice its crop's base yield: the base plus the full bonus for nitrogen, pH and the rest. Manvel sets each base yield to half the county average, so **100% on the yield map is a real Grand Forks County crop**.
+Precision Farming's yield map runs from 50% to 125%. At 100% a field harvests twice its crop's base yield: the base plus the full bonus for nitrogen, pH and the rest. A county average is what ordinary farmers get on ordinary ground, not perfect ones, so Manvel sets each base yield so that **85% on the yield map, typical management, is a real Grand Forks County crop**. Two fertilizer passes, weeds controlled and lime now and then gets you there. Perfect management beats the county.
 
 How high you can get depends on the soil zone. PF gives each soil type its own potential:
 
 | Soil zone | PF calls it | Best possible, perfectly managed |
 |---|---|---:|
-| Prime | Loam | 125% of the county average |
-| Normal | Sandy loam | 100% |
-| Moderately limited | Silty clay | 90% |
-| Wet or flood-prone | Loamy sand | 80% |
+| Prime | Loam | 147% of the county average |
+| Normal | Sandy loam | 118% |
+| Moderately limited | Silty clay | 106% |
+| Wet or flood-prone | Loamy sand | 94% |
+
+Manvel's cropland averages out to normal ground (nearly half of it is silty clay, a fifth prime loam), so across the map the soil zones even out.
 
 Short on nitrogen or off on pH, you land below that. Per acre:
 
-| Crop | Grand Forks average (PF 100%) | Manvel base yield | Base game base yield |
+| Crop | Grand Forks average (PF 85%) | Manvel base yield | Base game base yield |
 |---|---:|---:|---:|
-| Spring wheat | 55.8 bu | 28 bu | 103 bu |
-| Barley | 75 bu | 37.5 bu | 121 bu |
-| Oats | 107 bu | 53.5 bu | 80 bu |
-| Canola | 1,845 lb | 920 lb | 3,100 lb |
-| Corn | 146 bu | 73 bu | 117 bu |
-| Soybeans | 34.6 bu | 17.3 bu | 46.8 bu |
-| Sunflowers | 2,020 lb | 1,010 lb | 1,620 lb |
-| Sugar beets | 28.8 t | 14.4 t | 18 t |
-| Potatoes | 327 cwt | 164 cwt | 276 cwt |
+| Spring wheat | 55.8 bu | 32.8 bu | 103 bu |
+| Barley | 75 bu | 44.1 bu | 121 bu |
+| Oats | 107 bu | 62.9 bu | 80 bu |
+| Canola | 1,845 lb | 1,085 lb | 3,100 lb |
+| Corn | 146 bu | 86 bu | 117 bu |
+| Soybeans | 34.6 bu | 20.4 bu | 46.8 bu |
+| Sunflowers | 2,020 lb | 1,188 lb | 1,620 lb |
+| Sugar beets | 28.8 t | 17 t | 18 t |
+| Potatoes | 327 cwt | 192 cwt | 276 cwt |
 
 Fully managed, the base game's wheat and canola yielded three and a half to nearly four times the county. Chopping a crop for silage or mowing it for straw gives the same amount as in the base game; those conversions were adjusted to match.
 
-Without Precision Farming, the base game's own bonuses for fertilizer, lime, plowing and the rest still lift yields above base. Manvel isn't tuned for that case.
+Without Precision Farming, the base game's own bonuses for fertilizer, lime, plowing and the rest lift yields the same way, up to twice base: the same typical management lands on the county average there too, minus the soil zones.
 
 ## Crop prices
 
@@ -113,7 +115,7 @@ Per acre. Manvel's fertilizer column is what PF needs to put back the nitrogen a
 
 ## Which crop pays
 
-On Normal, a sandy-loam acre at 100% on the yield map, average price:
+On Normal, an acre at the county average (85% on the yield map, typical management), average price:
 
 | Crop | Gross | After seed, fertilizer, herbicide | Base game gross, same acre |
 |---|---:|---:|---:|
@@ -127,7 +129,7 @@ On Normal, a sandy-loam acre at 100% on the yield map, average price:
 | Spring wheat | $585 | ~$335 | $4,370 |
 | Oats | $490 | ~$295 | $4,420 |
 
-Grain earns an eighth to a fifth of what it did in the base game. Diesel, wages and machinery still come out of what's left.
+Grain earns an eighth to a fifth of what it did in the base game. A perfectly managed sandy-loam acre (100%) grosses 18% more, prime loam nearly half again. Diesel, wages and machinery still come out of what's left.
 
 Corn leads soybeans by more than it really does, because the game doesn't charge for corn's expensive seed or for drying. Sugar beets and potatoes lead everything by far more than on a real farm: most of their real costs (seed potatoes, fungicide programs, storage, the co-op's processing share) aren't in the game, though both need expensive equipment to get into. Potatoes are planted from potatoes, so their seed is bought at the potato price.
 

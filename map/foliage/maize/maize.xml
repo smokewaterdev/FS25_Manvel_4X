@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="maize" shownOnMap="true" useForFieldMissions="true">
         <mapColors default="0.8069 0.3231 0.0262 1" colorBlind="0.3968 0.3712 0.2159 1" />
-        <harvest litersPerSqm="0.574" cutHeight="0.20" chopperType="CHOPPER_MAIZE" forageCutHeight="0.15">
+        <harvest litersPerSqm="0.675" cutHeight="0.20" chopperType="CHOPPER_MAIZE" forageCutHeight="0.15">
             <transition src="harvestReadyGreen" target="harvestedGreen" />
             <transition src="harvestReadyGreen2" target="harvestedGreen" />
             <transition src="harvestReady3" target="harvested" />

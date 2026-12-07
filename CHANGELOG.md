@@ -66,6 +66,21 @@ this section's contents under a new version heading (and bump
   0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
 
 ### Changed
+- **Yields calibrated to typical management, up 18%.** The county average
+  was what a *perfectly* managed sandy-loam field grew (100% on the PF
+  yield map); it's now what a *typically* managed field grows (85%), which
+  is what a county average actually measures. Manvel's cropland soil mix
+  averages out to PF potential 1.00, so only management is corrected for:
+  two fertilizer passes, weeds controlled, the plow bonus and lime now and
+  then come to about 85% of the full +100% bonus. Every crop's base yield
+  (`litersPerSqm`) is up 1.18x, e.g. wheat 0.241 -> 0.283; a perfect
+  sandy-loam field now harvests 118% of the county average, prime loam
+  147%. Forage-harvester and mower converters rescaled so silage and straw
+  stay at base-game amounts. Prices and inputs unchanged. Set by
+  `TYPICAL_MANAGEMENT` in `tools/cropEconomy/build_crop_economy.py`;
+  website Prices and yields, Working the ground, Realism and the crop-price
+  journal updated. **Save note:** new yields apply from the next harvest in
+  any save; nothing else changes. Saves stay compatible.
 - **Co-op outbound scale moved** about 11 m east and turned square to the lane (rotation -90°, was -45°), with a
   street lamp moved alongside it and the gravel and grass ground paint
   touched up around the co-op. **Save note:** saves that have the outbound

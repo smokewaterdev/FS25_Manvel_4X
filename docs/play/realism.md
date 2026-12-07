@@ -22,7 +22,7 @@ Built from real data for this exact area.
 | **Soil** | USDA soil survey map units, sorted into Precision Farming's four soil zones by how the ground actually performs | [Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/) |
 | **Land prices** | 2026 Grand Forks County auction results, priced parcel by parcel from the soil under it | [Working the ground]({{ site.baseurl }}/play/working-the-ground/#land-prices) |
 | **Crop calendar** | NDSU Extension guidance and Red River Valley practice, month by month | [Crops and calendar]({{ site.baseurl }}/play/crops/) |
-| **Yields** | Grand Forks County averages (USDA, NDSU, American Crystal for beets). 100% on the Precision Farming yield map is the county average. | [Prices and yields]({{ site.baseurl }}/play/prices/#yields) |
+| **Yields** | Grand Forks County averages (USDA, NDSU, American Crystal for beets). A typically managed field, 85% on the Precision Farming yield map, grows the county average. | [Prices and yields]({{ site.baseurl }}/play/prices/#yields) |
 | **Crop prices** | NDSU's 2026 North Valley prices, American Crystal beet payments, North Dakota potato prices. Real on Hard. | [Prices and yields]({{ site.baseurl }}/play/prices/#crop-prices) |
 | **Seed, fertilizer, herbicide, lime, diesel** | Set so a typical acre costs what NDSU budgets for this area | [Prices and yields]({{ site.baseurl }}/play/prices/#inputs) |
 | **Trees** | Species that grow here: American elm, boxelder, bur oak, cottonwood, green ash, basswood | [Around the map]({{ site.baseurl }}/play/map/#where-this-is) |

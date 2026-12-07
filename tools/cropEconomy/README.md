@@ -34,10 +34,14 @@ same name. Several published maps do it.
 It's calibrated for Precision Farming. PF's yield map runs 50–125%, and
 100% is twice the crop file's base yield.
 
-**Yields.** Base yield = half the real average, so PF 100% is the real
-average. A perfectly managed sandy-loam field (PF potential 1.0) reaches
-it; loam (1.25), silty clay (0.9) and loamy sand (0.8) top out above or
-below.
+**Yields.** Base yield = half the real average ÷ `TYPICAL_MANAGEMENT`
+(0.85), so a typically managed field, 85% on the PF yield map, grows the
+real average: a county average is ordinary farmers on every kind of
+ground. Manvel's cropland soil averages to PF potential 1.00, so only
+management is corrected for. A perfectly managed sandy-loam field reaches
+118% of the real average, loam 147%. Before 0.9.4.0 the base yield was
+half the real average, so only a perfectly managed sandy-loam field
+reached it.
 
 | Crop | Real yield | Source |
 |---|---:|---|
@@ -99,5 +103,6 @@ and wages.
 Prices apply to existing saves on load; yields from the next harvest. On
 Hard the price screen should show wheat around $5.81 a bushel ($166 per
 1,000 L) averaged over the year, lowest in August and September; on
-Normal, $300 per 1,000 L. A sandy-loam wheat field at 100% on the PF yield
-map should harvest about 55.8 bu/ac, roughly 3.75 t/ha.
+Normal, $300 per 1,000 L. A wheat field at 85% on the PF yield map should
+harvest about 55.8 bu/ac, roughly 3.75 t/ha; a sandy-loam field at 100%
+about 65.6 bu/ac.

@@ -36,7 +36,14 @@ Version 0.9.2.0 drops the scaling. Yields, prices and inputs are real, and only 
 
 ## Yields
 
-`tools/cropEconomy/build_crop_economy.py` sets each crop's base yield to half its real average. Precision Farming's yield map runs 50–125%, and 100% is twice the base yield: the base plus the full management bonus. So 100% is the real average, a perfectly managed sandy-loam field (PF potential 1.0) reaches it, and the other soil zones top out at 125%, 90% and 80% of it ([Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/#the-problem-with-four-soil-types)).
+`tools/cropEconomy/build_crop_economy.py` sets each crop's base yield from its real average. Precision Farming's yield map runs 50–125%, and 100% is twice the base yield: the base plus the full management bonus. The soil zones top out at 125%, 100%, 90% and 80% ([Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/#the-problem-with-four-soil-types)).
+
+From 0.9.2.0 to 0.9.3.0 the base yield was half the real average, so 100%, a *perfectly* managed sandy-loam field, was the county average. That was the wrong reading of a county average, which is ordinary farmers on every kind of ground. Since 0.9.4.0 the base yield is half the real average divided by 0.85, so 85% on the yield map is the county average:
+
+- **Soil needs no correction.** Sampled under the fields, Manvel's cropland is 46% silty clay (0.9), 26% sandy loam (1.0), 22% loam (1.25) and 7% loamy sand (0.8), which averages to 1.00.
+- **Management does.** In the game's own bonus split (FS22 values: fertilizer 45%, weeds 20%, plowing 15%, lime 15%, mulching and rolling 2.5% each), two fertilizer passes, weed control, the plow bonus and lime half the time come to about +87% of the possible +100%; one pass and no lime about +79%. 85% sits between them.
+
+A perfectly managed sandy-loam field now harvests 118% of the county average, prime loam 147%. Yields are up 18% on 0.9.3.0; prices and inputs are unchanged.
 
 We checked that reading against a real harvest: a soybean field on a 0.9.1.1 save showed 78% on the yield map and 4.3 t/ha in the combine, and 78% × 2 × that version's 2.72 t/ha base comes to 4.25.
 
@@ -83,17 +90,17 @@ Inputs are the hard part, because FS25 has one product where a real farm has doz
 
 On Normal, a sandy-loam acre at 100% on the yield map:
 
-| Crop | Base game | 0.9.1.1 | 0.9.2.0 |
-|---|---:|---:|---:|
-| Corn | $5,140 | $6,960 | $990 |
-| Sunflowers | $5,100 | $5,440 | $770 |
-| Barley | $4,380 | $4,740 | $670 |
-| Canola | $5,100 | $4,620 | $650 |
-| Soybeans | $5,120 | $4,300 | $610 |
-| Spring wheat | $4,370 | $4,120 | $585 |
-| Oats | $4,420 | $3,440 | $490 |
+| Crop | Base game | 0.9.1.1 | 0.9.2.0 | 0.9.4.0 |
+|---|---:|---:|---:|---:|
+| Corn | $5,140 | $6,960 | $990 | $1,160 |
+| Sunflowers | $5,100 | $5,440 | $770 | $910 |
+| Barley | $4,380 | $4,740 | $670 | $790 |
+| Canola | $5,100 | $4,620 | $650 | $760 |
+| Soybeans | $5,120 | $4,300 | $610 | $720 |
+| Spring wheat | $4,370 | $4,120 | $585 | $690 |
+| Oats | $4,420 | $3,440 | $490 | $580 |
 
-Gross income from grain drops to an eighth to a fifth of the base game's. Inputs drop too, though less: a wheat acre's seed, fertilizer and herbicide went from about $640 to $250.
+Gross income from grain drops to an eighth to a fifth of the base game's. 0.9.4.0 lifts a perfectly managed acre 18% by calibrating to typical management (see Yields); an acre at the county average grosses what 0.9.2.0's 100% acre did. Inputs drop too, though less: a wheat acre's seed, fertilizer and herbicide went from about $640 to $250.
 
 ## The net-return option we didn't use
 
