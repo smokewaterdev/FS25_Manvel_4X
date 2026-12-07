@@ -22,6 +22,7 @@
         <filename>$data/placeables/mapUS/sellingPoints/grainElevatorTriggers/grainElevatorTriggers.i3d</filename>
         <canBeDeleted>false</canBeDeleted>
     </base>
+    <ai><updateAreas/></ai>
 
     <!-- One of four placeables on GIANTS' trigger set for the mapUS grain elevator
          (grainElevatorTriggers.i3d), which is laid out in the elevator model's own

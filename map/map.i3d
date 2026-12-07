@@ -40153,14 +40153,14 @@
         </TransformGroup>
         <TransformGroup name="preplaced_hopperBin1" lockedgroup="true" translation="27.8558 0.47788 -30.242" nodeId="145536">
           <TransformGroup name="placeable" nodeId="145537">
-            <ReferenceNode name="hopperBin1805" referenceId="862" nodeId="145636"/>
+            <ReferenceNode name="hopperBin1805" referenceId="862" nodeId="145636" referenceChildPath="0>"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="145715"/>
           <TransformGroup name="aiSplines" nodeId="145716"/>
         </TransformGroup>
         <TransformGroup name="preplaced_hopperBin2" lockedgroup="true" translation="33.9828 0.47788 -30.242" nodeId="145717">
           <TransformGroup name="placeable" nodeId="145718">
-            <ReferenceNode name="hopperBin1805" referenceId="862" nodeId="145719"/>
+            <ReferenceNode name="hopperBin1805" referenceId="862" nodeId="145719" referenceChildPath="0>"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="145798"/>
           <TransformGroup name="aiSplines" nodeId="145799"/>

@@ -18,6 +18,7 @@
         <canBeDeleted>false</canBeDeleted>
         <canBeRenamed>false</canBeRenamed>
     </base>
+    <clearAreas/><leveling/><indoorAreas/><ai><updateAreas/></ai>
 
     <hotspots>
         <hotspot type="SHOP" linkNode="palletBuyingActivationTriggerMarker" teleportNode="palletBuyingActivationTriggerMarker" />

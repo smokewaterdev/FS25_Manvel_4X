@@ -92,9 +92,9 @@ this section's contents under a new version heading (and bump
   save is unaffected.
 - **Grain storage at the co-op elevator.** Dump into the grate under the
   elevator's middle spout and load it back out from that spout; 500,000 L
-  per farm, with a small daily storage fee. Takes anything a tipper can
-  carry (FS25's bulk category): grain, root crops, seed, fertilizer, lime,
-  feed, silage, chaff and the rest. **New careers only**, for the same
+  per farm, with a small daily storage fee. Takes FS25's bulk category
+  (grain, root crops, seed, fertilizer, lime, feed and the rest) except
+  forage and woodchips. **New careers only**, for the same
   reason as the anhydrous trigger; existing saves continue fine without it.
 - **Bulk seed at the co-op**, from the elevator's lime and fertilizer
   spout at base price, cheaper than the warehouse's big bags (1.15).
@@ -158,6 +158,15 @@ this section's contents under a new version heading (and bump
   the new layout too (seen with the co-op elevator conversion).
 
 ### Fixed
+- **Log cleanup toward a clean ModHub log.** The co-op, dealer and home
+  workshop trigger placeables no longer log "Missing clear / indoor / ai
+  update / leveling areas" (empty sections added, as GIANTS does in its
+  own trigger placeables). Co-op storage no longer logs missing bale
+  triggers: it now excludes woodchips, beet pieces, silage, grass, hay,
+  straw, chaff and TMR, which aren't elevator material. The two main-farm
+  hopper bins no longer log "more than one root node", and the dealer
+  building (`vehicleTrader.i3d`) is resaved in binary form, so it no longer
+  logs "non-binary indexed triangle sets". **Save-safe.**
 - **Traffic dead-end at the map edge** (`primaryRoad09_seg0_laneA` into
   its U-turn): the primaryRoad08/09 lanes had been snapped onto the
   flattened roadbed in 0.9.2 while their U-turns and connectors kept the
