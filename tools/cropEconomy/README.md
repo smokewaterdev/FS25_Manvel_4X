@@ -95,8 +95,10 @@ and canola too little; the script prints the per-crop comparison.
 ## Not touched
 
 Specialty crops and vegetables, livestock products, production chains,
-contract rewards, seeding rates, straw yields from the combine, machinery
-and wages.
+seeding rates, straw yields from the combine, machinery and wages.
+Contract rewards are set by hand in `map/map.xml`'s `<missions>` block from
+the crop values this script produces; rerun that arithmetic if yields or
+prices change.
 
 ## Checking it in game
 

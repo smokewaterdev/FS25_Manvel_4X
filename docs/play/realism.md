@@ -61,7 +61,8 @@ Where the game or its mods still don't match the Valley.
 
 - **Starting soil pH.** Precision Farming starts prime and moderately limited ground acidic. Real Valley soils are naturally alkaline and rarely need lime. Soil-sample and lime those zones before your first crop. [Working the ground]({{ site.baseurl }}/play/working-the-ground/#lime-fertilizer-and-bags)
 - **Missing costs.** No grain drying charge, fungicide, insurance or storage. Corn gains the most from that, and sugar beets and potatoes earn far more than they would on a real farm.
-- **Base-game prices elsewhere.** Specialty crops, vegetables, livestock products, production chains and contract payouts are base game, several times real. A real-scale farm stays in field crops.
+- **Base-game prices elsewhere.** Specialty crops, vegetables, livestock products and production chains are base game, several times real. A real-scale farm stays in field crops.
+- **Contracts.** Scaled to Manvel's crop values the way GIANTS scales them to its own, so they pay several times real custom rates. Mowing, tedding and baling contracts are base game.
 - **Machinery and wages.** Base game. Close to real for small and mid-size equipment, roughly 25–40% under real list for the biggest four-wheel drives and combines.
 - **Inputs from other mods.** Urea, starter, seed treatment and the like keep their own prices.
 

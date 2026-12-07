@@ -111,7 +111,8 @@ Gross income from grain drops to an eighth to a fifth of the base game's. 0.9.4.
 - **One seed price.** As above. Corn and canola are cheap to plant and small grains expensive.
 - **Missing costs.** No drying charge for corn or sunflowers, no fungicide or insecticide, no crop insurance, no storage. Corn gains the most from that.
 - **Sugar beets and potatoes** carry real yields and prices but almost none of their real costs: seed potatoes, fungicide programs, storage, and for beets the co-op's processing share. They out-earn grain by far more than in reality.
-- **Everything else**: specialty crops, vegetables, livestock products, production chains and contract rewards are base game, several times real. A player who wants a real-scale farm should stay in field crops.
+- **Contracts**: field contracts are set in `map/map.xml`'s `<missions>` block. GIANTS' default per-hectare rates were sized against its own crop values (a $2,500/ha harvest contract next to a roughly $3,000/ha wheat crop), so each harvest rate is 2,500 × that crop's Manvel-to-base value ratio (wheat $395, corn $570, soybeans $350) and other field work is the default × 0.17, the grain and oilseed average. That keeps contracts in proportion to farming, not at real custom rates: NDSU's 2024 survey has straight-combining small grains at $36.49 an acre, about $90/ha. Mowing, tedding and baling stay base game, since hay and straw prices are.
+- **Everything else**: specialty crops, vegetables, livestock products and production chains are base game, several times real. A player who wants a real-scale farm should stay in field crops.
 
 ## Sources
 

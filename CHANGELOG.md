@@ -91,11 +91,13 @@ this section's contents under a new version heading (and bump
   `<missions>`). GIANTS' flat per-hectare rates were tuned to base-game yields
   and prices, so on Manvel a harvest contract paid four to six times what the
   crop itself was worth. Harvest is now set per crop to 2500 x (Manvel crop
-  value / base crop value), e.g. wheat $335/ha, barley $385, corn $485,
-  soybeans $300; plowing, cultivating, sowing, fertilizing, spraying, weeding,
-  hoeing and stone picking are 0.14 x the game default, as is irrigation
-  when the optional FS25_RealisticWeather mod supplies those contracts. Mowing, tedding and
-  baling are unchanged (grass, hay and straw prices are base). **Save note:**
+  value / base crop value), e.g. wheat $395/ha, barley $450, corn $570,
+  soybeans $350; plowing, cultivating, sowing, fertilizing, spraying,
+  weeding, hoeing and stone picking are 0.17 x the game default (the grain
+  and oilseed average), as is irrigation when the optional
+  FS25_RealisticWeather mod supplies those contracts. Rates use the
+  typical-management yields above. Mowing, tedding and baling are unchanged
+  (grass, hay and straw prices are base). **Save note:**
   the game works rewards out from these rates when it shows them, so contracts
   already offered or accepted in an existing save pay the new rates too. Saves
   stay compatible.
