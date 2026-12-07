@@ -2177,7 +2177,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="423" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="-1206.07 45.3799 1764.29" rotation="147.477 -29.7246 180" visibility="false" nodeId="424" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="-49.7216 51.1527 412.754" rotation="-24.5037 -35.7729 -5.7301e-06" visibility="false" nodeId="424" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="426" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="48" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -26041,7 +26041,7 @@
       <ReferenceNode name="americanElm_stage02" translation="1805 11.5019 -1" rotation="180 87.9619 -180" referenceId="685" nodeId="88318"/>
       <ReferenceNode name="aspen_stage04" translation="-69 12.8677 365" rotation="0 58.8084 0" referenceId="681" nodeId="88322"/>
       <ReferenceNode name="oak_stage05" translation="-151.579 12.1984 411.367" rotation="180 28.68 -180" referenceId="650" nodeId="88326"/>
-      <ReferenceNode name="boxelder_stage02" translation="-77 13.0545 371" rotation="180 -62.7217 180" referenceId="657" nodeId="88332"/>
+      <ReferenceNode name="boxelder_stage02" translation="-77.0949 13.0545 369.743" rotation="180 -62.7217 180" referenceId="657" nodeId="88332"/>
       <ReferenceNode name="shagbarkHickory_stage04" translation="41 9.7821 350" rotation="0 -67.9023 0" referenceId="661" nodeId="88336"/>
       <ReferenceNode name="aspen_stage04" translation="1833 11.6459 -20" rotation="0 -66.0216 0" referenceId="681" nodeId="88340"/>
       <ReferenceNode name="shagbarkHickory_stage04" translation="807 12.0389 379" rotation="180 56.801 -180" referenceId="661" nodeId="88344"/>
@@ -38318,7 +38318,7 @@
             <Shape name="LOD1" shapeId="89" nodeId="139506" castsShadows="true" receiveShadows="true" materialIds="10"/>
           </TransformGroup>
         </Shape>
-        <Shape name="trafficCone" lockedgroup="true" translation="-0.686279 0.117462 58.4541" rotation="-1.33741 0.0222558 -0.223234" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="139507" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
+        <Shape name="trafficCone" lockedgroup="true" translation="28.041 0.0677147 -64.0563" rotation="-1.33741 0.0222558 -0.223234" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="139507" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
           <TransformGroup name="visual_lod" lodDistance="0 20" lodBlending="false" clipDistance="80" nodeId="139508">
             <Shape name="LOD0" shapeId="88" nodeId="139509" castsShadows="true" receiveShadows="true" materialIds="10"/>
             <Shape name="LOD1" shapeId="89" nodeId="139510" castsShadows="true" receiveShadows="true" materialIds="10"/>
@@ -38330,7 +38330,7 @@
             <Shape name="LOD1" shapeId="89" nodeId="139514" castsShadows="true" receiveShadows="true" materialIds="10"/>
           </TransformGroup>
         </Shape>
-        <Shape name="trafficCone" lockedgroup="true" translation="9.1123 0.0947304 57.9231" rotation="0.000855216 0.00445252 0.000235744" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="139515" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
+        <Shape name="trafficCone" lockedgroup="true" translation="7.87207 0.0744591 56.9502" rotation="0.000855216 0.00445252 0.000235744" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="139515" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
           <TransformGroup name="visual_lod" lodDistance="0 20" lodBlending="false" clipDistance="80" nodeId="139516">
             <Shape name="LOD0" shapeId="88" nodeId="139517" castsShadows="true" receiveShadows="true" materialIds="10"/>
             <Shape name="LOD1" shapeId="89" nodeId="139518" castsShadows="true" receiveShadows="true" materialIds="10"/>
@@ -38342,7 +38342,7 @@
             <Shape name="LOD1" shapeId="89" nodeId="139522" castsShadows="true" receiveShadows="true" materialIds="10"/>
           </TransformGroup>
         </Shape>
-        <TransformGroup name="preplaced_floodLight1" lockedgroup="true" translation="19.4011 0.0677147 44.7485" rotation="-1.00179e-05 -90 0" nodeId="139523">
+        <TransformGroup name="preplaced_floodLight1" lockedgroup="true" translation="19.4011 0.0677147 46.6635" rotation="-1.00179e-05 -90 0" nodeId="139523">
           <TransformGroup name="placeable" nodeId="139524">
             <ReferenceNode name="floodLight1" referenceId="787" nodeId="139550"/>
           </TransformGroup>
@@ -38434,7 +38434,7 @@
           <TransformGroup name="props" nodeId="140346"/>
           <TransformGroup name="aiSplines" nodeId="140347"/>
         </TransformGroup>
-        <TransformGroup name="preplaced_weighingStationIn" lockedgroup="true" translation="19.0406 0.0677147 35.8835" nodeId="140348">
+        <TransformGroup name="preplaced_weighingStationIn" lockedgroup="true" translation="19.0406 0.0677147 41.3046" nodeId="140348">
           <TransformGroup name="placeable" nodeId="140349">
             <ReferenceNode name="weighingStationSmall" referenceId="796" nodeId="140350"/>
           </TransformGroup>

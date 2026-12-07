@@ -72,6 +72,18 @@ this section's contents under a new version heading (and bump
   scale (careers from 0.9.3.0 on) take the new position, since the map's
   position wins for preplaced placeables; ground paint is map data, so every
   save shows it. Saves stay compatible.
+- **Field contract pay rebalanced to the map's economy** (`map/map.xml`
+  `<missions>`). GIANTS' flat per-hectare rates were tuned to base-game yields
+  and prices, so on Manvel a harvest contract paid four to six times what the
+  crop itself was worth. Harvest is now set per crop to 2500 x (Manvel crop
+  value / base crop value), e.g. wheat $335/ha, barley $385, corn $485,
+  soybeans $300; plowing, cultivating, sowing, fertilizing, spraying, weeding,
+  hoeing and stone picking are 0.14 x the game default, as is irrigation
+  when the optional FS25_RealisticWeather mod supplies those contracts. Mowing, tedding and
+  baling are unchanged (grass, hay and straw prices are base). **Save note:**
+  the game works rewards out from these rates when it shows them, so contracts
+  already offered or accepted in an existing save pay the new rates too. Saves
+  stay compatible.
 
 ## [0.9.3.0] - 2026-12-06
 

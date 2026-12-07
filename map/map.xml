@@ -36,7 +36,40 @@
     <collectibles filename="map/config/collectibles.xml"/>
     <helpline filename="$dataS/helpLine.xml"/>
     <gameplayHints filename="$dataS/gameplayHints.xml"/>
-    <missions vehicleFilename="$dataS/missionVehicles.xml"/>
+    <!-- Contract pay rebalanced to this map's economy. GIANTS pays field contracts
+         a flat rate per hectare tuned to base-game yields and prices; Manvel's
+         real-world yields and prices make a crop worth about 11 to 19 percent of its
+         base-game value (litersPerSqm x pricePerLiter, ours over base). Harvest is
+         set per crop to 2500 x that crop's ratio, so a harvest contract stays worth
+         roughly what GIANTS intended next to the crop. Other field work uses the
+         grain and oilseed average, 0.14, times the game default (plow 2800,
+         cultivate 1500, sow 2000, fertilize 1500, herbicide 1500, weed 2000,
+         hoe 1500, stone picking 2200). Mowing, tedding and baling stay at the
+         defaults because grass, hay and straw prices are unchanged here. -->
+    <missions vehicleFilename="$dataS/missionVehicles.xml">
+        <harvestMission rewardPerHa="350">
+            <fruitType name="WHEAT" value="335"/>
+            <fruitType name="BARLEY" value="385"/>
+            <fruitType name="OAT" value="275"/>
+            <fruitType name="CANOLA" value="320"/>
+            <fruitType name="MAIZE" value="485"/>
+            <fruitType name="SUNFLOWER" value="380"/>
+            <fruitType name="SOYBEAN" value="300"/>
+            <fruitType name="POTATO" value="1345"/>
+            <fruitType name="SUGARBEET" value="640"/>
+        </harvestMission>
+        <plowMission rewardPerHa="390"/>
+        <cultivateMission rewardPerHa="210"/>
+        <sowMission rewardPerHa="280"/>
+        <fertilizeMission rewardPerHa="210"/>
+        <herbicideMission rewardPerHa="210"/>
+        <weedMission rewardPerHa="280"/>
+        <hoeMission rewardPerHa="210"/>
+        <stonePickMission rewardPerHa="310"/>
+        <!-- Irrigation contracts come from the optional FS25_RealisticWeather mod,
+             which reads its rate from here (its default 1500). Ignored without it. -->
+        <irrigationMission rewardPerHa="210"/>
+    </missions>
     <treeTypes maxNumTrees="14000"/>
     <bales filename="$data/maps/maps_bales.xml"/>
     <!-- 7 channels = 127 tippable height types (default 6 = 63). Must match the
