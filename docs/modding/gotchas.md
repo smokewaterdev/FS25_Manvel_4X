@@ -61,6 +61,12 @@ Things FS25 and GIANTS Editor (GE 10) do that cost us hours. Most of them fail s
 
 **Read the asset's own XML before overriding it.** The PlanET biogas plant's base XML declares `<boughtWithFarmland>true</boughtWithFarmland>`. Placed on unowned land, it goes into an "unclaimed" state that shows in the save as a phantom owner, and per-placement overrides don't switch that off. A local copy of the XML without that line fixed it. See [The biogas plant that wouldn't sell]({{ site.baseurl }}/journal/biogas/).
 
+**Existing saves delete preplaced placeables they don't already know.** A new preplaced placeable shows up in new careers only. In an existing save the log says `No entry defined for map preplaced placeable '<uniqueId>'. Deleting preplaced placeable!` and, once the player saves, writes it into the save as `isDeleted="true"` for good. To change something old saves already have, keep its `uniqueId` and change the rest: the save matches on the ID, and the map's `xmlFilename` and position win. Manvel swapped the co-op's silo for the elevator's sell pit and the lime station for the elevator's input spouts that way, and both loaded at their new spots in an old save.
+
+**One trigger set can feed several placeables.** GIANTS lays out a building's triggers in the building's own coordinates (the mapUS elevator's are in `grainElevatorTriggers.i3d`). Several placeables can load the same i3d at the building's transform, each deleting the nodes it doesn't use with `deletedNodes`, and none of them needs lining up by hand. One `buyingStation` can also carry several `loadTrigger`s, each with its own `fillTypes`.
+
+**Mod files in `map.i3d` are relative to `map/`.** A `<File>` for something under `assets/` is `../assets/...`; without the `../` the reference doesn't load.
+
 **A pallet shop offers one pallet per product.** A `palletBuyingStation` spawns whatever `<pallet filename>` the fill type defines, which is always the big-bag pallet. The small single bags are a different mechanism: `multipleItemPurchase` vehicles you register in the map's `storeItems.xml`, bought from the shop and hauled home. No base map registers them, but they're in the game data.
 
 ## Traffic

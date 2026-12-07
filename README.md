@@ -26,12 +26,12 @@ We didn't just eyeball this stuff:
 
 ## Getting started
 
-You'll start with a modest home quarter and a starter fleet — nothing extravagant, just enough to get seed in the ground and start building equity, the way most real operations actually start. The Manvel Cooperative buys grain in town and the Farmers Market will take your specialty crops off your hands — neither one is a real business, we built them from scratch to give the map a proper small-town economy to sell into. Same story with the grain barge down at the river: nobody's shipping wheat by barge out of this stretch of the Red River in real life, we just thought it was a fun way to give your harvest logistics a little extra flair.
+You'll start with a modest home quarter and a starter fleet — nothing extravagant, just enough to get seed in the ground and start building equity, the way most real operations actually start. The Manvel Cooperative buys and stores grain at its elevator in town and the Farmers Market will take your specialty crops off your hands — neither one is a real business, we built them from scratch to give the map a proper small-town economy to sell into. Same story with the grain barge down at the river: nobody's shipping wheat by barge out of this stretch of the Red River in real life, we just thought it was a fun way to give your harvest logistics a little extra flair.
 
 ## Working the ground
 
 - **Merge fields the way you would in real life.** The grass strips between neighbouring fields belong to the farmland on either side, so once you own both parcels, hook up a plow, turn on "Allow create field", and plow the strip under. Gravel roads and ditches stay public — you'll have to farm around those, same as everybody else.
-- **Lime comes in bulk or by the bag.** Loose solid lime loads straight into your spreader at the lime station down by the barge terminal; the co-op's seed & input warehouse sells it on pallets. Liquid fertilizer, herbicide, diesel and propane are all at the co-op.
+- **Lime comes in bulk or by the bag.** Loose solid lime and fertilizer load straight into your spreader from the co-op elevator's spout or the lime station down by the barge terminal; the co-op's seed & input warehouse sells them on pallets. Bulk seed, TMR and pig food come off the elevator's spouts too, and liquid fertilizer, herbicide, anhydrous ammonia, diesel and propane are all at the co-op.
 - **Room for your mod list.** The map has space for 127 kinds of material you can dump on the ground (the FS25 default is 63), so packs like Straw Harvest that add their own pellets and dried crops have somewhere to go.
 - **AutoDrive comes with a starter network.** We laid out routes from the home farm and your starting fields to everywhere you'll sell or shop — the co-op, the Farmers Market, the barge, and the dealership. It's not the whole map, just the trips you'll make your first season. When you start a new save, AutoDrive asks if you want it to generate a network: say no, and ours loads in. Say yes and AutoDrive builds its own from the map's roads instead, shortcuts across half the county included. From there, add your own routes like you would on any map.
 
@@ -41,10 +41,7 @@ Grab the zip from the [Releases page](https://github.com/smokewaterdev/FS25_Manv
 
 ## You'll also need
 
-Two mods fill out the co-op. Manvel won't load without them:
-
-- [Grain Silo System](https://www.farming-simulator.com/mod.php?mod_id=335921&title=fs2025) (ModHub)
-- [Liquidstorage](https://www.farming-simulator.com/mod.php?mod_id=324253&title=fs2025) (ModHub)
+Nothing. Since 0.9.3 Manvel has no required mods.
 
 ## Recommended, not required
 

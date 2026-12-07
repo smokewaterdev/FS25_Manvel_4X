@@ -2,7 +2,7 @@
 <modDesc descVersion="92" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
     <author>Smokewater</author>
-    <version>0.9.2.0</version>
+    <version>0.9.3.0</version>
     <title>
         <en>Manvel 4X RCS</en>
     </title>
@@ -11,9 +11,7 @@
         <en><![CDATA[
 Manvel, ND - a Red River Valley farm map modeled on real ground northeast of the actual town of Manvel, in Grand Forks County. The Precision Farming soil map is built from real USDA soil survey data, farmland prices come from real 2026 Grand Forks County auction results, every tree species stands in for one that actually grows here, and the crop lineup is a real Red River Valley rotation: wheat, barley, oats, canola, corn, sunflowers, soybeans, potatoes and sugar beets. Built on the Row Crop System.
 
-REQUIRED MODS - the map won't load without these (all free on the official ModHub):
-- Grain Silo System (by celobuki)
-- Liquidstorage (by Holden / HB Modding)
+No required mods.
 
 RECOMMENDED - the map is built for these, but plays as a regular FS25 map without them:
 - Precision Farming (by GIANTS Software, ModHub) - reads the map's real-soil soil map
@@ -28,11 +26,6 @@ Found a bug? Report it: github.com/smokewaterdev/FS25_Manvel_4X/issues
     <iconFilename>icon.dds</iconFilename>
 
     <multiplayer supported="true" />
-
-    <dependencies>
-        <dependency>FS25_GrainSiloSystem</dependency>
-        <dependency>FS25_Liquidstorage</dependency>
-    </dependencies>
 
     <maps>
         <map id="MapToPlay" configFilename="map/map.xml"

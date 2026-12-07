@@ -1,33 +1,41 @@
 ﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <vehicles xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/savegame_vehicles.xsd">
     <vehicle filename="data/vehicles/masseyFerguson/mf8570Header/mf8570Header.xml" uniqueId="header1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-120.213 33.083 410.564" rotation="-25.02 55.36 -0.13"/>
+        <component index="1" position="-65.606 34.196 402.638" rotation="-24.94 -10.72 -0.17"/>
         <configuration name="designColor" id="1" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/quicke/q4M/q4M.xml" uniqueId="frontLoader1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-133.457 32.109 402.468" rotation="-6.15 -37.84 0.00"/>
-        <configuration name="baseColor" id="1" isActive="true"/>
+        <component index="1" position="-120.712 32.102 405.439" rotation="-6.52 -32.42 0.00"/>
         <configuration name="designColor" id="1" isActive="true"/>
+        <configuration name="baseColor" id="1" isActive="true"/>
         <attacherJoints comboDirection="-1">
             <attachedImplement jointIndex="1" moveDown="false" attachedVehicleUniqueId="palletFork1" inputJointIndex="1"/>
         </attacherJoints>
     </vehicle>
     <vehicle filename="data/vehicles/albutt/frontloaderPalletFork/frontloaderPalletFork.xml" uniqueId="palletFork1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-135.234 32.048 404.759" rotation="7.58 -37.86 0.19"/>
+        <component index="1" position="-122.265 32.059 407.886" rotation="7.34 -32.44 0.17"/>
     </vehicle>
     <vehicle filename="data/objects/bigBag/seeds/bigBag_seeds.xml" uniqueId="seedBag1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-60.437 33.087 411.000" rotation="-0.00 -37.32 -0.00"/>
-        <component index="2" position="-60.437 34.359 411.000" rotation="-0.00 -37.32 0.00"/>
+        <component index="1" position="-60.437 33.087 411.000" rotation="-0.00 -37.32 0.00"/>
+        <component index="2" position="-60.437 34.359 411.000" rotation="-0.00 -37.32 -0.00"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
     </vehicle>
     <vehicle filename="data/objects/bigBag/seeds/bigBag_seeds.xml" uniqueId="seedBag2" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
         <component index="1" position="-61.241 33.087 410.332" rotation="0.00 -36.59 -0.00"/>
-        <component index="2" position="-61.241 34.359 410.332" rotation="-0.01 -36.59 0.00"/>
+        <component index="2" position="-61.241 34.359 410.332" rotation="-0.00 -36.59 0.00"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
     </vehicle>
+    <vehicle filename="data/vehicles/albutt/frontloaderShovel/frontloaderShovel.xml" uniqueId="bucket1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
+        <component index="1" position="-124.869 31.977 410.727" rotation="0.50 -48.22 -0.18"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/quicke/bagLifterDual/bagLifterDual.xml" uniqueId="bagLifter1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
+        <component index="1" position="-58.655 33.087 394.408" rotation="180.00 2.37 -180.00"/>
+    </vehicle>
     <vehicle filename="data/vehicles/challenger/mt655/mt655.xml" uniqueId="tractor1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-80.212 33.122 389.349" rotation="-179.71 -5.19 180.00"/>
-        <component index="2" position="-80.384 33.842 387.456" rotation="-179.71 -5.19 -180.00"/>
+        <component index="1" position="-80.547 33.122 389.501" rotation="-179.71 -3.96 180.00"/>
+        <component index="2" position="-80.678 33.842 387.605" rotation="-179.71 -3.96 -180.00"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="design" id="1" isActive="true"/>
         <configuration name="attacherJoint" id="8" isActive="true"/>
@@ -37,159 +45,154 @@
         <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM900" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/caseIH/puma/puma.xml" uniqueId="tractor2" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-75.238 33.023 388.667" rotation="179.66 -3.52 180.00"/>
-        <component index="2" position="-75.325 33.886 387.260" rotation="179.66 -3.52 180.00"/>
-        <configuration name="fillUnit" id="1" isActive="true"/>
+        <component index="1" position="-75.806 33.023 389.003" rotation="179.66 -0.74 180.00"/>
+        <component index="2" position="-75.824 33.886 387.593" rotation="179.66 -0.74 180.00"/>
+        <configuration name="cylindered" id="1" isActive="true"/>
         <configuration name="frontloader" id="1" isActive="false"/>
         <configuration name="frontloader" id="2" isActive="true"/>
         <configuration name="motor" id="1" isActive="true"/>
-        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM900" isActive="true"/>
-        <configuration name="cylindered" id="1" isActive="true"/>
+        <configuration name="rimColor" id="1" isActive="true"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="design" id="1" isActive="true"/>
         <configuration name="design2" id="1" isActive="true"/>
-        <configuration name="cropSensor" id="1" isActive="true"/>
         <configuration name="attacherJoint" id="1" isActive="true"/>
+        <configuration name="cropSensor" id="1" isActive="true"/>
         <configuration name="design3" id="1" isActive="false"/>
         <configuration name="design3" id="2" isActive="true"/>
-        <configuration name="rimColor" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM900" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/johnDeere/cultivator980/cultivator980.xml" uniqueId="cultivator1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-127.407 31.930 404.949" rotation="-177.10 31.70 -177.68"/>
-        <component index="2" position="-129.041 32.335 405.086" rotation="-177.38 31.70 -177.68"/>
-        <component index="3" position="-126.826 32.425 406.456" rotation="176.61 31.70 -177.68"/>
-        <component index="4" position="-128.982 32.509 407.458" rotation="-177.10 31.70 -177.68"/>
+        <component index="1" position="-127.398 31.930 404.948" rotation="-177.10 31.47 -177.68"/>
+        <component index="2" position="-129.032 32.335 405.093" rotation="-177.37 31.47 -177.67"/>
+        <component index="3" position="-126.811 32.425 406.453" rotation="176.61 31.47 -177.67"/>
+        <component index="4" position="-128.962 32.510 407.464" rotation="-177.11 31.47 -177.68"/>
         <configuration name="folding" id="1" isActive="true"/>
         <configuration name="wheel" id="BKT_DEFAULT" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/international/series200/series200.xml" uniqueId="pickup1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-87.960 33.132 342.468" rotation="139.88 -88.25 -139.29"/>
+        <component index="1" position="-87.960 33.132 342.468" rotation="139.86 -88.25 -139.27"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="tensionBelts" id="1" isActive="true"/>
         <configuration name="motor" id="1" isActive="true"/>
         <configuration name="folding" id="1" isActive="true"/>
         <configuration name="design" id="1" isActive="true"/>
-        <configuration name="wheel" id="LIZARD_DEFAULT" isActive="true"/>
+        <configuration name="rimColor" id="1" isActive="false"/>
+        <configuration name="rimColor" id="SHARED_WHITE2" isActive="true"/>
         <configuration name="attacherJoint" id="1" isActive="true"/>
         <configuration name="baseColor" id="1" isActive="false"/>
         <configuration name="baseColor" id="SHARED_BLACKONYX" isActive="true"/>
-        <configuration name="rimColor" id="1" isActive="false"/>
-        <configuration name="rimColor" id="SHARED_WHITE2" isActive="true"/>
+        <configuration name="wheel" id="LIZARD_DEFAULT" isActive="true"/>
     </vehicle>
     <vehicle filename="$moddir$FS25_Manvel_4X/vehicles/greatPlains/seeder1500NT/seeder1500NT.xml" uniqueId="drill1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-72.642 33.187 401.771" rotation="173.18 86.19 178.60"/>
-        <component index="2" position="-74.551 34.556 401.900" rotation="-179.04 86.19 178.62"/>
-        <configuration name="fillUnit" id="1" isActive="false"/>
-        <configuration name="fillUnit" id="2" isActive="true"/>
-        <configuration name="rimColor" id="1" isActive="true"/>
+        <component index="1" position="-72.631 33.187 401.771" rotation="173.21 86.21 178.63"/>
+        <component index="2" position="-74.540 34.556 401.899" rotation="-179.02 86.21 178.65"/>
         <configuration name="folding" id="1" isActive="true"/>
+        <configuration name="wheel" id="BKT_DEFAULT" isActive="true"/>
+        <configuration name="cover" id="1" isActive="false"/>
+        <configuration name="cover" id="2" isActive="true"/>
         <configuration name="fillVolume" id="1" isActive="false"/>
         <configuration name="fillVolume" id="2" isActive="true"/>
         <configuration name="vehicleType" id="1" isActive="false"/>
         <configuration name="vehicleType" id="2" isActive="true"/>
         <configuration name="thRowShutoff" id="1" isActive="false"/>
         <configuration name="thRowShutoff" id="2" isActive="true"/>
-        <configuration name="cover" id="1" isActive="false"/>
-        <configuration name="cover" id="2" isActive="true"/>
-        <configuration name="wheel" id="BKT_DEFAULT" isActive="true"/>
+        <configuration name="fillUnit" id="1" isActive="false"/>
+        <configuration name="fillUnit" id="2" isActive="true"/>
+        <configuration name="rimColor" id="1" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/horsch/maestro975RX/maestro975RX.xml" uniqueId="planter1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-78.773 33.231 401.819" rotation="0.01 -89.08 -0.01"/>
-        <configuration name="inputAttacherJoint" id="1" isActive="true"/>
+        <component index="1" position="-78.774 33.231 401.819" rotation="-0.00 -89.08 0.00"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="thRowShutoff" id="1" isActive="false"/>
         <configuration name="thRowShutoff" id="2" isActive="true"/>
         <configuration name="folding" id="1" isActive="true"/>
-        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="inputAttacherJoint" id="1" isActive="true"/>
         <configuration name="ridgeMarker" id="1" isActive="false"/>
         <configuration name="ridgeMarker" id="2" isActive="true"/>
         <configuration name="cover" id="1" isActive="true"/>
         <configuration name="vehicleType" id="1" isActive="true"/>
-        <configuration name="fillVolume" id="1" isActive="true"/>
         <configuration name="design" id="1" isActive="false"/>
         <configuration name="design" id="2" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
         <configuration name="wheel" id="DEFAULT" isActive="true"/>
     </vehicle>
-    <vehicle filename="data/vehicles/albutt/frontloaderShovel/frontloaderShovel.xml" uniqueId="bucket1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-129.448 31.972 401.019" rotation="-0.02 55.95 0.01"/>
-        <configuration name="fillUnit" id="1" isActive="true"/>
-        <configuration name="fillVolume" id="1" isActive="true"/>
-    </vehicle>
-    <vehicle filename="data/vehicles/quicke/bagLifterDual/bagLifterDual.xml" uniqueId="bagLifter1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-58.655 33.087 394.408" rotation="180.00 2.34 180.00"/>
-    </vehicle>
     <vehicle filename="data/vehicles/international/transtarII/transtarIIEagle.xml" uniqueId="truck1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-116.099 32.179 372.436" rotation="-178.61 -78.69 179.30"/>
+        <component index="1" position="-116.094 32.179 372.436" rotation="-178.64 -78.69 179.30"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="sleeperCab" id="1" isActive="true"/>
-        <configuration name="rimColor" id="1" isActive="true"/>
+        <configuration name="wheel" id="WHEELBASE_LONG" isActive="true"/>
         <configuration name="motor" id="1" isActive="true"/>
-        <configuration name="design5" id="2" isActive="true"/>
         <configuration name="design4" id="2" isActive="true"/>
-        <configuration name="attacherJoint" id="1" isActive="true"/>
+        <configuration name="design6" id="4" isActive="true"/>
+        <configuration name="design7" id="1" isActive="true"/>
         <configuration name="design" id="2" isActive="true"/>
         <configuration name="design2" id="1" isActive="true"/>
-        <configuration name="design7" id="1" isActive="true"/>
-        <configuration name="design6" id="4" isActive="true"/>
+        <configuration name="attacherJoint" id="1" isActive="true"/>
+        <configuration name="design5" id="2" isActive="true"/>
         <configuration name="design3" id="1" isActive="true"/>
-        <configuration name="wheel" id="WHEELBASE_LONG" isActive="true"/>
+        <configuration name="rimColor" id="1" isActive="true"/>
         <attacherJoints comboDirection="-1">
             <attachedImplement jointIndex="1" moveDown="false" attachedVehicleUniqueId="trailer1" inputJointIndex="1"/>
         </attacherJoints>
     </vehicle>
     <vehicle filename="data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml" uniqueId="trailer1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-108.885 32.330 373.489" rotation="-174.15 -82.80 176.51"/>
+        <component index="1" position="-108.879 32.330 373.489" rotation="-174.15 -82.80 176.53"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
-        <configuration name="rimColor" id="1" isActive="true"/>
-        <configuration name="designColor" id="1" isActive="true"/>
+        <configuration name="wheel" id="1" isActive="true"/>
+        <configuration name="cover" id="1" isActive="true"/>
         <configuration name="fillVolume" id="1" isActive="true"/>
         <configuration name="designColor2" id="1" isActive="true"/>
         <configuration name="trailer" id="1" isActive="true"/>
-        <configuration name="cover" id="1" isActive="true"/>
-        <configuration name="wheel" id="1" isActive="true"/>
+        <configuration name="designColor" id="1" isActive="true"/>
+        <configuration name="rimColor" id="1" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/hardi/mega1200L/mega1200L.xml" uniqueId="sprayer1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-60.097 33.065 389.475" rotation="174.64 85.07 179.98"/>
+        <component index="1" position="-67.196 33.065 389.082" rotation="174.66 -2.09 180.00"/>
         <configuration name="folding" id="1" isActive="true"/>
         <configuration name="weedSpotSpray" id="1" isActive="true"/>
-        <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="pulseWidthModulation" id="1" isActive="true"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/masseyFerguson/mf8570/mf8570.xml" uniqueId="combine1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-63.955 33.129 401.963" rotation="179.86 88.69 179.93"/>
-        <component index="2" position="-65.664 33.803 402.002" rotation="179.82 88.69 179.89"/>
-        <configuration name="fillUnit" id="1" isActive="true"/>
-        <configuration name="fillVolume" id="1" isActive="true"/>
+        <component index="1" position="-57.744 33.129 402.737" rotation="179.91 85.40 -179.98"/>
+        <component index="2" position="-59.449 33.801 402.874" rotation="179.85 85.40 179.95"/>
         <configuration name="folding" id="1" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="motor" id="1" isActive="true"/>
         <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM600" isActive="true"/>
+        <attacherJoints comboDirection="-1">
+            <attachedImplement jointIndex="2" moveDown="false" attachedVehicleUniqueId="headerTrailer1" inputJointIndex="1"/>
+        </attacherJoints>
     </vehicle>
     <vehicle filename="data/vehicles/masseyFerguson/mf8570Trailer/mf8570Trailer.xml" uniqueId="headerTrailer1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-120.101 32.003 408.984" rotation="-179.98 34.64 179.91"/>
+        <component index="1" position="-64.118 33.112 402.100" rotation="0.32 79.28 0.16"/>
         <configuration name="wheel" id="DEFAULT" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/caseIH/weight1000/weight1000.xml" uniqueId="frontWeight1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-132.765 31.921 405.633" rotation="-0.00 -1.79 0.00"/>
+        <component index="1" position="-117.750 31.921 410.402" rotation="0.00 -10.67 0.00"/>
         <configuration name="design" id="1" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/agi/mkx13/mkx13.xml" uniqueId="auger1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-90.871 29.582 446.988" rotation="-21.41 63.86 -0.38"/>
-        <component index="2" position="-89.719 32.822 447.544" rotation="13.70 63.83 -0.15"/>
-        <component index="3" position="-86.572 33.575 449.629" rotation="-175.87 7.97 160.23"/>
-        <component index="4" position="-89.343 33.223 449.381" rotation="-7.08 36.10 -20.23"/>
+        <component index="1" position="-89.041 29.592 447.986" rotation="-21.23 72.73 -0.49"/>
+        <component index="2" position="-87.801 32.826 448.364" rotation="13.98 72.72 -0.17"/>
+        <component index="3" position="-84.367 33.558 449.940" rotation="-173.00 -0.42 160.15"/>
+        <component index="4" position="-87.145 33.219 450.122" rotation="-11.17 44.41 -23.16"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
-        <configuration name="wheel" id="DEFAULT" isActive="true"/>
-        <configuration name="folding" id="1" isActive="true"/>
         <configuration name="fillVolume" id="1" isActive="true"/>
+        <configuration name="folding" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/agi/utx44/utx44.xml" uniqueId="conveyor1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
         <component index="1" position="-51.210 33.171 369.182" rotation="-2.71 -84.35 4.02"/>
         <component index="2" position="-51.266 33.807 369.183" rotation="-2.71 -84.35 4.02"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
-        <configuration name="wheel" id="DEFAULT_TRELLEBORG_SK800" isActive="true"/>
-        <configuration name="motor" id="1" isActive="true"/>
         <configuration name="fillVolume" id="1" isActive="true"/>
+        <configuration name="motor" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_SK800" isActive="true"/>
     </vehicle>
     <vehicle filename="data/vehicles/samasz/jump320/jump320.xml" uniqueId="snowBlade1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
-        <component index="1" position="-137.346 31.980 402.261" rotation="0.54 -61.87 0.03"/>
+        <component index="1" position="-122.062 31.980 412.304" rotation="0.54 -14.24 0.02"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="wheel" id="DEFAULT" isActive="true"/>
     </vehicle>
@@ -197,9 +200,37 @@
         <component index="1" position="-140.537 31.908 397.781" rotation="-179.85 34.59 179.99"/>
         <configuration name="fillUnit" id="1" isActive="true"/>
         <configuration name="fillVolume" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM2000" isActive="true"/>
+        <configuration name="powerConsumer" id="1" isActive="true"/>
         <configuration name="baseColor" id="1" isActive="false"/>
         <configuration name="baseColor" id="2" isActive="true"/>
-        <configuration name="powerConsumer" id="1" isActive="true"/>
-        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM2000" isActive="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/farmtech/dpw1800/dpw1800.xml" uniqueId="baleTrailer1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
+        <component index="1" position="-147.455 32.182 374.424" rotation="-179.78 -58.22 179.13"/>
+        <component index="2" position="-150.389 32.858 372.600" rotation="-179.78 -57.62 179.14"/>
+        <component index="3" position="-151.627 32.871 371.815" rotation="-179.78 -57.62 179.14"/>
+        <configuration name="tensionBelts" id="1" isActive="true"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="design" id="1" isActive="false"/>
+        <configuration name="design" id="2" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_AW309" isActive="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/caseIH/rb456/rb456.xml" uniqueId="baler1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
+        <component index="1" position="-56.831 32.971 389.669" rotation="-168.67 89.01 -169.21"/>
+        <component index="2" position="-56.029 33.822 389.653" rotation="-169.18 89.01 -169.21"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="consumable" id="1" isActive="true"/>
+        <configuration name="design" id="3" isActive="true"/>
+        <configuration name="rimColor" id="3" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_AW309" isActive="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/bredal/k105/k105.xml" uniqueId="spreader1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
+        <component index="1" position="-133.430 31.965 401.047" rotation="179.38 32.38 -179.98"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
+        <configuration name="cover" id="1" isActive="true"/>
+        <configuration name="folding" id="1" isActive="false"/>
+        <configuration name="folding" id="2" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TwinRadial" isActive="true"/>
     </vehicle>
 </vehicles>

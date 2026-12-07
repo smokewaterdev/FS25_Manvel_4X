@@ -14,6 +14,7 @@
     <shop filename="$data/store/ui/shop.xml"/>
     <storeItems filename="map/config/storeItems.xml"/>
     <fillTypes filename="map/config/fillTypes.xml"/>
+    <sprayTypes filename="map/config/sprayTypes.xml"/>
     <guidedTours>
         <!--guidedTour
         name="intro" filename="$data/maps/mapUS/guidedTour/guidedTour_intro.xml" /-->
@@ -86,9 +87,25 @@
     </groundTypeMappings>
     <thPFConfig disableTramlines="true">
         <soilMap id="mapUS" size="2048"/>
+        <sprayTypeMapping>
+            <sprayType name="ANHYDROUS" group="FERTILIZER" isLiquid="true"/>
+        </sprayTypeMapping>
     </thPFConfig>
 
     <precisionFarming>
         <soilMap filename="map/data/soilMap.png"/>
+        <!-- Anhydrous ammonia: rates from the PF Configurator's own example
+             (documents/en/example_map.xml), kg N per hectare. -->
+        <applicationRates>
+            <applicationRate fillType="ANHYDROUS" autoAdjustToFruit="true" regularRate="120">
+                <soil soilTypeIndex="1" rate="60"/>
+                <soil soilTypeIndex="2" rate="80"/>
+                <soil soilTypeIndex="3" rate="100"/>
+                <soil soilTypeIndex="4" rate="80"/>
+            </applicationRate>
+        </applicationRates>
+        <fertilizerUsage>
+            <nAmount fillType="ANHYDROUS" amount="0.82"/> <!-- 82% nitrogen -->
+        </fertilizerUsage>
     </precisionFarming>
 </map>

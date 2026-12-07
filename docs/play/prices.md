@@ -92,6 +92,7 @@ Buy prices aren't scaled by difficulty, so these are real on Normal too:
 | Seed | $0.70/L | $0.90/L | NDSU seed cost per acre, averaged over the county's crop mix |
 | Fertilizer (solid) | $0.54/L | $1.60/L | NDSU fertilizer cost per acre ÷ the nitrogen PF says each crop removes |
 | Liquid fertilizer | $0.78/L | $1.20/L | Same cost per kg of nitrogen as solid |
+| Anhydrous ammonia | $0.69/L | not in base game | DTN retail, November 2026: $1,011 a ton, $0.62 a pound of N |
 | Herbicide | $0.27/L | $1.20/L | NDSU herbicide cost per acre, one pass |
 | Lime | $0.053/L | $0.225/L | $40 a ton |
 | Diesel | $0.67/L | $1.50/L | $2.55 a gallon (NDSU 2026) |

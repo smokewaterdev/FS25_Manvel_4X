@@ -46,9 +46,137 @@ on the new version or needs a fresh start. Don't assume — call it out.
 
 ## [Unreleased]
 
-Changes since `0.9.2.0` that haven't shipped in a tagged release yet. Move
+Changes since `0.9.3.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
+
+## [0.9.3.0] - 2026-12-06
+
+### Added
+- **Field-edge splines** (`tools/fieldEdges/build_edge_splines.py`): one
+  closed spline exactly on every field edge (41 loops on 40 fields, including
+  field21's forest island), written to an import file for GIANTS Editor as
+  the base for automated meadow/edge cleanup along fields. Splines are
+  editor reference only, with no gameplay effect. **Save-safe:** existing
+  saves continue fine.
+- **GE script to paint field edges** (`tools/geScripts/Manvel_PaintFieldEdgeFoliageBySpline.lua`):
+  paints meadow outward from the crop edge along those splines to a set
+  width, only on grass ground by default, stopping at the neighbouring
+  field's edge, then clears ground cover 0.5 m inside the edge (crops are
+  never touched). Tool only; nothing in the map changes until it's run in
+  GE. **Save-safe.**
+- **GE script to check traffic splines** (`tools/geScripts/Manvel_CheckTrafficSplineEnds.lua`):
+  read-only; lists every traffic spline end that doesn't meet another
+  spline's start (FS25's "dead-end found" rule) with the nearest candidate
+  and the gap, so broken joins show up in the editor instead of only in
+  the game log. Tool only. **Save-safe.**
+- **GE script to snap splines to terrain** (`tools/geScripts/Manvel_SnapSplinesToTerrain.lua`):
+  sets every control point of the selected splines to terrain height plus
+  a lift, so traffic splines that meet in x/z also meet in height after
+  terrain edits. Tool only. **Save-safe.**
+- **Anhydrous ammonia at the co-op**, from its own bulk tank beside the
+  propane tank (relabelled ANHYDROUS AMMONIA with UN 1005 placards, its own
+  texture in `assets/manvelCoop/`), loaded from the yard side of the
+  bollards. The
+  map defines the `ANHYDROUS` fill and spray types itself
+  (`map/config/fillTypes.xml`, `map/config/sprayTypes.xml`), so anhydrous
+  equipment mods (nurse tanks, toolbars) work without a separate anhydrous
+  add-on, and nothing new is required. Priced from DTN's November 2026
+  retail average ($1,011/ton, $0.62/lb N), cheaper per pound of N than the
+  map's other fertilizers. With Precision Farming and the [TR] PF
+  Configurator it counts as 82% nitrogen fertilizer; the Configurator also
+  offers it at the liquid fertilizer tank and in liquid fertilizer
+  sprayers. If a player also runs an anhydrous add-on, FS25 merges the two
+  definitions. **New careers only:** existing saves delete preplaced
+  placeables they don't already have (`No entry defined for map preplaced
+  placeable ... Deleting preplaced placeable!` in the log), so a save started
+  on 0.9.2 or earlier won't get the anhydrous trigger. Everything else in the
+  save is unaffected.
+- **Grain storage at the co-op elevator.** Dump into the grate under the
+  elevator's middle spout and load it back out from that spout; 500,000 L
+  per farm, with a small daily storage fee. Takes FS25's bulk category
+  (grain, root crops, seed, fertilizer, lime, feed and the rest) except
+  forage and woodchips. **New careers only**, for the same
+  reason as the anhydrous trigger; existing saves continue fine without it.
+- **Bulk seed at the co-op**, from the elevator's lime and fertilizer
+  spout at base price, cheaper than the warehouse's big bags (1.15).
+  Reaches existing saves (same placeable as lime and fertilizer).
+- **TMR and pig food at the co-op**, loaded in bulk from the elevator's
+  truck spout over the concrete, at base price. Part of the same placeable
+  as lime and fertilizer, so it reaches existing saves too.
+
+### Changed
+- **The co-op is now the base-game mapUS grain elevator, and Manvel has no
+  required mods.** Grain Silo System only furnished the co-op's silo model,
+  so it's gone. The elevator runs on GIANTS' own trigger set for that model
+  (`grainElevatorTriggers.i3d`), split into four placeables by spot along the
+  drive-through: grain sells into the pit in the shed (same prices and
+  price-drop behaviour as before), lime and fertilizer load from the west
+  spout (replacing the co-op lime station, still 0.8 price), storage sits at
+  the middle spout, and TMR and pig food at the truck spout. **Save-safe**
+  (tested in an existing save): the selling point and the inputs point
+  (lime, fertilizer, TMR, pig food) reuse the old co-op silo's and lime
+  station's placeable uniqueIds, so existing saves keep them, and they load
+  at the new spots, not where the old silo and lime station stood. Storage
+  is new careers only (see Added).
+- **Clean meadow edges on every field**: meadow repainted along all field
+  edges with the new script, starting exactly at the crop edge, so the old
+  stair-stepped meadow along field borders is gone, including around
+  field21's forest island. **Save-safe:** existing saves continue fine but keep their
+  old edges, since foliage is stored in the savegame; the new edges show in
+  new careers.
+- **Liquidstorage is no longer required.** The co-op's herbicide tank is now
+  the base-game Meridian liquid flat-bottom tank, the same model
+  Liquidstorage's herbicide tank was built on and the one the liquid
+  fertilizer buy point already uses. It still sells herbicide exactly as
+  before. Grain Silo System was then the only required mod (now none, see above). **Save-safe:** the
+  tank keeps its placeable uniqueId, so existing saves continue fine and
+  Liquidstorage can be removed from the mods folder.
+- **Website and docs updated** for the rebuilt co-op (selling, storage,
+  spouts, tanks, scales), the starting fleet, anhydrous pricing and the
+  public-sites design notes. The modding gotchas gained three entries:
+  existing saves deleting preplaced placeables they don't know, splitting
+  one GIANTS trigger set across placeables, and `../` paths in `map.i3d`.
+  Docs only.
+- **Starting farm fleet updated** (`map/config/vehicles.xml`, rebuilt from
+  the staged savegame): adds a Bredal K105 spreader, a Case IH RB456 round
+  baler and a Farmtech DPW 1800 trailer, and repositions the loader set,
+  front weight, snow blade, sprayer and auger. The combine now starts
+  hitched to the header trailer with the header loaded on it.
+  Equipment, spec, positions and hitches only; machines start new, with no
+  wear, dirt or fill levels. **Save-safe:** the file is only read when a new
+  career starts with the existing farm.
+- **Co-op propane rebuilt and the yard reworked**: propane and anhydrous
+  each have a single bulk tank in its own bollarded bay,
+  with the fill trigger on the yard side; the diesel tank moved; the
+  single large scale is replaced by two small ones, inbound on the entry
+  and outbound on the exit leg of the one-way loop through the elevator.
+  **Save-safe** except the outbound scale, which is new careers only: the
+  propane, anhydrous and inbound-scale placeables keep their uniqueIds.
+- **Co-op tank row moved toward the road**: the herbicide and liquid
+  fertilizer tanks now sit 11-17 m further east at the
+  north edge of the yard, opening up the middle of the yard. **Save-safe:**
+  preplaced placeables load at the map's positions, so existing saves get
+  the new layout too (seen with the co-op elevator conversion).
+
+### Fixed
+- **Log cleanup toward a clean ModHub log.** The co-op, dealer and home
+  workshop trigger placeables no longer log "Missing clear / indoor / ai
+  update / leveling areas" (empty sections added, as GIANTS does in its
+  own trigger placeables). Co-op storage no longer logs missing bale
+  triggers: it now excludes woodchips, beet pieces, silage, grass, hay,
+  straw, chaff and TMR, which aren't elevator material. The two main-farm
+  hopper bins no longer log "more than one root node", and the dealer
+  building (`vehicleTrader.i3d`) is resaved in binary form, so it no longer
+  logs "non-binary indexed triangle sets". **Save-safe.**
+- **Traffic dead-end at the map edge** (`primaryRoad09_seg0_laneA` into
+  its U-turn): the primaryRoad08/09 lanes had been snapped onto the
+  flattened roadbed in 0.9.2 while their U-turns and connectors kept the
+  old terrain + 0.2 m height, leaving vertical gaps up to 0.275 m, past the
+  engine's join tolerance. All 133 traffic splines are now re-snapped to
+  terrain + 0.2 m (bridges at their ends only); the check script reports 0
+  unmatched ends. **Save-safe:** traffic splines live in the map, not the
+  savegame, so existing saves pick up the fix.
 
 ## [0.9.2.0] - 2026-12-06
 

@@ -10,8 +10,10 @@
     <storeItem xmlFilename="assets/manvelCoop/liquidFertilizerBuyPoint.xml"/>
     <storeItem xmlFilename="assets/manvelCoop/dieselBuyPoint.xml"/>
     <storeItem xmlFilename="assets/manvelCoop/propaneBuyPoint.xml"/>
+    <storeItem xmlFilename="assets/manvelCoop/anhydrousBuyPoint.xml"/>
     <storeItem xmlFilename="assets/manvelCoop/warehouseSeedBuyPoint.xml"/>
-    <storeItem xmlFilename="$data/placeables/brandless/limeStation/limeStation.xml"/> <!-- co-op lime and fertilizer silo; hidden from the shop -->
+    <storeItem xmlFilename="assets/manvelCoop/elevatorInputsBuyPoint.xml"/>
+    <storeItem xmlFilename="assets/manvelCoop/elevatorStorage.xml"/>
     <storeItem xmlFilename="assets/limeStationTrigger/limeStationTrigger.xml"/>
 
     <storeItem xmlFilename="assets/mainFarm/homeWorkshopTrigger.xml"/>

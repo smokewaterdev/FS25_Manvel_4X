@@ -10,6 +10,7 @@
         <filename>assets/vehicleDealer/workshopTrigger.i3d</filename>
         <boughtWithFarmland>false</boughtWithFarmland><canBeRenamed>false</canBeRenamed>
     </base>
+    <clearAreas/><leveling/><indoorAreas/><ai><updateAreas/></ai>
     <deletedNodes>
         <deletedNode node="tipOcclusionUpdateAreas"/><deletedNode node="collisions"/>
     </deletedNodes>
