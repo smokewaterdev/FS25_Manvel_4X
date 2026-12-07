@@ -60,9 +60,10 @@ More on why the sites are laid out the way they are: [Designing the public sites
 Where the game or its mods still don't match the Valley.
 
 - **Starting soil pH.** Precision Farming starts prime and moderately limited ground acidic. Real Valley soils are naturally alkaline and rarely need lime. Soil-sample and lime those zones before your first crop. [Working the ground]({{ site.baseurl }}/play/working-the-ground/#lime-fertilizer-and-bags)
-- **Missing costs.** No grain drying charge, fungicide, insurance or storage. Corn gains the most from that, and sugar beets and potatoes earn far more than they would on a real farm.
-- **Base-game prices elsewhere.** Specialty crops, vegetables, livestock products and production chains are base game, several times real. A real-scale farm stays in field crops.
-- **Contracts.** Scaled to Manvel's crop values the way GIANTS scales them to its own, so they pay several times real custom rates. Mowing, tedding and baling contracts are base game.
+- **Missing costs.** No grain drying charge, fungicide or insurance. Storage only costs at the co-op (4¢ a bushel a month on Hard); bins on the farm are free. Corn gains the most from that, and sugar beets and potatoes earn far more than they would on a real farm.
+- **Specialty crops.** Sorghum, peas, green beans, red beet, carrots, parsnips, spinach, grapes, olives and poplar aren't grown here, so they're scaled like their nearest real crop rather than measured.
+- **Livestock, greenhouses and production chains.** Scaled to the field crops, not real: FS25's animals don't produce real amounts, so real prices per liter wouldn't mean a real income. Milk is about a quarter of the real price per liter. Production outputs follow their inputs, and the biogas plant makes less power.
+- **Contracts.** Scaled to Manvel's crop values the way GIANTS scales them to its own, so they pay several times real custom rates. Mowing, tedding and baling are scaled to grass.
 - **Machinery and wages.** Base game. Close to real for small and mid-size equipment, roughly 25–40% under real list for the biggest four-wheel drives and combines.
 - **Inputs from other mods.** Urea, starter, seed treatment and the like keep their own prices.
 

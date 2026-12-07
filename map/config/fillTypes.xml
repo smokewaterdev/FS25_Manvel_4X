@@ -312,6 +312,427 @@
                       displacement         ="$data/fillPlanes/sugarBeetsCut_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
                       distance             ="$data/fillPlanes/distance/sugarBeetsCutDistance_diffuse.png" />
         </fillType>
+        <fillType name="SORGHUM" title="$l10n_fillType_sorghum" showOnPriceTable="true" isBulkType="true" achievementName="DeliverySorghum" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.85" maxPhysicalSurfaceAngle="15" />
+            <economy pricePerLiter="0.13364">
+                <factors>
+                    <factor period="1" value="1.04" /> <!-- march -->
+                    <factor period="2" value="1.06" /> <!-- april -->
+                    <factor period="3" value="1.05" /> <!-- may -->
+                    <factor period="4" value="1.02" /> <!-- june -->
+                    <factor period="5" value="0.98" /> <!-- july -->
+                    <factor period="6" value="0.95" /> <!-- august -->
+                    <factor period="7" value="0.94" /> <!-- september -->
+                    <factor period="8" value="0.96" /> <!-- october -->
+                    <factor period="9" value="0.97" /> <!-- november -->
+                    <factor period="10" value="0.99" /> <!-- december -->
+                    <factor period="11" value="1.01" /> <!-- january -->
+                    <factor period="12" value="1.03" /> <!-- february -->
+                </factors>
+            </economy>
+            <effects  fruitSmokeColor="0.3006 0.1651 0.0630 1.0000"/>
+            <image    hud            ="$dataS/menu/hud/fillTypes/hud_fill_sorghum.png" />
+            <pallet   filename       ="$data/objects/pallets/fillablePallet/fillablePallet.xml" />
+            <textures diffuse        ="$data/fillPlanes/sorghum_diffuse.png" unitSize="0.45" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal         ="$data/fillPlanes/sorghum_normal.png"
+                      height         ="$data/fillPlanes/sorghum_height.png"
+                      displacement   ="$data/fillPlanes/sorghum_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance       ="$data/fillPlanes/distance/sorghumDistance_diffuse.png" />
+        </fillType>
+        <fillType name="GREENBEAN" title="$l10n_fillType_greenBean" showOnPriceTable="true" isBulkType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.42" maxPhysicalSurfaceAngle="34" />
+            <economy pricePerLiter="0.23256">
+                <factors>
+                    <factor period="1" value="1.06" /> <!-- march -->
+                    <factor period="2" value="1.05" /> <!-- april -->
+                    <factor period="3" value="1.02" /> <!-- may -->
+                    <factor period="4" value="0.98" /> <!-- june -->
+                    <factor period="5" value="0.95" /> <!-- july -->
+                    <factor period="6" value="0.94" /> <!-- august -->
+                    <factor period="7" value="0.96" /> <!-- september -->
+                    <factor period="8" value="0.97" /> <!-- october -->
+                    <factor period="9" value="0.99" /> <!-- november -->
+                    <factor period="10" value="1.01" /> <!-- december -->
+                    <factor period="11" value="1.03" /> <!-- january -->
+                    <factor period="12" value="1.04" /> <!-- february -->
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ParticleEffect">
+                <alphaClip value="0.3" sharpness="0.01" gradientScale="0.1" alphaScale="1.3" beltAlphaScale="0.5"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_greenbean.png" />
+            <textures diffuse              ="$data/fillPlanes/greenbean_diffuse.png" unitSize="0.5" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/greenbean_normal.png"
+                      height               ="$data/fillPlanes/greenbean_height.png"
+                      displacement         ="$data/fillPlanes/greenbean_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/greenbeanDistance_diffuse.png" />
+        </fillType>
+        <fillType name="PEA" title="$l10n_fillType_pea" showOnPriceTable="true" isBulkType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.72" maxPhysicalSurfaceAngle="34" />
+            <economy pricePerLiter="0.33591">
+                <factors>
+                    <factor period="1" value="1.05" /> <!-- march -->
+                    <factor period="2" value="1.02" /> <!-- april -->
+                    <factor period="3" value="0.98" /> <!-- may -->
+                    <factor period="4" value="0.95" /> <!-- june -->
+                    <factor period="5" value="0.94" /> <!-- july -->
+                    <factor period="6" value="0.96" /> <!-- august -->
+                    <factor period="7" value="0.97" /> <!-- september -->
+                    <factor period="8" value="0.99" /> <!-- october -->
+                    <factor period="9" value="1.01" /> <!-- november -->
+                    <factor period="10" value="1.03" /> <!-- december -->
+                    <factor period="11" value="1.04" /> <!-- january -->
+                    <factor period="12" value="1.06" /> <!-- february -->
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ShaderPlaneEffect">
+                <alphaClip beltAlphaScale="0.3"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_pea.png" />
+            <textures diffuse              ="$data/fillPlanes/pea_diffuse.png" unitSize="0.4" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/pea_normal.png"
+                      height               ="$data/fillPlanes/pea_height.png"
+                      displacement         ="$data/fillPlanes/pea_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/peaDistance_diffuse.png" />
+        </fillType>
+        <fillType name="BEETROOT" title="$l10n_fillType_beetRoot" showOnPriceTable="true" isBulkType="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.52" maxPhysicalSurfaceAngle="34" />
+            <economy pricePerLiter="0.03912">
+                <factors>
+                    <factor period="1" value="1.04" /> <!-- march -->
+                    <factor period="2" value="1.06" /> <!-- april -->
+                    <factor period="3" value="1.05" /> <!-- may -->
+                    <factor period="4" value="1.02" /> <!-- june -->
+                    <factor period="5" value="0.98" /> <!-- july -->
+                    <factor period="6" value="0.95" /> <!-- august -->
+                    <factor period="7" value="0.94" /> <!-- september -->
+                    <factor period="8" value="0.96" /> <!-- october -->
+                    <factor period="9" value="0.97" /> <!-- november -->
+                    <factor period="10" value="0.99" /> <!-- december -->
+                    <factor period="11" value="1.01" /> <!-- january -->
+                    <factor period="12" value="1.03" /> <!-- february -->
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ParticleEffect">
+                <particle particleType="unloading" filename="$data/effects/unload/particle/beetroot/beetroot.i3d" useFillTexture="false" emitCountScale="4" spriteScaleX="1" spriteScaleY="1"/>
+                <alphaClip beltAlphaScale="0.35"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_beetRoot.png" />
+            <pallet   filename             ="$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml" />
+            <textures diffuse              ="$data/fillPlanes/beetroot_diffuse.png" unitSize="0.6" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/beetroot_normal.png"
+                      height               ="$data/fillPlanes/beetroot_height.png"
+                      displacement         ="$data/fillPlanes/beetroot_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/beetrootDistance_diffuse.png" />
+        </fillType>
+        <fillType name="CARROT" title="$l10n_fillType_carrots" showOnPriceTable="true" isBulkType="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.64" maxPhysicalSurfaceAngle="34" />
+            <economy pricePerLiter="0.11994">
+                <factors>
+                    <factor period="1" value="1.04" /> <!-- march -->
+                    <factor period="2" value="1.06" /> <!-- april -->
+                    <factor period="3" value="1.05" /> <!-- may -->
+                    <factor period="4" value="1.02" /> <!-- june -->
+                    <factor period="5" value="0.98" /> <!-- july -->
+                    <factor period="6" value="0.95" /> <!-- august -->
+                    <factor period="7" value="0.94" /> <!-- september -->
+                    <factor period="8" value="0.96" /> <!-- october -->
+                    <factor period="9" value="0.97" /> <!-- november -->
+                    <factor period="10" value="0.99" /> <!-- december -->
+                    <factor period="11" value="1.01" /> <!-- january -->
+                    <factor period="12" value="1.03" /> <!-- february -->
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ParticleEffect">
+                <particle particleType="unloading" filename="$data/effects/unload/particle/carrot/carrot.i3d" useFillTexture="false" emitCountScale="3" spriteScaleX="1" spriteScaleY="1"/>
+                <alphaClip beltAlphaScale="0.4"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_carrot.png" />
+            <pallet   filename             ="$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml" />
+            <textures diffuse              ="$data/fillPlanes/carrot_diffuse.png" unitSize="0.8" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/carrot_normal.png"
+                      height               ="$data/fillPlanes/carrot_height.png"
+                      displacement         ="$data/fillPlanes/carrot_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/carrotDistance_diffuse.png" />
+        </fillType>
+        <fillType name="PARSNIP" title="$l10n_fillType_parsnip" showOnPriceTable="true" isBulkType="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.58" maxPhysicalSurfaceAngle="34" />
+            <economy pricePerLiter="0.11903">
+                <factors>
+                    <factor period="1" value="1.04" /> <!-- march -->
+                    <factor period="2" value="1.06" /> <!-- april -->
+                    <factor period="3" value="1.05" /> <!-- may -->
+                    <factor period="4" value="1.02" /> <!-- june -->
+                    <factor period="5" value="0.98" /> <!-- july -->
+                    <factor period="6" value="0.95" /> <!-- august -->
+                    <factor period="7" value="0.94" /> <!-- september -->
+                    <factor period="8" value="0.96" /> <!-- october -->
+                    <factor period="9" value="0.97" /> <!-- november -->
+                    <factor period="10" value="0.99" /> <!-- december -->
+                    <factor period="11" value="1.01" /> <!-- january -->
+                    <factor period="12" value="1.03" /> <!-- february -->
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ParticleEffect">
+                <particle particleType="unloading" filename="$data/effects/unload/particle/parsnip/parsnip.i3d" useFillTexture="false" emitCountScale="3" spriteScaleX="1" spriteScaleY="1"/>
+                <alphaClip beltAlphaScale="0.3"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_parsnip.png" />
+            <pallet   filename             ="$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml" />
+            <textures diffuse              ="$data/fillPlanes/parsnip_diffuse.png" unitSize="0.8" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/parsnip_normal.png"
+                      height               ="$data/fillPlanes/parsnip_height.png"
+                      displacement         ="$data/fillPlanes/parsnip_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/parsnipDistance_diffuse.png" />
+        </fillType>
+        <fillType name="SPINACH" title="$l10n_fillType_spinach" showOnPriceTable="true" isBulkType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.13" maxPhysicalSurfaceAngle="34" />
+            <economy pricePerLiter="0.08312">
+                <factors>
+                    <factor period="1"  value="0.94" />
+                    <factor period="2"  value="0.94" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="1.01" />
+                    <factor period="5"  value="1.01" />
+                    <factor period="6"  value="1.05" />
+                    <factor period="7"  value="1.04" />
+                    <factor period="8"  value="1.05" />
+                    <factor period="9"  value="1.04" />
+                    <factor period="10" value="1.02" />
+                    <factor period="11" value="1.01" />
+                    <factor period="12" value="0.97" />
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ParticleEffect">
+                <alphaClip value="0.4" sharpness="0.2" gradientScale="0.1" alphaScale="1.0"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_spinach.png" />
+            <pallet   filename             ="$data/objects/pallets/fillablePallet/fillablePallet.xml" />
+            <textures diffuse              ="$data/fillPlanes/spinach_diffuse.png" unitSize="0.75" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/spinach_normal.png"
+                      height               ="$data/fillPlanes/spinach_height.png"
+                      displacement         ="$data/fillPlanes/spinach_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/spinachDistance_diffuse.png" />
+        </fillType>
+        <fillType name="GRAPE" title="$l10n_fillType_grape" showOnPriceTable="true" isBulkType="true" achievementName="DeliveryGrapes" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.60" maxPhysicalSurfaceAngle="15" />
+            <economy pricePerLiter="0.22782">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.08" />
+                    <factor period="3"  value="1.20" />
+                    <factor period="4"  value="1.10" />
+                    <factor period="5"  value="1.03" />
+                    <factor period="6"  value="0.93" />
+                    <factor period="7"  value="0.87" />
+                    <factor period="8"  value="0.75" />
+                    <factor period="9"  value="0.84" />
+                    <factor period="10" value="0.88" />
+                    <factor period="11" value="0.95" />
+                    <factor period="12" value="0.99" />
+                </factors>
+            </economy>
+            <effects  fruitSmokeColor="0.3006 0.1651 0.0630 1.0000">
+                <alphaClip beltAlphaScale="0.33"/>
+            </effects>
+            <image    hud            ="$dataS/menu/hud/fillTypes/hud_fill_grape.png" />
+            <pallet   filename       ="$data/objects/pallets/grapePallet/grapePallet.xml" />
+            <textures diffuse        ="$data/fillPlanes/grape_diffuse.png" unitSize="0.9" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal         ="$data/fillPlanes/grape_normal.png"
+                      height         ="$data/fillPlanes/grape_height.png"
+                      displacement   ="$data/fillPlanes/grape_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance       ="$data/fillPlanes/distance/grapeDistance_diffuse.png" />
+        </fillType>
+        <fillType name="OLIVE" title="$l10n_fillType_olive" showOnPriceTable="true" isBulkType="true" achievementName="DeliveryOlives" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.60" maxPhysicalSurfaceAngle="15" />
+            <economy pricePerLiter="0.22782">
+                <factors>
+                    <factor period="1"  value="0.99" />
+                    <factor period="2"  value="1.05" />
+                    <factor period="3"  value="1.08" />
+                    <factor period="4"  value="1.20" />
+                    <factor period="5"  value="1.10" />
+                    <factor period="6"  value="1.03" />
+                    <factor period="7"  value="0.93" />
+                    <factor period="8"  value="0.87" />
+                    <factor period="9"  value="0.75" />
+                    <factor period="10" value="0.84" />
+                    <factor period="11" value="0.88" />
+                    <factor period="12" value="0.95" />
+                </factors>
+            </economy>
+            <effects  fruitSmokeColor="0.3006 0.1651 0.0630 1.0000">
+                <alphaClip beltAlphaScale="0.25"/>
+            </effects>
+            <image    hud            ="$dataS/menu/hud/fillTypes/hud_fill_olive.png" />
+            <pallet   filename       ="$data/objects/pallets/fillablePallet/fillablePallet.xml" />
+            <textures diffuse        ="$data/fillPlanes/olive_diffuse.png" unitSize="0.5" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal         ="$data/fillPlanes/olive_normal.png"
+                      height         ="$data/fillPlanes/olive_height.png"
+                      displacement   ="$data/fillPlanes/olive_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance       ="$data/fillPlanes/distance/oliveDistance_diffuse.png" />
+        </fillType>
+        <fillType name="POPLAR" title="$l10n_fillType_poplar" showOnPriceTable="false" isBulkType="true">
+            <physics  massPerLiter ="0.40" maxPhysicalSurfaceAngle="50" />
+            <economy  pricePerLiter="0.01511" />
+            <image    hud          ="$dataS/menu/hud/fillTypes/hud_fill_poplar.png" />
+            <textures diffuse      ="$data/fillPlanes/poplar_diffuse.png" unitSize="1.15" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal       ="$data/fillPlanes/poplar_normal.png"
+                      height       ="$data/fillPlanes/poplar_height.png"
+                      displacement ="$data/fillPlanes/poplar_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance     ="$data/fillPlanes/distance/poplarDistance_diffuse.png" />
+        </fillType>
+        <fillType name="DRYGRASS_WINDROW" title="$l10n_fillType_dryGrass" showOnPriceTable="true" isBulkType="true" isBaleType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.07" maxPhysicalSurfaceAngle="50" />
+            <economy pricePerLiter="0.00525">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.02" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.93" />
+                    <factor period="5"  value="0.9" />
+                    <factor period="6"  value="0.9" />
+                    <factor period="7"  value="0.93" />
+                    <factor period="8"  value="0.99" />
+                    <factor period="9"  value="1.05" />
+                    <factor period="10" value="1.08" />
+                    <factor period="11" value="1.11" />
+                    <factor period="12" value="1.11" />
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ParticleEffect" fillSmokeColor="0.3098 0.1771 0.0474 0.15">
+                <alphaClip value="0.2" sharpness="0.05" gradientScale="0.1" alphaScale="1.8" beltAlphaScale="0.65"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_dryGrass_windrow.png" />
+            <textures diffuse              ="$data/fillPlanes/hay_diffuse.png" unitSize="1" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/hay_normal.png"
+                      height               ="$data/fillPlanes/hay_height.png"
+                      displacement         ="$data/fillPlanes/hay_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/hayDistance_diffuse.png" />
+        </fillType>
+        <fillType name="GRASS_WINDROW" title="$l10n_fillType_grass" showOnPriceTable="true" isBulkType="true" isBaleType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.30" maxPhysicalSurfaceAngle="50" />
+            <economy pricePerLiter="0.00422">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.02" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.93" />
+                    <factor period="5"  value="0.9" />
+                    <factor period="6"  value="0.9" />
+                    <factor period="7"  value="0.93" />
+                    <factor period="8"  value="0.99" />
+                    <factor period="9"  value="1.05" />
+                    <factor period="10" value="1.08" />
+                    <factor period="11" value="1.11" />
+                    <factor period="12" value="1.11" />
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ParticleEffect" fillSmokeColor="0.3098 0.1771 0.0474 0.15">
+                <alphaClip value="0.2" sharpness="0.05" gradientScale="0.1" alphaScale="1.8" beltAlphaScale="0.6"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_grass_windrow.png" />
+            <textures diffuse              ="$data/fillPlanes/grass_diffuse.png" unitSize="1" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/grass_normal.png"
+                      height               ="$data/fillPlanes/grass_height.png"
+                      displacement         ="$data/fillPlanes/grass_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/grassDistance_diffuse.png" />
+        </fillType>
+        <fillType name="GRASS" title="$l10n_fillType_grass" showOnPriceTable="false" isBulkType="true" isBaleType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.30" maxPhysicalSurfaceAngle="50" />
+            <economy pricePerLiter="0.00422">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.02" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.93" />
+                    <factor period="5"  value="0.9" />
+                    <factor period="6"  value="0.9" />
+                    <factor period="7"  value="0.93" />
+                    <factor period="8"  value="0.99" />
+                    <factor period="9"  value="1.05" />
+                    <factor period="10" value="1.08" />
+                    <factor period="11" value="1.11" />
+                    <factor period="12" value="1.11" />
+                </factors>
+            </economy>
+            <effects fruitSmokeColor="0.3098 0.1771 0.0474 0.15"/>
+            <image   hud            ="$dataS/menu/hud/fillTypes/hud_fill_grass.png" />
+        </fillType>
+        <fillType name="SILAGE" title="$l10n_fillType_silage" showOnPriceTable="true" isBulkType="true" isBaleType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.45" maxPhysicalSurfaceAngle="40" />
+            <economy pricePerLiter="0.01134"/>
+            <effects  prioritizedEffectType="ParticleEffect">
+                <alphaClip value="0.25" sharpness="0.05" gradientScale="0.1" alphaScale="1.1" beltAlphaScale="0.5"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_silage.png" />
+            <textures diffuse              ="$data/fillPlanes/silage_diffuse.png" unitSize="1" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/silage_normal.png"
+                      height               ="$data/fillPlanes/silage_height.png"
+                      displacement         ="$data/fillPlanes/silage_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/silageDistance_diffuse.png" />
+        </fillType>
+        <fillType name="CHAFF" title="$l10n_fillType_chaff" showOnPriceTable="false" isBulkType="true" isBaleType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.30" maxPhysicalSurfaceAngle="40" />
+            <economy pricePerLiter="0.00394">
+                <factors>
+                    <factor period="1"  value="1.08" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.00" />
+                    <factor period="4"  value="0.96" />
+                    <factor period="5"  value="1.00" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="0.93" />
+                    <factor period="8"  value="1.06" />
+                    <factor period="9"  value="1.08" />
+                    <factor period="10" value="1.11" />
+                    <factor period="11" value="1.12" />
+                    <factor period="12" value="1.13" />
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ParticleEffect">
+                <alphaClip value="0.15" sharpness="0.02" gradientScale="0.1" alphaScale="1.3" beltAlphaScale="0.6"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_chaff.png" />
+            <textures diffuse              ="$data/fillPlanes/chaff_diffuse.png" unitSize="1" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/chaff_normal.png"
+                      height               ="$data/fillPlanes/chaff_height.png"
+                      displacement         ="$data/fillPlanes/chaff_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/chaffDistance_diffuse.png" />
+        </fillType>
+        <fillType name="STRAW" title="$l10n_fillType_straw" showOnPriceTable="true" isBulkType="true" isBaleType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.06" maxPhysicalSurfaceAngle="50" />
+            <economy pricePerLiter="0.00384">
+                <factors>
+                    <factor period="1"  value="1.00" />
+                    <factor period="2"  value="1.07" />
+                    <factor period="3"  value="0.99" />
+                    <factor period="4"  value="0.94" />
+                    <factor period="5"  value="0.85" />
+                    <factor period="6"  value="0.81" />
+                    <factor period="7"  value="0.86" />
+                    <factor period="8"  value="0.99" />
+                    <factor period="9"  value="1.08" />
+                    <factor period="10" value="1.13" />
+                    <factor period="11" value="1.21" />
+                    <factor period="12" value="1.08" />
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ParticleEffect">
+                <alphaClip value="0.2" sharpness="0.05" gradientScale="0.1" alphaScale="2.0" beltAlphaScale="0.65"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_straw.png" />
+            <textures diffuse              ="$data/fillPlanes/straw_diffuse.png" unitSize="1.25" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/straw_normal.png"
+                      height               ="$data/fillPlanes/straw_height.png"
+                      displacement         ="$data/fillPlanes/straw_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/strawDistance_diffuse.png" />
+        </fillType>
+        <fillType name="FORAGE_MIXING" title="$l10n_fillType_forage_mixing" showOnPriceTable="false" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter ="0.30" maxPhysicalSurfaceAngle="40" />
+            <economy pricePerLiter="0.00366" />
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_forageMix.png" />
+        </fillType>
         <fillType name="SEEDS" title="$l10n_fillType_seeds" showOnPriceTable="true" isBulkType="true" unitShort="$l10n_unit_literShort">
             <physics massPerLiter="0.35" maxPhysicalSurfaceAngle="15" />
             <economy pricePerLiter="0.70374">
@@ -382,6 +803,913 @@
             <physics massPerLiter ="1.00" maxPhysicalSurfaceAngle="0" />
             <economy pricePerLiter="0.67364" />
             <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_diesel.png" />
+        </fillType>
+        <fillType name="MILK" title="$l10n_fillType_milk" showOnPriceTable="true" isBulkType="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="1.03" maxPhysicalSurfaceAngle="0" />
+            <economy pricePerLiter="0.12377">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_milkCow.png" />
+        </fillType>
+        <fillType name="GOATMILK" title="$l10n_fillType_goatMilk" showOnPriceTable="true" isBulkType="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="1.03" maxPhysicalSurfaceAngle="0" />
+            <economy pricePerLiter="0.49860">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud="$dataS/menu/hud/fillTypes/hud_fill_milkGoat.png" />
+            <pallet filename="$data/objects/pallets/goatMilkCanPallet/goatMilkCanPallet.xml" />
+        </fillType>
+        <fillType name="BUFFALOMILK" title="$l10n_fillType_buffaloMilk" showOnPriceTable="true" isBulkType="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="1.03" maxPhysicalSurfaceAngle="0" />
+            <economy pricePerLiter="0.61883">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud="$dataS/menu/hud/fillTypes/hud_fill_milkBuffalo.png" />
+        </fillType>
+        <fillType name="EGG" title="$l10n_fillType_egg" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.2" maxPhysicalSurfaceAngle="23" />
+            <economy pricePerLiter="0.19803">
+                <factors>
+                    <factor period="1"  value="0.79" />
+                    <factor period="2"  value="0.71" />
+                    <factor period="3"  value="0.91" />
+                    <factor period="4"  value="1.10" />
+                    <factor period="5"  value="1.11" />
+                    <factor period="6"  value="0.94" />
+                    <factor period="7"  value="0.94" />
+                    <factor period="8"  value="1.03" />
+                    <factor period="9"  value="1.25" />
+                    <factor period="10" value="1.21" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="0.91" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_egg.png" />
+            <pallet filename="$data/objects/pallets/eggBoxPallet/eggBoxPallet.xml" />
+        </fillType>
+        <fillType name="WOOL" title="$l10n_fillType_wool" showOnPriceTable="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.76" maxPhysicalSurfaceAngle="80" />
+            <economy pricePerLiter="0.16620">
+                <factors>
+                    <factor period="1"  value="1.13" />
+                    <factor period="2"  value="1.25" />
+                    <factor period="3"  value="1.29" />
+                    <factor period="4"  value="1.19" />
+                    <factor period="5"  value="0.99" />
+                    <factor period="6"  value="0.91" />
+                    <factor period="7"  value="0.81" />
+                    <factor period="8"  value="0.77" />
+                    <factor period="9"  value="0.85" />
+                    <factor period="10" value="0.95" />
+                    <factor period="11" value="0.93" />
+                    <factor period="12" value="0.97" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_wool.png" />
+            <pallet filename="$data/objects/pallets/woolPallet/woolPallet.xml" />
+        </fillType>
+        <fillType name="HONEY" title="$l10n_fillType_honey" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.45" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.17681">
+                <factors>
+                    <factor period="1"  value="1.12" />
+                    <factor period="2"  value="1.08" />
+                    <factor period="3"  value="1.01" />
+                    <factor period="4"  value="1.00" />
+                    <factor period="5"  value="0.96" />
+                    <factor period="6"  value="0.93" />
+                    <factor period="7"  value="0.91" />
+                    <factor period="8"  value="0.94" />
+                    <factor period="9"  value="0.97" />
+                    <factor period="10" value="1.00" />
+                    <factor period="11" value="1.03" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_honey.png" />
+            <pallet filename="$data/objects/pallets/honeyBoxPallet/honeyBoxPallet.xml" />
+        </fillType>
+        <fillType name="TOMATO" title="$l10n_fillType_tomato" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.7" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.08840">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.00" />
+                    <factor period="4"  value="0.99" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="0.92" />
+                    <factor period="8"  value="0.90" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.13" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_tomato.png" />
+            <pallet filename="$data/objects/pallets/tomatoesBoxPallet/tomatoesBoxPallet.xml" />
+        </fillType>
+        <fillType name="LETTUCE" title="$l10n_fillType_lettuce" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.7" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.17504">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.00" />
+                    <factor period="4"  value="0.99" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="0.92" />
+                    <factor period="8"  value="0.90" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.13" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_lettuce.png" />
+            <pallet filename="$data/objects/pallets/lettuceBoxPallet/lettuceBoxPallet.xml" />
+        </fillType>
+        <fillType name="STRAWBERRY" title="$l10n_fillType_strawberry" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.7" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.07956">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.00" />
+                    <factor period="4"  value="0.99" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="0.92" />
+                    <factor period="8"  value="0.90" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.13" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_strawberry.png" />
+            <pallet filename="$data/objects/pallets/strawberriesBoxPallet/strawberriesBoxPallet.xml" />
+        </fillType>
+        <fillType name="SPRING_ONION" title="$l10n_fillType_springOnion" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.7" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.07956">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.00" />
+                    <factor period="4"  value="0.99" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="0.92" />
+                    <factor period="8"  value="0.90" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.13" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_springOnion.png" />
+            <pallet filename="$data/objects/pallets/springOnionBoxPallet/springOnionBoxPallet.xml" />
+        </fillType>
+        <fillType name="NAPACABBAGE" title="$l10n_fillType_napaCabbage" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.2" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.06188">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.00" />
+                    <factor period="4"  value="0.99" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="0.92" />
+                    <factor period="8"  value="0.90" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.13" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_napaCabbage.png" />
+            <pallet filename="$data/objects/pallets/napaCabbageBoxPallet/napaCabbageBoxPallet.xml" />
+        </fillType>
+        <fillType name="CHILLI" title="$l10n_fillType_chilli" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.0" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.07956">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.00" />
+                    <factor period="4"  value="0.99" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="0.92" />
+                    <factor period="8"  value="0.90" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.13" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_chilli.png" />
+            <pallet filename="$data/objects/pallets/chilliBoxPallet/chilliBoxPallet.xml" />
+        </fillType>
+        <fillType name="GARLIC" title="$l10n_fillType_garlic" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.0" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.07956">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.00" />
+                    <factor period="4"  value="0.99" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="0.92" />
+                    <factor period="8"  value="0.90" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.13" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_garlic.png" />
+            <pallet filename="$data/objects/pallets/garlicBoxPallet/garlicBoxPallet.xml" />
+        </fillType>
+        <fillType name="ENOKI" title="$l10n_fillType_enoki" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.0" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.07426">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.00" />
+                    <factor period="4"  value="0.99" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="0.92" />
+                    <factor period="8"  value="0.90" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.13" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_enoki.png" />
+            <pallet filename="$data/objects/pallets/enokiBoxPallet/enokiBoxPallet.xml" />
+        </fillType>
+        <fillType name="OYSTER" title="$l10n_fillType_oyster" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.0" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.15294">
+                <factors>
+                    <factor period="1"  value="1.05" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.00" />
+                    <factor period="4"  value="0.99" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="0.92" />
+                    <factor period="8"  value="0.90" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.13" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_oyster.png" />
+            <pallet filename="$data/objects/pallets/oysterBoxPallet/oysterBoxPallet.xml" />
+        </fillType>
+        <fillType name="RICESAPLINGS" title="$l10n_fillType_riceSaplings" showOnPriceTable="true">
+            <physics massPerLiter ="5.00" maxPhysicalSurfaceAngle="0" />
+            <economy pricePerLiter="0.58878" />
+            <image   hud     ="$dataS/menu/hud/fillTypes/hud_fill_riceSaplings.png" />
+            <pallet  filename="$data/objects/pallets/riceSaplingPallet/riceSaplingPallet.xml" />
+        </fillType>
+        <fillType name="MANURE" title="$l10n_fillType_manure" showOnPriceTable="true" isBulkType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.7" maxPhysicalSurfaceAngle="30" />
+            <economy pricePerLiter="0.01120">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.03" />
+                    <factor period="3"  value="0.97" />
+                    <factor period="4"  value="0.92" />
+                    <factor period="5"  value="0.89" />
+                    <factor period="6"  value="0.89" />
+                    <factor period="7"  value="0.93" />
+                    <factor period="8"  value="0.98" />
+                    <factor period="9"  value="1.05" />
+                    <factor period="10" value="1.08" />
+                    <factor period="11" value="1.11" />
+                    <factor period="12" value="1.11" />
+                </factors>
+            </economy>
+            <effects  prioritizedEffectType="ParticleEffect" fillSmokeColor="0.8 0.8 0.8 1">
+                <alphaClip value="0.4" sharpness="0.05" gradientScale="0.1" alphaScale="2.0" beltAlphaScale="0.7"/>
+            </effects>
+            <image    hud                  ="$dataS/menu/hud/fillTypes/hud_fill_manure.png" />
+            <textures diffuse              ="$data/fillPlanes/manure_diffuse.png" unitSize="1" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal               ="$data/fillPlanes/manure_normal.png"
+                      height               ="$data/fillPlanes/manure_height.png"
+                      displacement         ="$data/fillPlanes/manure_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance             ="$data/fillPlanes/distance/manureDistance_diffuse.png" />
+        </fillType>
+        <fillType name="LIQUIDMANURE" title="$l10n_fillType_liquidManure" showOnPriceTable="true" isBulkType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.90" maxPhysicalSurfaceAngle="0" />
+            <economy pricePerLiter="0.01120">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.03" />
+                    <factor period="3"  value="0.97" />
+                    <factor period="4"  value="0.92" />
+                    <factor period="5"  value="0.89" />
+                    <factor period="6"  value="0.89" />
+                    <factor period="7"  value="0.93" />
+                    <factor period="8"  value="0.98" />
+                    <factor period="9"  value="1.05" />
+                    <factor period="10" value="1.08" />
+                    <factor period="11" value="1.11" />
+                    <factor period="12" value="1.11" />
+                </factors>
+            </economy>
+            <image    hud         ="$dataS/menu/hud/fillTypes/hud_fill_liquidManure.png" />
+            <textures diffuse     ="$data/fillPlanes/liquidManure_diffuse.png" unitSize="1" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal      ="$data/fillPlanes/liquidManure_normal.png"
+                      height      ="$data/fillPlanes/liquidManure_height.png"
+                      displacement="$data/fillPlanes/liquidManure_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance    ="$data/fillPlanes/distance/manureDistance_diffuse.png" />
+        </fillType>
+        <fillType name="DIGESTATE" title="$l10n_fillType_digestate" showOnPriceTable="true" isBulkType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.90" maxPhysicalSurfaceAngle="0" />
+            <economy pricePerLiter="0.01120">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.03" />
+                    <factor period="3"  value="0.97" />
+                    <factor period="4"  value="0.92" />
+                    <factor period="5"  value="0.89" />
+                    <factor period="6"  value="0.89" />
+                    <factor period="7"  value="0.93" />
+                    <factor period="8"  value="0.98" />
+                    <factor period="9"  value="1.05" />
+                    <factor period="10" value="1.08" />
+                    <factor period="11" value="1.11" />
+                    <factor period="12" value="1.11" />
+                </factors>
+            </economy>
+            <image    hud         ="$dataS/menu/hud/fillTypes/hud_fill_digestate.png" />
+            <textures diffuse     ="$data/fillPlanes/liquidManure_diffuse.png" unitSize="1" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal      ="$data/fillPlanes/liquidManure_normal.png"
+                      height      ="$data/fillPlanes/liquidManure_height.png"
+                      displacement="$data/fillPlanes/liquidManure_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance    ="$data/fillPlanes/distance/manureDistance_diffuse.png" />
+        </fillType>
+        <fillType name="BREAD" title="$l10n_fillType_bread" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.25" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.27030">
+                <factors>
+                    <factor period="1"  value="1.00" />
+                    <factor period="2"  value="1.07" />
+                    <factor period="3"  value="0.99" />
+                    <factor period="4"  value="0.94" />
+                    <factor period="5"  value="0.85" />
+                    <factor period="6"  value="0.81" />
+                    <factor period="7"  value="0.86" />
+                    <factor period="8"  value="0.99" />
+                    <factor period="9"  value="1.08" />
+                    <factor period="10" value="1.13" />
+                    <factor period="11" value="1.21" />
+                    <factor period="12" value="1.08" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_bread.png" />
+            <pallet filename="$data/objects/pallets/bakeryBoxPallet/bakeryBoxPallet.xml" />
+        </fillType>
+        <fillType name="BUFFALOMILK_BOTTLED" title="$l10n_fillType_buffaloMilk_bottled" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.03" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.44026">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_buffaloMilk_bottled.png" />
+            <pallet filename="$data/objects/pallets/milkBottlesBoxPallet/buffaloMilkBottlesBoxPallet.xml" />
+        </fillType>
+        <fillType name="BUFFALOMOZZARELLA" title="$l10n_fillType_buffaloMozzarella" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.5" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="1.32607">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_buffaloMozzarella.png" />
+            <pallet filename="$data/objects/pallets/mozzarellaBufalaBoxPallet/mozzarellaBufalaBoxPallet.xml" />
+        </fillType>
+        <fillType name="BUTTER" title="$l10n_fillType_butter" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.9" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.19803">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_butter.png" />
+            <pallet filename="$data/objects/pallets/butterBoxPallet/butterBoxPallet.xml" />
+        </fillType>
+        <fillType name="CAKE" title="$l10n_fillType_cake" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.85" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.63005">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_cake.png" />
+            <pallet filename="$data/objects/pallets/cakePallet/cakePallet.xml" />
+        </fillType>
+        <fillType name="CANNED_PEAS" title="$l10n_fillType_cannedPea" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.83848"/>
+            <image   hud     ="$dataS/menu/hud/fillTypes/hud_fill_cannedPeas.png" />
+            <pallet  filename="$data/objects/pallets/cannedPeasBoxPallet/cannedPeasBoxPallet.xml" />
+        </fillType>
+        <fillType name="CANOLA_OIL" title="$l10n_fillType_canolaOil" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.9" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.70874">
+                <factors>
+                    <factor period="1"  value="1.07" />
+                    <factor period="2"  value="0.99" />
+                    <factor period="3"  value="0.94" />
+                    <factor period="4"  value="0.85" />
+                    <factor period="5"  value="0.81" />
+                    <factor period="6"  value="0.86" />
+                    <factor period="7"  value="0.99" />
+                    <factor period="8"  value="1.08" />
+                    <factor period="9"  value="1.13" />
+                    <factor period="10" value="1.21" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.00" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_oil_canola.png" />
+            <pallet filename="$data/objects/pallets/canolaOilPallet/canolaOilPallet.xml" />
+        </fillType>
+        <fillType name="CEREAL" title="$l10n_fillType_cereal" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.5" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.84016">
+                <factors>
+                    <factor period="1"  value="1.12" />
+                    <factor period="2"  value="1.08" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="1.00" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="1.02" />
+                    <factor period="7"  value="0.91" />
+                    <factor period="8"  value="1.01" />
+                    <factor period="9"  value="0.97" />
+                    <factor period="10" value="1.00" />
+                    <factor period="11" value="1.03" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_cereals.png" />
+            <pallet filename="$data/objects/pallets/cerealsPallet/cerealsPallet.xml" />
+        </fillType>
+        <fillType name="CHEESE" title="$l10n_fillType_cheese" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.5" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.31826">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_cheese.png" />
+            <pallet filename="$data/objects/pallets/cheesePallet/cheesePallet.xml" />
+        </fillType>
+        <fillType name="CHOCOLATE" title="$l10n_fillType_chocolate" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.47347">
+                <factors>
+                    <factor period="1"  value="0.99" />
+                    <factor period="2"  value="1.02" />
+                    <factor period="3"  value="1.04" />
+                    <factor period="4"  value="1.08" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.92" />
+                    <factor period="7"  value="0.95" />
+                    <factor period="8"  value="0.91" />
+                    <factor period="9"  value="0.96" />
+                    <factor period="10" value="1.00" />
+                    <factor period="11" value="1.04" />
+                    <factor period="12" value="1.08" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_chocolate.png" />
+            <pallet filename="$data/objects/pallets/chocolateBoxPallet/chocolateBoxPallet.xml" />
+        </fillType>
+        <fillType name="CLOTHES" title="$l10n_fillType_clothes" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.3" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="1.50288">
+                <factors>
+                    <factor period="1"  value="1.13" />
+                    <factor period="2"  value="1.25" />
+                    <factor period="3"  value="1.29" />
+                    <factor period="4"  value="1.19" />
+                    <factor period="5"  value="0.99" />
+                    <factor period="6"  value="0.91" />
+                    <factor period="7"  value="0.81" />
+                    <factor period="8"  value="0.77" />
+                    <factor period="9"  value="0.85" />
+                    <factor period="10" value="0.95" />
+                    <factor period="11" value="0.93" />
+                    <factor period="12" value="0.97" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_clothes.png" />
+            <pallet filename="$data/objects/pallets/clothesBoxPallet/clothesBoxPallet.xml" />
+        </fillType>
+        <fillType name="FABRIC" title="$l10n_fillType_fabric" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.5" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.70724">
+                <factors>
+                    <factor period="1"  value="1.13" />
+                    <factor period="2"  value="1.25" />
+                    <factor period="3"  value="1.29" />
+                    <factor period="4"  value="1.19" />
+                    <factor period="5"  value="0.99" />
+                    <factor period="6"  value="0.91" />
+                    <factor period="7"  value="0.81" />
+                    <factor period="8"  value="0.77" />
+                    <factor period="9"  value="0.85" />
+                    <factor period="10" value="0.95" />
+                    <factor period="11" value="0.93" />
+                    <factor period="12" value="0.97" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_fabric.png" />
+            <pallet filename="$data/objects/pallets/fabricsPallet/fabricsPallet.xml" />
+        </fillType>
+        <fillType name="FERMENTEDNAPACABBAGE" title="$l10n_fillType_fermentedNapaCabbage" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.11493"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_fermentedNapaCabbage.png" />
+            <pallet  filename     ="$data/objects/pallets/fermentedNapaCabbageBoxPallet/fermentedNapaCabbageBoxPallet.xml" />
+        </fillType>
+        <fillType name="FLOUR" title="$l10n_fillType_flour" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.4" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.11303">
+                <factors>
+                    <factor period="1"  value="1.00" />
+                    <factor period="2"  value="1.07" />
+                    <factor period="3"  value="0.99" />
+                    <factor period="4"  value="0.94" />
+                    <factor period="5"  value="0.85" />
+                    <factor period="6"  value="0.81" />
+                    <factor period="7"  value="0.86" />
+                    <factor period="8"  value="0.99" />
+                    <factor period="9"  value="1.08" />
+                    <factor period="10" value="1.13" />
+                    <factor period="11" value="1.21" />
+                    <factor period="12" value="1.08" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_flour.png" />
+            <pallet filename="$data/objects/pallets/flourPallet/flourBoxPallet.xml" />
+        </fillType>
+        <fillType name="GOATCHEESE" title="$l10n_fillType_goatCheese" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.5" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.31119">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_goatCheese.png" />
+            <pallet filename="$data/objects/pallets/goatCheeseBoxPallet/goatCheeseBoxPallet.xml" />
+        </fillType>
+        <fillType name="GOATMILK_BOTTLED" title="$l10n_fillType_goatMilk_bottled" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.03" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.37307">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_goatMilk_bottled.png" />
+            <pallet filename="$data/objects/pallets/milkBottlesBoxPallet/goatMilkBottlesBoxPallet.xml" />
+        </fillType>
+        <fillType name="GRAPEJUICE" title="$l10n_fillType_grapeJuice" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.62339">
+                <factors>
+                    <factor period="1"  value="1.02" />
+                    <factor period="2"  value="1.04" />
+                    <factor period="3"  value="1.05" />
+                    <factor period="4"  value="0.99" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="1.02" />
+                    <factor period="8"  value="1.05" />
+                    <factor period="9"  value="1.08" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="0.96" />
+                    <factor period="12" value="1.12" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_grapeJuice.png" />
+            <pallet filename="$data/objects/pallets/grapeJuicePallet/grapeJuicePallet.xml" />
+        </fillType>
+        <fillType name="JARRED_GREENBEAN" title="$l10n_fillType_jarredGreenBean" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.60918"/>
+            <image   hud     ="$dataS/menu/hud/fillTypes/hud_fill_jarredGreenBeans.png" />
+            <pallet  filename="$data/objects/pallets/jarredGreenBeansPallet/jarredGreenBeansPallet.xml" />
+        </fillType>
+        <fillType name="MILK_BOTTLED" title="$l10n_fillType_milk_bottled" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.03" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.10255">
+                <factors>
+                    <factor period="1"  value="1.06" />
+                    <factor period="2"  value="1.01" />
+                    <factor period="3"  value="0.96" />
+                    <factor period="4"  value="0.90" />
+                    <factor period="5"  value="0.95" />
+                    <factor period="6"  value="0.95" />
+                    <factor period="7"  value="1.03" />
+                    <factor period="8"  value="1.09" />
+                    <factor period="9"  value="0.98" />
+                    <factor period="10" value="0.96" />
+                    <factor period="11" value="1.08" />
+                    <factor period="12" value="1.07" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_cowMilk_bottled.png" />
+            <pallet filename="$data/objects/pallets/milkBottlesBoxPallet/milkBottlesBoxPallet.xml" />
+        </fillType>
+        <fillType name="NOODLESOUP" title="$l10n_fillType_noodleSoup" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.25850"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_noodleSoup.png" />
+            <pallet  filename     ="$data/objects/pallets/noodleSoupPallet/noodleSoupBoxPallet.xml" />
+        </fillType>
+        <fillType name="OLIVE_OIL" title="$l10n_fillType_oliveOil" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.9" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.92186">
+                <factors>
+                    <factor period="1"  value="0.99" />
+                    <factor period="2"  value="1.05" />
+                    <factor period="3"  value="1.08" />
+                    <factor period="4"  value="1.20" />
+                    <factor period="5"  value="1.10" />
+                    <factor period="6"  value="1.03" />
+                    <factor period="7"  value="0.93" />
+                    <factor period="8"  value="0.87" />
+                    <factor period="9"  value="0.75" />
+                    <factor period="10" value="0.84" />
+                    <factor period="11" value="0.88" />
+                    <factor period="12" value="0.95" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_oil_olive.png" />
+            <pallet filename="$data/objects/pallets/oliveOilPallet/oliveOilPallet.xml" />
+        </fillType>
+        <fillType name="POTATOCHIPS" title="$l10n_fillType_potatoChips" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.3" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="1.07744"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_potatoChips.png" />
+            <pallet  filename     ="$data/objects/pallets/potatoChipsPallet/potatoChipsPallet.xml" />
+        </fillType>
+        <fillType name="PRESERVEDBEETROOT" title="$l10n_fillType_preservedFoodBeetRoot" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.17957"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_preservedFoodBeetRoot.png" />
+            <pallet  filename     ="$data/objects/pallets/preservedFoodBeetRootPallet/preservedFoodBeetRootPallet.xml" />
+        </fillType>
+        <fillType name="PRESERVEDCARROTS" title="$l10n_fillType_preservedFoodCarrots" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.52701"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_preservedFoodCarrot.png" />
+            <pallet  filename     ="$data/objects/pallets/preservedFoodCarrotsPallet/preservedFoodCarrotsPallet.xml" />
+        </fillType>
+        <fillType name="PRESERVEDPARSNIP" title="$l10n_fillType_preservedFoodParsnip" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.52519"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_preservedFoodParsnip.png" />
+            <pallet  filename     ="$data/objects/pallets/preservedFoodParsnipPallet/preservedFoodParsnipPallet.xml" />
+        </fillType>
+        <fillType name="RAISINS" title="$l10n_fillType_raisins" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.62" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.61583">
+                <factors>
+                    <factor period="1"  value="1.08" />
+                    <factor period="2"  value="1.07" />
+                    <factor period="3"  value="1.05" />
+                    <factor period="4"  value="0.97" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="1.10" />
+                    <factor period="8"  value="1.11" />
+                    <factor period="9"  value="1.06" />
+                    <factor period="10" value="0.95" />
+                    <factor period="11" value="0.91" />
+                    <factor period="12" value="0.99" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_raisins.png" />
+            <pallet filename="$data/objects/pallets/raisinBoxPallet/raisinBoxPallet.xml" />
+        </fillType>
+        <fillType name="ROPE" title="$l10n_fillType_rope" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.89289"/>
+            <image   hud     ="$dataS/menu/hud/fillTypes/hud_fill_rope.png" />
+            <pallet  filename="$data/objects/pallets/ropePallet/ropePallet.xml" />
+        </fillType>
+        <fillType name="SOUPCANSBEETROOT" title="$l10n_fillType_soupCansBeetroot" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.27095"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_soupCan_beetRoot.png" />
+            <pallet  filename     ="$data/objects/pallets/soupCansPallet/soupCansPalletBeetroot.xml" />
+        </fillType>
+        <fillType name="SOUPCANSCARROTS" title="$l10n_fillType_soupCansCarrots" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.80414"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_soupCan_carrot.png" />
+            <pallet  filename     ="$data/objects/pallets/soupCansPallet/soupCansPalletCarrots.xml" />
+        </fillType>
+        <fillType name="SOUPCANSMIXED" title="$l10n_fillType_soupCansMixed" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.67897"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_soupCan.png" />
+            <pallet  filename     ="$data/objects/pallets/soupCansPallet/soupCansPallet.xml" />
+        </fillType>
+        <fillType name="SOUPCANSPARSNIP" title="$l10n_fillType_soupCansParsnip" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.79959"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_soupCan_parsnip.png" />
+            <pallet  filename     ="$data/objects/pallets/soupCansPallet/soupCansPalletParsnip.xml" />
+        </fillType>
+        <fillType name="SOUPCANSPOTATO" title="$l10n_fillType_soupCansPotato" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter ="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="1.13127"/>
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_soupCan_potato.png" />
+            <pallet  filename     ="$data/objects/pallets/soupCansPallet/soupCansPalletPotato.xml" />
+        </fillType>
+        <fillType name="SPINACH_BAGS" title="$l10n_fillType_spinachBag" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.8" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.29281"/>
+            <image   hud     ="$dataS/menu/hud/fillTypes/hud_fill_spinachbags.png" />
+            <pallet  filename="$data/objects/pallets/freshSpinachBagsPallet/freshSpinachBagsPallet.xml" />
+        </fillType>
+        <fillType name="SUGAR" title="$l10n_fillType_sugar" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.0" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.16032">
+                <factors>
+                    <factor period="1"  value="0.94" />
+                    <factor period="2"  value="0.96" />
+                    <factor period="3"  value="1.01" />
+                    <factor period="4"  value="1.01" />
+                    <factor period="5"  value="1.05" />
+                    <factor period="6"  value="1.04" />
+                    <factor period="7"  value="1.05" />
+                    <factor period="8"  value="1.04" />
+                    <factor period="9"  value="1.02" />
+                    <factor period="10" value="1.01" />
+                    <factor period="11" value="0.97" />
+                    <factor period="12" value="0.94" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_sugar.png" />
+            <pallet filename="$data/objects/pallets/sugarPallet/sugarBoxPallet.xml" />
+        </fillType>
+        <fillType name="SUNFLOWER_OIL" title="$l10n_fillType_sunflowerOil" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.9" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.43339">
+                <factors>
+                    <factor period="1"  value="1.20" />
+                    <factor period="2"  value="1.17" />
+                    <factor period="3"  value="1.05" />
+                    <factor period="4"  value="0.87" />
+                    <factor period="5"  value="0.94" />
+                    <factor period="6"  value="0.99" />
+                    <factor period="7"  value="1.10" />
+                    <factor period="8"  value="1.11" />
+                    <factor period="9"  value="1.06" />
+                    <factor period="10" value="0.65" />
+                    <factor period="11" value="0.74" />
+                    <factor period="12" value="1.12" />
+                </factors>
+            </economy>
+            <image  hud     ="$dataS/menu/hud/fillTypes/hud_fill_oil_sunflower.png" />
+            <pallet filename="$data/objects/pallets/sunflowerOilPallet/sunflowerOilPallet.xml" />
         </fillType>
         <!-- END cropEconomy -->
     </fillTypes>

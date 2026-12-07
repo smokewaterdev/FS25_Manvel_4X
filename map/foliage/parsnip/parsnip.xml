@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="parsnip" shownOnMap="true" useForFieldMissions="false">
         <mapColors default="0.6795 0.5149 0.3278 1" colorBlind="0.3941 0.2120 0.1220 1" />
-        <harvest litersPerSqm="6.95" />
+        <harvest litersPerSqm="4.838" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="true" increasesDensity="true" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="0" needsRolling="false" litersPerSqm="0.001" isAvailable="true" />

@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="carrot" shownOnMap="true" useForFieldMissions="false">
         <mapColors default="0.7454 0.1329 0.0356 1" colorBlind="0.1070 0.2086 0.2462 1" />
-        <harvest litersPerSqm="7.7" />
+        <harvest litersPerSqm="5.36" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="true" increasesDensity="true" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="0" needsRolling="false" litersPerSqm="0.001" isAvailable="true" />

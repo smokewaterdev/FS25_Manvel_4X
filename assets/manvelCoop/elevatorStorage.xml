@@ -72,7 +72,12 @@
             <unloadTrigger exactFillRootNode="unloadNodeTrain" fillTypeCategories="BULK" fillTypesExclude="WOODCHIPS SUGARBEET_CUT SILAGE GRASS_WINDROW DRYGRASS_WINDROW STRAW CHAFF FORAGE"/>
         </unloadingStation>
         <storages perFarm="true">
-            <storage fillTypeCategories="BULK" capacity="500000" costsPerFillLevelAndDay="0.005" isExtension="false"/>
+            <!-- Storage fee: 4 cents a bushel a month (ND elevators run 3.5-5.5 cents;
+             McLean County 2026: 3.5 corn, 4 beans), $0.04 / 35.24 L = $0.001135 a
+             liter a month, over 3 in-game days a month = 0.000378 a liter a day.
+             The game charges hourly and multiplies by the economy's cost
+             multiplier, so this is the real rate on Hard. Base game: 0.005. -->
+            <storage fillTypeCategories="BULK" capacity="500000" costsPerFillLevelAndDay="0.000378" isExtension="false"/>
         </storages>
     </silo>
 

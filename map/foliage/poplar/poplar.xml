@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="poplar" shownOnMap="true" useForFieldMissions="false">
         <mapColors default="0.1384 0.2051 0.1590 1" colorBlind="0.2462 0.2346 0.1746 1" />
-        <harvest litersPerSqm="6.627" cutHeight="0.075" />
+        <harvest litersPerSqm="3.101" cutHeight="0.075" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="false" increasesDensity="true" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="0" litersPerSqm="0.15" isAvailable="true" plantsWeed="false" />

@@ -6,6 +6,25 @@ price curves, and the price of seed, fertilizer, liquid fertilizer,
 herbicide, lime and diesel. Crops covered: wheat, barley, oats, canola,
 corn, soybeans, sunflowers, sugar beets and potatoes.
 
+Crops nobody grows here but a player still can (sorghum, green beans,
+peas, red beet, carrots, parsnips, spinach, grapes, olives, poplar) have no
+real data, so each copies the yield and price ratios (Manvel / base game)
+of its nearest real relative: sorghum like corn, green beans and peas like
+soybeans, red beet like sugar beets, carrots and parsnips like potatoes,
+the rest like the acre-weighted grain and oilseed average. That keeps them
+from out-earning the real crops. `ANALOGS` in the script lists them.
+Poplar's forage converter is left alone, so chips per hectare follow its
+yield and the `WOODCHIPS` price, which forestry also uses, stays base.
+Cotton, sugarcane and both rices can't be planted here and are untouched.
+
+Grass and hay use North Dakota's hay average (NASS 2025, hay other than
+alfalfa: 1.85 t/ac at $68/t). Grass base yield is set so a typically
+managed field's three cuts (`HAY["cuts"]`) make that tonnage, assuming
+tedding turns windrow into hay liter for liter; the hay price is real on
+Hard. Fresh grass, silage, chaff and straw keep their base-game price ratio
+to hay (`FORAGE_LINKED`). Grass converters aren't rescaled, so mowing makes
+less windrow. Meadow keeps its base-game yield and takes the new prices.
+
 ```
 python tools/cropEconomy/build_crop_economy.py --game "C:/Farming Simulator 2025"
 python tools/cropEconomy/build_crop_economy.py --game "C:/Farming Simulator 2025" --dry-run
@@ -24,7 +43,8 @@ regenerates the foliage files and `fruitTypes.xml` from the base game.
 |---|---|
 | `map/foliage/<crop>/<crop>.xml` | `<harvest litersPerSqm>`: the crop's base yield |
 | `map/config/fruitTypes.xml` | `FORAGEHARVESTER` and `MOWER` converter factors for these crops |
-| `map/config/fillTypes.xml` | `<fillType>` overrides for the crops, `SUGARBEET_CUT` and the six inputs, between the `cropEconomy` marker comments |
+| `map/config/fillTypes.xml` | `<fillType>` overrides for the crops, `SUGARBEET_CUT`, forage, the six inputs, animal and greenhouse products, manure and production outputs, between the `cropEconomy` marker comments |
+| `assets/bga250kwStandalone/bga250kw.xml` | `ELECTRICCHARGE` output amounts of the preplaced biogas plant |
 
 FS25 lets a map's fillTypes file replace a base-game fill type of the
 same name. Several published maps do it.
@@ -92,10 +112,33 @@ the price per kg of N ($2.01) is above N alone ($1.28). FS25 has one seed
 for every crop, so per acre small grains pay too much for seed and corn
 and canola too little; the script prints the per-crop comparison.
 
+## Downstream: animals, greenhouses, factories
+
+FS25's animal and greenhouse output rates aren't real (a cow gives about a
+sixth of a real cow's milk, a sheep far more wool than a real one), so a
+real price per liter wouldn't give a real income. `CROP_VALUE_SCALED`
+(milk, goat and buffalo milk, eggs, wool, honey, greenhouse products and
+rice saplings) takes base price × the acre-weighted grain and oilseed value
+ratio (`AVG` yield ratio × price ratio, about 0.177), the same scale the
+field crops sit at. `FERTILIZER_LINKED` (manure, slurry, digestate) keeps
+the base game's ratio to solid fertilizer.
+
+Production outputs come from every `<production>` recipe in the base
+game's `data/placeables`. An output's price is its base price × the
+smallest input-value change among the recipes that make it (input value at
+Manvel prices ÷ at base prices), iterated until chained products (flour →
+bread → ...) settle. Using the smallest means no recipe pays a better
+margin than in the base game; recipes through crops that fell less pay
+worse. Outputs that don't move (the wood chain) aren't written.
+Electricity, methane and wood chips are skipped: the first two are vehicle
+fuels, so the preplaced biogas plant's electricity output is scaled by the
+same input rule instead (`BIOGAS`), and chips are poplar's own crop. DLC
+and mod productions aren't read, and a biogas plant bought from the shop
+keeps base output.
+
 ## Not touched
 
-Specialty crops and vegetables, livestock products, production chains,
-seeding rates, straw yields from the combine, machinery and wages.
+Animal sale prices, meadow yield, seeding rates, straw yields from the combine, machinery and wages.
 Contract rewards are set by hand in `map/map.xml`'s `<missions>` block from
 the crop values this script produces; rerun that arithmetic if yields or
 prices change.

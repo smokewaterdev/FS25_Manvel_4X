@@ -22,7 +22,8 @@ Manvel runs field crops at real North Dakota numbers: yields, sell prices, and t
 | **Seasonal price swings** | Lowest at harvest, about 6% above average by spring or early summer. Sugar beets pay one contract price all year. |
 | **Seed, fertilizer, herbicide, lime, diesel** | Real on every difficulty, set so an average acre costs what NDSU budgets for this area. |
 | **Equipment, wages** | Base game. Close to real for small and mid-size machines. |
-| **Specialty crops, livestock products** | Base game, so they pay several times real. See [what's still not real](#whats-still-not-real). |
+| **Specialty crops** (sorghum, peas, green beans, red beet, carrots, parsnips, spinach, grapes, olives, poplar) | Not grown here, so no real numbers. Each is scaled like its nearest real crop, so none out-earns the Valley's own. |
+| **Livestock products, greenhouse crops** | Base game, so they pay several times real. See [what's still not real](#whats-still-not-real). |
 
 The result: income per acre is a fraction of the base game's, and machinery takes years to pay off instead of a season. That's the point.
 
@@ -141,9 +142,12 @@ With real crop income, that makes equipment a long-term decision. A combine that
 
 ## What's still not real
 
-- **Specialty crops, vegetables, grapes and olives, and livestock products** (milk, eggs, wool and the rest) keep base-game prices, several times real. They out-earn field crops by far more than they would in the Valley.
-- **Contracts** are scaled to the map's crop values, not to real custom rates. A harvest contract pays per hectare about what GIANTS pays next to a base-game crop, relative to the crop's value: wheat $395/ha before the difficulty bonus, roughly four times NDSU's custom combining rate. Field work is the game default × 0.17. Mowing, tedding and baling stay base game.
-- **Production chains** (flour, bakery, oil mill and the rest) buy and sell at base-game prices.
+- **Specialty crops** aren't real numbers either, since nobody grows them here. Each copies the yield and price scaling of its nearest real crop: sorghum like corn, peas and green beans like soybeans, red beet like sugar beets, carrots and parsnips like potatoes, spinach, grapes, olives and poplar like the grain and oilseed average.
+- **Livestock products and greenhouse crops** earn at the same scale as field crops, not at real prices: base price × 0.18, the grain and oilseed average's value against base. GIANTS' animals don't produce real amounts (a cow gives about a sixth of a real cow's milk, a sheep far more wool than a real one), so a real price per liter would have made some of them a gold mine. Milk is $0.12 a liter on Hard, about a quarter of the real price; per cow it pays roughly what it does in the base game, relative to a field of wheat.
+- **Hay is real, with two assumptions.** A grass field's three cuts a season add up to North Dakota's average, 1.85 tons of hay an acre, at $68 a ton on Hard (NASS 2025, hay other than alfalfa). Fresh grass, silage, chaff, straw and mixed ration keep the base game's price ratio to hay, so they drop with it.
+- **Contracts** are scaled to the map's crop values, not to real custom rates. A harvest contract pays per hectare about what GIANTS pays next to a base-game crop, relative to the crop's value: wheat $395/ha before the difficulty bonus, roughly four times NDSU's custom combining rate. Field work is the game default × 0.17. Mowing, tedding and baling are scaled to grass the same way.
+- **Production chains** (flour, bakery, oil mill and the rest) sell at base-game prices moved by how much their inputs moved, using the cheapest recipe, so no recipe pays a better margin than in the base game. Some pay much less: flour is priced off oats, which fell furthest, so milling wheat or barley no longer beats selling the grain. Manure, slurry and digestate are priced as fertilizer. Wood products are unchanged.
+- **The biogas plant** makes less electricity per load instead of paying less for it, since electricity and methane are also what EVs and methane tractors buy. A bunker of silage makes about a tenth of the base game's power, manure about a third. A biogas plant bought from the shop keeps base-game output.
 - **One seed price** for every crop, as above.
 - **Inputs added by other mods** (urea, starter fertilizer, seed treatment and the like) keep their own prices, which may now be several times the map's.
 

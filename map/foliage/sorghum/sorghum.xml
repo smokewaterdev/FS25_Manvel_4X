@@ -3,7 +3,7 @@
     <fruitType name="sorghum" shownOnMap="true" useForFieldMissions="false">
         <mapColors default="0.1620 0.0802 0.0545 1" colorBlind="0.0630 0.0595 0.0331 1" />
         <windrow litersPerSqm="3.68" />
-        <harvest litersPerSqm="0.82" cutHeight="0.75" forageCutHeight="0.15" />
+        <harvest litersPerSqm="0.602" cutHeight="0.75" forageCutHeight="0.15" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="true" increasesDensity="false" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="0" litersPerSqm="0.0035" isAvailable="true" />

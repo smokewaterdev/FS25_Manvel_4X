@@ -52,7 +52,7 @@
             <converter from="CANOLA" to="CHAFF" factor="11.429" />
             <converter from="SUNFLOWER" to="CHAFF" factor="8.189" />
             <converter from="SOYBEAN" to="CHAFF" factor="9.184" />
-            <converter from="SORGHUM" to="CHAFF" factor="4.0" />
+            <converter from="SORGHUM" to="CHAFF" factor="5.449" />
             <converter from="POPLAR" to="WOODCHIPS" factor="3.0" />
         </fruitTypeConverter>
         <fruitTypeConverter name="MOWER">
