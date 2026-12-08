@@ -31,12 +31,13 @@ Every number that sets how Manvel pays, side by side with the base game and anot
 {% when "crop-price" %}Sale price per liter, the game's own unit.
 {% when "inputs" %}Buy prices. These aren't scaled by difficulty.
 {% when "forage" %}Hay, silage, straw and the rest, per liter.
-{% when "animal-products" %}What animals produce. Animal buy and sell prices aren't adjusted yet.
+{% when "animal-products" %}What animals produce. The animals themselves are under [Scaled at load](#scaled-at-load).
 {% when "greenhouse" %}Greenhouse crops, per liter.
 {% when "production-outputs" %}A sample of production chain outputs. Each moves with what it's made from.
 {% when "energy" %}Also what electric and methane vehicles pay to refuel, so these stay at base.
 {% when "contracts" %}What a contract pays per hectare (wrapping per bale), before the difficulty bonus.
 {% when "harvest-contracts-by-crop" %}Harvest contracts pay by crop.
+{% when "scaled-at-load" %}What a map file can't set: animal prices, and crops and products that come with DLCs. Manvel's script multiplies them by these factors when the map loads; anything from a DLC you don't own is skipped.
 {% endcase %}
 
 {% if sec.id == "crop-gross-per-acre" %}

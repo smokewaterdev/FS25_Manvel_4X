@@ -137,13 +137,45 @@ margin than in the base game; recipes through crops that fell less pay
 worse. Outputs that don't move (the wood chain) aren't written.
 Electricity, methane and wood chips are skipped: the first two are vehicle
 fuels, so the preplaced biogas plant's electricity output is scaled by the
-same input rule instead (`BIOGAS`), and chips are poplar's own crop. DLC
-and mod productions aren't read, and a biogas plant bought from the shop
-keeps base output.
+same input rule instead (`BIOGAS`), and chips are poplar's own crop. A
+biogas plant bought from the shop keeps base output.
+
+Pig food (`PIGFOOD_RATION`) is priced the same way, with GIANTS' pig ration
+as its recipe: 50% corn, 25% wheat and barley, 20% soybeans, 5% potatoes
+and sugar beets, by liter. Fish food follows the same factor.
+
+## Load-time script: animals and DLC types
+
+Two things map XML can't reach: animal buy and sell prices (age curves on
+the animal system's subtypes; a map can only replace the whole animals
+file), and fill and fruit types a DLC or mod adds (they load after the
+map's files and their definition wins). `scripts/ManvelEconomy.lua` handles
+both at load, from the factors this tool writes to
+`map/config/manvelEconomy.xml` (`SCRIPT_XML`):
+
+- `animals`: every subtype's buy and sell curve × the crop-value scale.
+- `crops` (`DLC_CROPS`): a DLC crop's yield and its fill types' prices ×
+  a real relative's ratios (onion like potato).
+- `fillTypes` (`DLC_FILLS`): DLC fill types × a named factor: crop value
+  (fish), feed (fish food, pig food's factor), hay, straw (Straw Harvest
+  pellets).
+- `newCrops`: any other crop a DLC or mod adds × the `AVG` ratios.
+- `mapPrices`: every price this tool already set, as new/base. The script
+  uses them to price outputs of DLC productions by the production rule
+  above (it reads the DLC's own production XMLs through the game, since
+  DLC files are encrypted on disk).
+
+DLC names in `DLC_CROPS` and `DLC_FILLS` come from a savegame's
+`economy.xml`, which lists every loaded fill type. The script multiplies
+whatever the game loaded, so DLC prices are never copied here, and a type
+that doesn't exist (DLC not installed) is skipped. Its log lines start with
+`[ManvelEconomy]`.
 
 ## Not touched
 
-Animal sale prices, meadow yield, seeding rates, straw yields from the combine, machinery and wages.
+Meadow yield, seeding rates, straw yields from the combine, mineral feed,
+animal transport fees, the wood chain (logs, boards, furniture), machinery
+and wages.
 Contract rewards are set by hand in `map/map.xml`'s `<missions>` block from
 the crop values this script produces; rerun that arithmetic if yields or
 prices change.

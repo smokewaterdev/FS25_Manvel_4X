@@ -29,7 +29,7 @@ Crop yields, crop prices and inputs are at real levels too, so land is cheap nex
 
 ## The soil under you
 
-With Precision Farming installed, Manvel's soil map comes from USDA soil survey data for this ground. Here's every field on the in-game map, colored by its soil zone and labeled with its in-game number.
+With Precision Farming and the PF Configurator installed, Manvel's soil map comes from USDA soil survey data for this ground. Precision Farming without the configurator can't read it and uses a generic soil map instead ([Install]({{ site.baseurl }}/play/install/#recommended-mods)). Here's every field on the in-game map, colored by its soil zone and labeled with its in-game number.
 
 ![The in-game map with each field colored by its Precision Farming soil zone]({{ site.baseurl }}/assets/images/yield-zones.jpg)
 

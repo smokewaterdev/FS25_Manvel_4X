@@ -15,7 +15,7 @@ No required mods.
 
 RECOMMENDED - the map is built for these, but plays as a regular FS25 map without them:
 - Precision Farming (by GIANTS Software, ModHub) - reads the map's real-soil soil map
-- [TR] Precision Farming Configurator (by ThundR) - run it with Precision Farming
+- [TR] Precision Farming Configurator (by ThundR) - needed whenever you run Precision Farming here: without it PF ignores the map's real soil map and soil sampling fails. Tick it before a career's first load
 - [TH] Row Crop System (by ThundR) - row-crop planting and growth
 The last two are NOT on the ModHub - get them from ThundR's FS25 Downloads collection on Patreon (patreon.com/collection/1845723), named FS25_0_TRPFConfigurator.zip and FS25_0_THRowCropSystem.zip exactly.
 
@@ -53,6 +53,11 @@ Found a bug? Report it: github.com/smokewaterdev/FS25_Manvel_4X/issues
         <text name="manvel_storageSale_amountPrompt"><en>%s to sell, in liters (you have %s, about %s)</en></text>
         <text name="manvel_storageSale_confirm"><en>Sell</en></text>
     </l10n>
+
+    <extraSourceFiles>
+        <!-- Animal prices and DLC crop, fish and pellet prices: what map XML can't reach. -->
+        <sourceFile filename="scripts/ManvelEconomy.lua"/>
+    </extraSourceFiles>
 
     <placeableSpecializations>
         <specialization name="manvelStorageSale" className="ManvelStorageSale" filename="scripts/ManvelStorageSale.lua"/>

@@ -34,11 +34,14 @@ Manvel is built for Precision Farming and the Row Crop System, and that's how we
 | Mod | What it adds on Manvel | Where |
 |---|---|---|
 | Precision Farming (GIANTS) | Reads Manvel's soil map. Soil sampling, pH and nitrogen, yield maps. | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=318936&title=fs2025) |
-| [TR] Precision Farming Configurator (ThundR) | Lets PF use the map's full-size soil map and turns off tramlines. Run it whenever you run PF. | ThundR's [FS25 Downloads collection](https://www.patreon.com/collection/1845723?view=condensed) on Patreon (free account) |
+| [TR] Precision Farming Configurator (ThundR) | Lets PF use the map's full-size soil map and turns off tramlines. **Needed whenever you run PF.** | ThundR's [FS25 Downloads collection](https://www.patreon.com/collection/1845723?view=condensed) on Patreon (free account) |
 | [TH] Row Crop System (ThundR) | Row crops plant and grow in actual rows. | Same collection |
 
 {: .warning }
 All three are only read when the game starts. If you add them while FS25 is running, exit to desktop and relaunch before loading your save.
+
+{: .important }
+Precision Farming needs the PF Configurator on Manvel. Manvel is a 4X map, and its crop map is too large for Precision Farming's own 1024 × 1024 soil map. Without the configurator, PF rejects Manvel's soil map, uses a generic one, and soil sampling fails. Tick both before a new career's first load: a career started without the configurator keeps the generic soil even after you add it.
 
 ### AutoDrive
 
@@ -48,6 +51,12 @@ Not required, but Manvel ships a starter AutoDrive network: routes from the home
 
 **"Requires FS25_0_TRPFConfigurator.zip" (or `THPFConfigurator`) even though I downloaded it.**
 ThundR renamed the mod in v1.2.0.5 (August 2026), from `THPFConfigurator` to `[TR] Precision Farming Configurator`. The file is now `FS25_0_TRPFConfigurator.zip`. Delete any old copy and make sure the current one has exactly that name. Manvel no longer requires it at all, so if you don't run Precision Farming you can remove it.
+
+**Buying soil samples does nothing, and the log fills with `Error in allocReg`.**
+Precision Farming is running without the PF Configurator. Add the configurator, exit to desktop and relaunch. If the career was started without it, its soil map is a generic one, not Manvel's: start a new career with both mods on, or see the next item.
+
+**My career was started without the PF Configurator.**
+After you add the configurator, the career loads the configurator's generic soil map in place of the one it saved, still not Manvel's. To switch it to Manvel's soils: quit to desktop, move `precisionFarming_soilMap.grle` out of the savegame folder (keep a copy), load the save with both mods on and save once. With no soil map in the save, Precision Farming reads Manvel's. pH and nitrogen on fields it had already set up keep their old starting values; soil sampling and liming correct them as you play.
 
 **Liquid Lime spams `constantKey (LIME)` errors and solid lime disappears.**
 Liquid Lime 1.3 and later does its own Precision Farming lime handling, and it collides with the PF Configurator's. Manvel dropped Liquid Lime in 0.8.1.0 for that reason. You can still run it, but you'll get the conflict until the two authors sort it out. Solid lime is sold loose at the co-op's lime silo and the barge terminal's lime station, and on pallets at the co-op.

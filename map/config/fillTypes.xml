@@ -1204,6 +1204,19 @@
                       displacement="$data/fillPlanes/liquidManure_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
                       distance    ="$data/fillPlanes/distance/manureDistance_diffuse.png" />
         </fillType>
+        <fillType name="PIGFOOD" title="$l10n_fillType_pigFood" showOnPriceTable="false" isBulkType="true" unitShort="$l10n_unit_literShort">
+            <physics  massPerLiter ="0.65" maxPhysicalSurfaceAngle="23" />
+            <economy  pricePerLiter="0.49994" />
+            <effects>
+                <alphaClip beltAlphaScale="0.23"/>
+            </effects>
+            <image    hud          ="$dataS/menu/hud/fillTypes/hud_fill_pigFood.png" />
+            <textures diffuse      ="$data/fillPlanes/pigFood_diffuse.png" unitSize="0.5" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal       ="$data/fillPlanes/pigFood_normal.png"
+                      height       ="$data/fillPlanes/pigFood_height.png"
+                      displacement ="$data/fillPlanes/pigFood_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance     ="$data/fillPlanes/distance/pigFoodDistance_diffuse.png" />
+        </fillType>
         <fillType name="BREAD" title="$l10n_fillType_bread" showOnPriceTable="true" isPalletType="true">
             <physics massPerLiter="0.25" maxPhysicalSurfaceAngle="38" />
             <economy pricePerLiter="0.27030">
