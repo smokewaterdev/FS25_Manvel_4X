@@ -71,6 +71,11 @@ this section's contents under a new version heading (and bump
   0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
 
 ### Changed
+- **Farmers Market dressed up** (`map/map.i3d`, Giants Editor): a decorative
+  glass greenhouse, an old hand water pump, a second flower stand and two
+  garbage containers added; one farmer's kiosk moved and turned; the traffic
+  cones rearranged; the sunflower entry sign removed. Decoration only.
+  **Save note:** scene objects, not placeables, so saves stay compatible.
 - **Propane priced from a source.** It was a $1.00/L placeholder since the
   map took propane over from the silo mod. Now $0.490/L: EIA's North Dakota
   residential propane price, $1.855/gal for the week of 23 November 2026

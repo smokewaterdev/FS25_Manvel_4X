@@ -31,7 +31,7 @@
     <File fileId="599" filename="$data/foliage/sugarcane/sugarcane.xml"/>
     <File fileId="586" filename="$data/foliage/waterPlants/waterPlants.xml"/>
     <File fileId="612" filename="$data/foliage/weed/weed.xml"/>
-    <File fileId="904" filename="$data/maps/mapAS/textures/props/antenna_diffuse.png"/>
+    <File fileId="905" filename="$data/maps/mapAS/textures/props/antenna_diffuse.png"/>
     <File fileId="777" filename="$data/maps/mapAS/textures/props/barrels_diffuse.png"/>
     <File fileId="778" filename="$data/maps/mapAS/textures/props/barrels_normal.png"/>
     <File fileId="779" filename="$data/maps/mapAS/textures/props/barrels_specular.png"/>
@@ -73,9 +73,9 @@
     <File fileId="771" filename="$data/maps/mapEU/textures/windowsGlass_diffuse.png"/>
     <File fileId="772" filename="$data/maps/mapEU/textures/windowsGlass_normal.png"/>
     <File fileId="773" filename="$data/maps/mapEU/textures/windowsGlass_specular.png"/>
-    <File fileId="878" filename="$data/maps/mapUS/textures/buildings/bridgeRiver/bridgeRiver.i3d"/>
-    <File fileId="899" filename="$data/maps/mapUS/textures/buildings/drainageTunnel03/drainageTunnel03.i3d"/>
-    <File fileId="880" filename="$data/maps/mapUS/textures/buildings/grainBargeTerminal02/grainBargeTerminal02.i3d"/>
+    <File fileId="879" filename="$data/maps/mapUS/textures/buildings/bridgeRiver/bridgeRiver.i3d"/>
+    <File fileId="900" filename="$data/maps/mapUS/textures/buildings/drainageTunnel03/drainageTunnel03.i3d"/>
+    <File fileId="881" filename="$data/maps/mapUS/textures/buildings/grainBargeTerminal02/grainBargeTerminal02.i3d"/>
     <File fileId="794" filename="$data/maps/mapUS/textures/buildings/grainElevator/grainElevator.i3d"/>
     <File fileId="737" filename="$data/maps/mapUS/textures/buildings/grainElevator/grainElevatorPropsTile_diffuse.png"/>
     <File fileId="738" filename="$data/maps/mapUS/textures/buildings/grainElevator/grainElevatorPropsTile_normal.png"/>
@@ -84,51 +84,51 @@
     <File fileId="731" filename="$data/maps/mapUS/textures/buildings/grainElevator/grainElevatorProps_normal.png"/>
     <File fileId="732" filename="$data/maps/mapUS/textures/buildings/grainElevator/grainElevatorProps_specular.png"/>
     <File fileId="719" filename="$data/maps/mapUS/textures/buildings/warehouse02/warehouse02_mask.png"/>
-    <File fileId="887" filename="$data/maps/mapUS/textures/concreteDark_diffuse.png"/>
-    <File fileId="888" filename="$data/maps/mapUS/textures/concreteDark_normal.png"/>
-    <File fileId="889" filename="$data/maps/mapUS/textures/concreteDark_specular.png"/>
-    <File fileId="872" filename="$data/maps/mapUS/textures/props/accessPointFence_diffuse.png"/>
-    <File fileId="873" filename="$data/maps/mapUS/textures/props/accessPointFence_normal.png"/>
-    <File fileId="874" filename="$data/maps/mapUS/textures/props/accessPointFence_specular.png"/>
-    <File fileId="900" filename="$data/maps/mapUS/textures/props/canoe.i3d"/>
+    <File fileId="888" filename="$data/maps/mapUS/textures/concreteDark_diffuse.png"/>
+    <File fileId="889" filename="$data/maps/mapUS/textures/concreteDark_normal.png"/>
+    <File fileId="890" filename="$data/maps/mapUS/textures/concreteDark_specular.png"/>
+    <File fileId="873" filename="$data/maps/mapUS/textures/props/accessPointFence_diffuse.png"/>
+    <File fileId="874" filename="$data/maps/mapUS/textures/props/accessPointFence_normal.png"/>
+    <File fileId="875" filename="$data/maps/mapUS/textures/props/accessPointFence_specular.png"/>
+    <File fileId="901" filename="$data/maps/mapUS/textures/props/canoe.i3d"/>
     <File fileId="807" filename="$data/maps/mapUS/textures/props/cardboardStack01.i3d"/>
     <File fileId="784" filename="$data/maps/mapUS/textures/props/connectedPylons_diffuse.png"/>
     <File fileId="785" filename="$data/maps/mapUS/textures/props/connectedPylons_normal.png"/>
     <File fileId="786" filename="$data/maps/mapUS/textures/props/connectedPylons_specular.png"/>
     <File fileId="793" filename="$data/maps/mapUS/textures/props/electricConnection01.i3d"/>
-    <File fileId="861" filename="$data/maps/mapUS/textures/props/electricConnection02.i3d"/>
-    <File fileId="883" filename="$data/maps/mapUS/textures/props/electricConnetionDecals_diffuse.png"/>
-    <File fileId="866" filename="$data/maps/mapUS/textures/props/electricalBoxSet.i3d"/>
-    <File fileId="875" filename="$data/maps/mapUS/textures/props/electricalBoxSetBarbedWire_diffuse.png"/>
-    <File fileId="876" filename="$data/maps/mapUS/textures/props/electricalBoxSetBarbedWire_normal.png"/>
-    <File fileId="877" filename="$data/maps/mapUS/textures/props/electricalBoxSetBarbedWire_specular.png"/>
-    <File fileId="869" filename="$data/maps/mapUS/textures/props/electricalBoxSet_diffuse.png"/>
-    <File fileId="870" filename="$data/maps/mapUS/textures/props/electricalBoxSet_normal.png"/>
-    <File fileId="871" filename="$data/maps/mapUS/textures/props/electricalBoxSet_specular.png"/>
-    <File fileId="895" filename="$data/maps/mapUS/textures/props/gameplay/lifeBuoyActive.i3d"/>
-    <File fileId="879" filename="$data/maps/mapUS/textures/props/gameplay/vehicleBarge.i3d"/>
+    <File fileId="862" filename="$data/maps/mapUS/textures/props/electricConnection02.i3d"/>
+    <File fileId="884" filename="$data/maps/mapUS/textures/props/electricConnetionDecals_diffuse.png"/>
+    <File fileId="867" filename="$data/maps/mapUS/textures/props/electricalBoxSet.i3d"/>
+    <File fileId="876" filename="$data/maps/mapUS/textures/props/electricalBoxSetBarbedWire_diffuse.png"/>
+    <File fileId="877" filename="$data/maps/mapUS/textures/props/electricalBoxSetBarbedWire_normal.png"/>
+    <File fileId="878" filename="$data/maps/mapUS/textures/props/electricalBoxSetBarbedWire_specular.png"/>
+    <File fileId="870" filename="$data/maps/mapUS/textures/props/electricalBoxSet_diffuse.png"/>
+    <File fileId="871" filename="$data/maps/mapUS/textures/props/electricalBoxSet_normal.png"/>
+    <File fileId="872" filename="$data/maps/mapUS/textures/props/electricalBoxSet_specular.png"/>
+    <File fileId="896" filename="$data/maps/mapUS/textures/props/gameplay/lifeBuoyActive.i3d"/>
+    <File fileId="880" filename="$data/maps/mapUS/textures/props/gameplay/vehicleBarge.i3d"/>
     <File fileId="797" filename="$data/maps/mapUS/textures/props/gasTankSet.i3d"/>
-    <File fileId="867" filename="$data/maps/mapUS/textures/props/gasTankSetDecals_diffuse.png"/>
-    <File fileId="868" filename="$data/maps/mapUS/textures/props/gasTankSetDecals_specular.png"/>
+    <File fileId="868" filename="$data/maps/mapUS/textures/props/gasTankSetDecals_diffuse.png"/>
+    <File fileId="869" filename="$data/maps/mapUS/textures/props/gasTankSetDecals_specular.png"/>
     <File fileId="799" filename="$data/maps/mapUS/textures/props/gasTankSet_diffuse.png"/>
     <File fileId="800" filename="$data/maps/mapUS/textures/props/gasTankSet_normal.png"/>
     <File fileId="801" filename="$data/maps/mapUS/textures/props/gasTankSet_specular.png"/>
-    <File fileId="864" filename="$data/maps/mapUS/textures/props/letterBox06.i3d"/>
-    <File fileId="893" filename="$data/maps/mapUS/textures/props/propsSet01Decals_diffuse.png"/>
-    <File fileId="890" filename="$data/maps/mapUS/textures/props/signWarningRisingWaterlevel_diffuse.png"/>
-    <File fileId="891" filename="$data/maps/mapUS/textures/props/signWarningRisingWaterlevel_normal.png"/>
-    <File fileId="892" filename="$data/maps/mapUS/textures/props/signWarningRisingWaterlevel_specular.png"/>
+    <File fileId="865" filename="$data/maps/mapUS/textures/props/letterBox06.i3d"/>
+    <File fileId="894" filename="$data/maps/mapUS/textures/props/propsSet01Decals_diffuse.png"/>
+    <File fileId="891" filename="$data/maps/mapUS/textures/props/signWarningRisingWaterlevel_diffuse.png"/>
+    <File fileId="892" filename="$data/maps/mapUS/textures/props/signWarningRisingWaterlevel_normal.png"/>
+    <File fileId="893" filename="$data/maps/mapUS/textures/props/signWarningRisingWaterlevel_specular.png"/>
     <File fileId="831" filename="$data/maps/mapUS/textures/props/signs/farmHouse01Logo_diffuse.png"/>
-    <File fileId="896" filename="$data/maps/mapUS/textures/props/smallBridgesConcrete_diffuse.png"/>
-    <File fileId="897" filename="$data/maps/mapUS/textures/props/smallBridgesConcrete_normal.png"/>
-    <File fileId="898" filename="$data/maps/mapUS/textures/props/smallBridgesConcrete_specular.png"/>
+    <File fileId="897" filename="$data/maps/mapUS/textures/props/smallBridgesConcrete_diffuse.png"/>
+    <File fileId="898" filename="$data/maps/mapUS/textures/props/smallBridgesConcrete_normal.png"/>
+    <File fileId="899" filename="$data/maps/mapUS/textures/props/smallBridgesConcrete_specular.png"/>
     <File fileId="697" filename="$data/maps/mapUS/textures/props/trafficSignsDecals_diffuse.png"/>
     <File fileId="694" filename="$data/maps/mapUS/textures/props/trafficSigns_diffuse.png"/>
     <File fileId="695" filename="$data/maps/mapUS/textures/props/trafficSigns_normal.png"/>
     <File fileId="696" filename="$data/maps/mapUS/textures/props/trafficSigns_specular.png"/>
-    <File fileId="901" filename="$data/maps/mapUS/textures/props/utilityPoles_diffuse.png"/>
-    <File fileId="902" filename="$data/maps/mapUS/textures/props/utilityPoles_normal.png"/>
-    <File fileId="903" filename="$data/maps/mapUS/textures/props/utilityPoles_specular.png"/>
+    <File fileId="902" filename="$data/maps/mapUS/textures/props/utilityPoles_diffuse.png"/>
+    <File fileId="903" filename="$data/maps/mapUS/textures/props/utilityPoles_normal.png"/>
+    <File fileId="904" filename="$data/maps/mapUS/textures/props/utilityPoles_specular.png"/>
     <File fileId="5" filename="$data/maps/mapUS/textures/terrain/asphalt01_diffuse.png"/>
     <File fileId="8" filename="$data/maps/mapUS/textures/terrain/asphalt01_displacement.png"/>
     <File fileId="7" filename="$data/maps/mapUS/textures/terrain/asphalt01_height.png"/>
@@ -685,10 +685,10 @@
     <File fileId="781" filename="$data/objects/pallets/pioneer/pioneerPallet_diffuse.png"/>
     <File fileId="782" filename="$data/objects/pallets/pioneer/pioneerPallet_normal.png"/>
     <File fileId="783" filename="$data/objects/pallets/pioneer/pioneerPallet_specular.png"/>
-    <File fileId="860" filename="$data/placeables/agi/flatBottomBin3605/flatBottomBin3605.i3d"/>
-    <File fileId="862" filename="$data/placeables/agi/hopperBin1805/hopperBin1805.i3d"/>
-    <File fileId="846" filename="$data/placeables/brandless/beeHives/beehiveGeneric01/beehiveGeneric01.i3d"/>
-    <File fileId="856" filename="$data/placeables/brandless/chargingStation/chargingStation.i3d"/>
+    <File fileId="861" filename="$data/placeables/agi/flatBottomBin3605/flatBottomBin3605.i3d"/>
+    <File fileId="863" filename="$data/placeables/agi/hopperBin1805/hopperBin1805.i3d"/>
+    <File fileId="845" filename="$data/placeables/brandless/beeHives/beehiveGeneric01/beehiveGeneric01.i3d"/>
+    <File fileId="857" filename="$data/placeables/brandless/chargingStation/chargingStation.i3d"/>
     <File fileId="839" filename="$data/placeables/brandless/decoration/benches/bench01.i3d"/>
     <File fileId="840" filename="$data/placeables/brandless/decoration/benches/oldTable.i3d"/>
     <File fileId="806" filename="$data/placeables/brandless/decoration/boardStacks/boardStackSmall.i3d"/>
@@ -698,11 +698,11 @@
     <File fileId="812" filename="$data/placeables/brandless/decoration/flowerPots/flowerStand.i3d"/>
     <File fileId="811" filename="$data/placeables/brandless/decoration/flowerPots/flowerpot01.i3d"/>
     <File fileId="805" filename="$data/placeables/brandless/decoration/garbageContainers/garbageContainers.i3d"/>
+    <File fileId="847" filename="$data/placeables/brandless/decoration/gardenWells/waterPumpOld.i3d"/>
     <File fileId="780" filename="$data/placeables/brandless/decoration/palletTruck/palletTruck.i3d"/>
-    <File fileId="845" filename="$data/placeables/brandless/decoration/playGround/sunflowerBaleDecoration.i3d"/>
-    <File fileId="843" filename="$data/placeables/brandless/decoration/playGround/sunflowerEntrySign.i3d"/>
-    <File fileId="844" filename="$data/placeables/brandless/decoration/playGround/sunflowerPaintedSilo.i3d"/>
-    <File fileId="859" filename="$data/placeables/brandless/dieselTanks/level02/dieselTanksLevel02.i3d"/>
+    <File fileId="844" filename="$data/placeables/brandless/decoration/playGround/sunflowerBaleDecoration.i3d"/>
+    <File fileId="843" filename="$data/placeables/brandless/decoration/playGround/sunflowerPaintedSilo.i3d"/>
+    <File fileId="860" filename="$data/placeables/brandless/dieselTanks/level02/dieselTanksLevel02.i3d"/>
     <File fileId="833" filename="$data/placeables/brandless/farmerKioskBig/farmerKioskBig_diffuse.png"/>
     <File fileId="837" filename="$data/placeables/brandless/farmerKioskBig/farmerKioskBig_height.png"/>
     <File fileId="836" filename="$data/placeables/brandless/farmerKioskBig/farmerKioskBig_mask.png"/>
@@ -713,33 +713,34 @@
     <File fileId="817" filename="$data/placeables/brandless/farmerKioskSmall/farmerKioskSmall_mask.png"/>
     <File fileId="815" filename="$data/placeables/brandless/farmerKioskSmall/farmerKioskSmall_normal.png"/>
     <File fileId="816" filename="$data/placeables/brandless/farmerKioskSmall/farmerKioskSmall_specular.png"/>
-    <File fileId="850" filename="$data/placeables/brandless/fences/US/fence07/fence08fAlpha_diffuse.png"/>
-    <File fileId="851" filename="$data/placeables/brandless/fences/US/fence07/fence08fAlpha_normal.png"/>
-    <File fileId="852" filename="$data/placeables/brandless/fences/US/fence07/fence08fAlpha_specular.png"/>
-    <File fileId="847" filename="$data/placeables/brandless/fences/US/fence08/fence08_diffuse.png"/>
-    <File fileId="848" filename="$data/placeables/brandless/fences/US/fence08/fence08_normal.png"/>
-    <File fileId="849" filename="$data/placeables/brandless/fences/US/fence08/fence08_specular.png"/>
+    <File fileId="851" filename="$data/placeables/brandless/fences/US/fence07/fence08fAlpha_diffuse.png"/>
+    <File fileId="852" filename="$data/placeables/brandless/fences/US/fence07/fence08fAlpha_normal.png"/>
+    <File fileId="853" filename="$data/placeables/brandless/fences/US/fence07/fence08fAlpha_specular.png"/>
+    <File fileId="848" filename="$data/placeables/brandless/fences/US/fence08/fence08_diffuse.png"/>
+    <File fileId="849" filename="$data/placeables/brandless/fences/US/fence08/fence08_normal.png"/>
+    <File fileId="850" filename="$data/placeables/brandless/fences/US/fence08/fence08_specular.png"/>
     <File fileId="804" filename="$data/placeables/brandless/fences/US/fence10/fence10.i3d"/>
     <File fileId="787" filename="$data/placeables/brandless/floodLights/level01/floodLight01.i3d"/>
+    <File fileId="846" filename="$data/placeables/brandless/greenhouses/greenHouseGlass/greenHouseGlassLarge.i3d"/>
     <File fileId="825" filename="$data/placeables/brandless/greenhouses/vegetables/springOnion/springonionStage02_alpha.png"/>
     <File fileId="822" filename="$data/placeables/brandless/greenhouses/vegetables/springOnion/springonionStage02_diffuse.png"/>
     <File fileId="824" filename="$data/placeables/brandless/greenhouses/vegetables/springOnion/springonionStage02_fmask.png"/>
     <File fileId="823" filename="$data/placeables/brandless/greenhouses/vegetables/springOnion/springonionStage02_normal.png"/>
-    <File fileId="865" filename="$data/placeables/brandless/lightsResidential/streetLight01/streetLight01.i3d"/>
-    <File fileId="881" filename="$data/placeables/brandless/limeStation/limeStation.i3d"/>
+    <File fileId="866" filename="$data/placeables/brandless/lightsResidential/streetLight01/streetLight01.i3d"/>
+    <File fileId="882" filename="$data/placeables/brandless/limeStation/limeStation.i3d"/>
     <File fileId="712" filename="$data/placeables/brandless/liquidManureTanks/baseTank/baseTank.i3d"/>
     <File fileId="792" filename="$data/placeables/brandless/streetLamps/streetLamp02/streetLamp02.i3d"/>
     <File fileId="796" filename="$data/placeables/brandless/weighingStations/weighingStationSmall/weighingStationSmall.i3d"/>
-    <File fileId="857" filename="$data/placeables/easySheds/easyShed01/easyShed01.i3d"/>
-    <File fileId="855" filename="$data/placeables/kaercher/hds9184M/hds9184M_placeable.i3d"/>
+    <File fileId="858" filename="$data/placeables/easySheds/easyShed01/easyShed01.i3d"/>
+    <File fileId="856" filename="$data/placeables/kaercher/hds9184M/hds9184M_placeable.i3d"/>
     <File fileId="838" filename="$data/placeables/mapUS/decoration/farmShedSmallOld/farmShedSmallOld.i3d"/>
-    <File fileId="858" filename="$data/placeables/mapUS/farmHouse04/farmHouse04.i3d"/>
+    <File fileId="859" filename="$data/placeables/mapUS/farmHouse04/farmHouse04.i3d"/>
     <File fileId="819" filename="$data/placeables/mapUS/farmersMarketUS/farmersMarketPropsUS_diffuse.png"/>
     <File fileId="820" filename="$data/placeables/mapUS/farmersMarketUS/farmersMarketPropsUS_normal.png"/>
     <File fileId="821" filename="$data/placeables/mapUS/farmersMarketUS/farmersMarketPropsUS_specular.png"/>
     <File fileId="813" filename="$data/placeables/mapUS/farmersMarketUS/farmersMarketUS.i3d"/>
-    <File fileId="863" filename="$data/placeables/mapUS/garage01/garage01.i3d"/>
-    <File fileId="882" filename="$data/placeables/mapUS/sellingPoints/grainBargeTerminal02Triggers/grainBargeTerminal02Triggers.i3d"/>
+    <File fileId="864" filename="$data/placeables/mapUS/garage01/garage01.i3d"/>
+    <File fileId="883" filename="$data/placeables/mapUS/sellingPoints/grainBargeTerminal02Triggers/grainBargeTerminal02Triggers.i3d"/>
     <File fileId="789" filename="$data/placeables/mapUS/sellingPoints/grainElevatorTriggers/grainElevatorTriggers.i3d"/>
     <File fileId="725" filename="$data/placeables/mapUS/shared/detailSetUSDoors_diffuse.png"/>
     <File fileId="729" filename="$data/placeables/mapUS/shared/detailSetUSDoors_mask.png"/>
@@ -760,7 +761,7 @@
     <File fileId="827" filename="$data/placeables/shared/farmersMarketFillplane_normal.png"/>
     <File fileId="795" filename="$data/placeables/shared/sellingStationGeneric/sellingStationGenericMedium.i3d"/>
     <File fileId="718" filename="$data/shaders/buildingShader.xml"/>
-    <File fileId="905" filename="$data/shaders/clothesWindShader.xml"/>
+    <File fileId="906" filename="$data/shaders/clothesWindShader.xml"/>
     <File fileId="728" filename="$data/shaders/colorShader.xml"/>
     <File fileId="700" filename="$data/shaders/decalShader.xml"/>
     <File fileId="756" filename="$data/shaders/glowShader.xml"/>
@@ -773,7 +774,7 @@
     <File fileId="698" filename="$data/shared/default_normal.png"/>
     <File fileId="699" filename="$data/shared/default_specular.dds"/>
     <File fileId="638" filename="$data/shared/groundHeightNoise.dds"/>
-    <File fileId="885" filename="$data/shared/window_diffuse.dds"/>
+    <File fileId="886" filename="$data/shared/window_diffuse.dds"/>
     <File fileId="645" filename="../assets/background_terrain/background_terrain.i3d"/>
     <File fileId="802" filename="../assets/manvelCoop/anhydrousTankDecals_diffuse.dds"/>
     <File fileId="803" filename="../assets/manvelCoop/anhydrousTankDecals_specular.dds"/>
@@ -781,8 +782,8 @@
     <File fileId="714" filename="../assets/manvelCoop/dieselBuyPoint.i3d"/>
     <File fileId="798" filename="../assets/manvelCoop/propaneBuyPoint.i3d"/>
     <File fileId="646" filename="../assets/map_bounds/map_bounds.i3d"/>
-    <File fileId="853" filename="../assets/vehicleDealer/vehicleTrader.i3d"/>
-    <File fileId="854" filename="../assets/vehicleDealer/workshopTrigger.i3d"/>
+    <File fileId="854" filename="../assets/vehicleDealer/vehicleTrader.i3d"/>
+    <File fileId="855" filename="../assets/vehicleDealer/workshopTrigger.i3d"/>
     <File fileId="4" filename="data/asphalt01_weight.png"/>
     <File fileId="9" filename="data/asphalt02_weight.png"/>
     <File fileId="34" filename="data/asphaltCracks01_weight.png"/>
@@ -855,9 +856,9 @@
     <File fileId="579" filename="data/infoLayer_placementCollisionGenerated.png"/>
     <File fileId="576" filename="data/infoLayer_tipCollision.png"/>
     <File fileId="577" filename="data/infoLayer_tipCollisionGenerated.png"/>
-    <File fileId="906" filename="data/masks/PG_forest.png"/>
-    <File fileId="907" filename="data/masks/PG_river.png"/>
-    <File fileId="908" filename="data/masks/blockMask.png"/>
+    <File fileId="907" filename="data/masks/PG_forest.png"/>
+    <File fileId="908" filename="data/masks/PG_river.png"/>
+    <File fileId="909" filename="data/masks/blockMask.png"/>
     <File fileId="284" filename="data/mudDark01_weight.png"/>
     <File fileId="289" filename="data/mudDark02_weight.png"/>
     <File fileId="334" filename="data/mudDarkGrassPatchy01_weight.png"/>
@@ -906,9 +907,9 @@
       <Glossmap fileId="767"/>
     </Material>
     <Material name="accessPointFence_mat" materialId="6">
-      <Texture fileId="872"/>
-      <Normalmap fileId="873"/>
-      <Glossmap fileId="874"/>
+      <Texture fileId="873"/>
+      <Normalmap fileId="874"/>
+      <Glossmap fileId="875"/>
     </Material>
     <Material name="anhydrousTankDecals_mat" materialId="7" alphaBlending="true" customShaderId="700">
       <Texture fileId="802"/>
@@ -921,9 +922,9 @@
       <Glossmap fileId="779"/>
     </Material>
     <Material name="concreteDark_mat" materialId="9" customShaderId="764">
-      <Texture fileId="887"/>
-      <Normalmap fileId="888"/>
-      <Glossmap fileId="889"/>
+      <Texture fileId="888"/>
+      <Normalmap fileId="889"/>
+      <Glossmap fileId="890"/>
     </Material>
     <Material name="connectedPylons_mat" materialId="10" customShaderId="764">
       <Texture fileId="784"/>
@@ -952,17 +953,17 @@
       <CustomParameter name="colorScale0" value="0.003 0.003 0.003 0.28"/>
     </Material>
     <Material name="electricalBoxSet_mat" materialId="14" customShaderId="764">
-      <Texture fileId="869"/>
-      <Normalmap fileId="870"/>
-      <Glossmap fileId="871"/>
+      <Texture fileId="870"/>
+      <Normalmap fileId="871"/>
+      <Glossmap fileId="872"/>
     </Material>
     <Material name="electricalBoxSetBarbedWire_mat" materialId="15">
-      <Texture fileId="875"/>
-      <Normalmap fileId="876"/>
-      <Glossmap fileId="877"/>
+      <Texture fileId="876"/>
+      <Normalmap fileId="877"/>
+      <Glossmap fileId="878"/>
     </Material>
     <Material name="electricConnetionDecals_mat" materialId="16" specularColor="0.8 1 0">
-      <Texture fileId="883"/>
+      <Texture fileId="884"/>
       <Normalmap fileId="698"/>
     </Material>
     <Material name="enokiBox_02_mat" materialId="17">
@@ -998,19 +999,19 @@
       <Normalmap fileId="832"/>
     </Material>
     <Material name="fence08_01_mat" materialId="23" customShaderId="764">
-      <Texture fileId="847"/>
-      <Normalmap fileId="848"/>
-      <Glossmap fileId="849"/>
+      <Texture fileId="848"/>
+      <Normalmap fileId="849"/>
+      <Glossmap fileId="850"/>
     </Material>
     <Material name="fence08_02_mat" materialId="24" customShaderId="764" customShaderVariation="vertexOffset">
-      <Texture fileId="847"/>
-      <Normalmap fileId="848"/>
-      <Glossmap fileId="849"/>
+      <Texture fileId="848"/>
+      <Normalmap fileId="849"/>
+      <Glossmap fileId="850"/>
     </Material>
     <Material name="fence08fAlpha_02_mat" materialId="25" alphaBlending="true" customShaderId="764" customShaderVariation="vertexOffset">
-      <Texture fileId="850"/>
-      <Normalmap fileId="851"/>
-      <Glossmap fileId="852"/>
+      <Texture fileId="851"/>
+      <Normalmap fileId="852"/>
+      <Glossmap fileId="853"/>
     </Material>
     <Material name="gasTankSet_mat" materialId="26" customShaderId="764">
       <Texture fileId="799"/>
@@ -1018,9 +1019,9 @@
       <Glossmap fileId="801"/>
     </Material>
     <Material name="gasTankSetDecals_mat" materialId="27" alphaBlending="true" customShaderId="700">
-      <Texture fileId="867"/>
+      <Texture fileId="868"/>
       <Normalmap fileId="698"/>
-      <Glossmap fileId="868"/>
+      <Glossmap fileId="869"/>
     </Material>
     <Material name="grainElevatorProps_mat" materialId="28" customShaderId="728" customShaderVariation="colorScale_customMask">
       <Texture fileId="730"/>
@@ -1085,13 +1086,13 @@
       <CustomParameter name="wetnessScale" value="0"/>
       <CustomParameter name="hideByIndex" value="-1 0"/>
     </Material>
-    <Material name="powerLineMat" materialId="40" customShaderId="905" customShaderVariation="powerLines">
-      <Texture fileId="904"/>
+    <Material name="powerLineMat" materialId="40" customShaderId="906" customShaderVariation="powerLines">
+      <Texture fileId="905"/>
       <Normalmap fileId="698"/>
       <Glossmap fileId="699"/>
     </Material>
     <Material name="propsSet01Decals_mat" materialId="41" specularColor="0.65098 1 0" customShaderId="764">
-      <Texture fileId="893"/>
+      <Texture fileId="894"/>
       <Normalmap fileId="698"/>
     </Material>
     <Material name="rustLeaksDecals_mat" materialId="42" alphaBlending="true">
@@ -1104,14 +1105,14 @@
       <Glossmap fileId="754"/>
     </Material>
     <Material name="signWarningRisingWaterlevel_mat" materialId="44" customShaderId="764">
-      <Texture fileId="890"/>
-      <Normalmap fileId="891"/>
-      <Glossmap fileId="892"/>
+      <Texture fileId="891"/>
+      <Normalmap fileId="892"/>
+      <Glossmap fileId="893"/>
     </Material>
     <Material name="smallBridgesConcrete_mat" materialId="45" customShaderId="764">
-      <Texture fileId="896"/>
-      <Normalmap fileId="897"/>
-      <Glossmap fileId="898"/>
+      <Texture fileId="897"/>
+      <Normalmap fileId="898"/>
+      <Glossmap fileId="899"/>
     </Material>
     <Material name="snow_mat" materialId="46" customShaderId="742">
       <Texture fileId="740"/>
@@ -1138,9 +1139,9 @@
       <Glossmap fileId="699"/>
     </Material>
     <Material name="utilityPoles_mat" materialId="51" customShaderId="764">
-      <Texture fileId="901"/>
-      <Normalmap fileId="902"/>
-      <Glossmap fileId="903"/>
+      <Texture fileId="902"/>
+      <Normalmap fileId="903"/>
+      <Glossmap fileId="904"/>
     </Material>
     <Material name="warehouseLogisticUS_mat" materialId="52" customShaderId="718" customShaderVariation="customParallax">
       <Texture fileId="715"/>
@@ -1150,7 +1151,7 @@
       <Custommap name="mParallaxMap" fileId="724"/>
     </Material>
     <Material name="window_mat" materialId="53" specularColor="0.94902 1 1" alphaBlending="true">
-      <Texture fileId="885"/>
+      <Texture fileId="886"/>
       <Normalmap fileId="698"/>
     </Material>
     <Material name="windowsGlass_mat" materialId="54" alphaBlending="true">
@@ -2177,7 +2178,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="423" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="-49.7216 51.1527 412.754" rotation="-24.5037 -35.7729 -5.7301e-06" visibility="false" nodeId="424" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="-1285.76 34.5648 314.154" rotation="170.85 88.8557 180" visibility="false" nodeId="424" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="426" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="48" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -2669,9 +2670,9 @@
           </FoliageMultiLayer>
         </FoliageSystem>
       </Layers>
-      <ProceduralPlacementMasks blockMaskFileId="908">
-        <Mask name="PG_forest" fileId="906" />
-        <Mask name="PG_river" fileId="907" />
+      <ProceduralPlacementMasks blockMaskFileId="909">
+        <Mask name="PG_forest" fileId="907" />
+        <Mask name="PG_river" fileId="908" />
       </ProceduralPlacementMasks>
     </TerrainTransformGroup>
     <TransformGroup name="gameplay" nodeId="445">
@@ -38527,7 +38528,7 @@
           <TransformGroup name="props" nodeId="142258"/>
           <TransformGroup name="aiSplines" nodeId="142259"/>
         </TransformGroup>
-        <TransformGroup name="farmerKioskSmall" lockedgroup="true" translation="38.2718 -0.352257 28.2186" rotation="180 -1.86693e-05 180" clipDistance="220" nodeId="142260">
+        <TransformGroup name="farmerKioskSmall" lockedgroup="true" translation="47.4123 -0.35178 -2.50218" rotation="-180 -90 -180" clipDistance="220" nodeId="142260">
           <TransformGroup name="clearAreas" nodeId="142261">
             <TransformGroup name="clearAreaStart01" translation="-2 0 -1.5" nodeId="142262">
               <TransformGroup name="clearAreaWidth01" translation="0 0 6" nodeId="142263"/>
@@ -38936,7 +38937,7 @@
           <ReferenceNode name="oldTable" translation="0.0247803 -3.8147e-06 0.0197754" referenceId="840" nodeId="142821"/>
           <ReferenceNode name="bench01" translation="-0.0123291 -3.8147e-06 1.11032" rotation="180 -1.86693e-05 180" referenceId="839" nodeId="142832"/>
         </TransformGroup>
-        <Shape name="trafficCone" lockedgroup="true" translation="16.421 -0.344421 25.798" rotation="0.000846281 -0.00743082 -6.55792e-05" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="142843" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
+        <Shape name="trafficCone" lockedgroup="true" translation="15.3684 -0.344475 24.8075" rotation="0.000846281 -0.00743082 -6.55792e-05" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="142843" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
           <TransformGroup name="visual_lod" lodDistance="0 20" lodBlending="false" clipDistance="80" nodeId="142844">
             <Shape name="LOD0" shapeId="88" nodeId="142845" castsShadows="true" receiveShadows="true" materialIds="10"/>
             <Shape name="LOD1" shapeId="89" nodeId="142846" castsShadows="true" receiveShadows="true" materialIds="10"/>
@@ -38948,19 +38949,19 @@
             <Shape name="LOD1" shapeId="89" nodeId="142850" castsShadows="true" receiveShadows="true" materialIds="10"/>
           </TransformGroup>
         </Shape>
-        <Shape name="trafficCone" lockedgroup="true" translation="28.6329 -0.352196 17.7473" rotation="0.0015271 0.00300852 0.00168307" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="142851" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
+        <Shape name="trafficCone" lockedgroup="true" translation="29.0161 -0.352257 17.2008" rotation="0.0015271 0.00300852 0.00168307" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="142851" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
           <TransformGroup name="visual_lod" lodDistance="0 20" lodBlending="false" clipDistance="80" nodeId="142852">
             <Shape name="LOD0" shapeId="88" nodeId="142853" castsShadows="true" receiveShadows="true" materialIds="10"/>
             <Shape name="LOD1" shapeId="89" nodeId="142854" castsShadows="true" receiveShadows="true" materialIds="10"/>
           </TransformGroup>
         </Shape>
-        <Shape name="trafficCone" lockedgroup="true" translation="35.7961 -0.352196 17.7472" rotation="-0.000812848 0.00394105 -0.0013969" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="142855" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
+        <Shape name="trafficCone" lockedgroup="true" translation="15.4167 -0.344475 30.2028" rotation="-0.000812848 0.00394105 -0.0013969" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="142855" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
           <TransformGroup name="visual_lod" lodDistance="0 20" lodBlending="false" clipDistance="80" nodeId="142856">
             <Shape name="LOD0" shapeId="88" nodeId="142857" castsShadows="true" receiveShadows="true" materialIds="10"/>
             <Shape name="LOD1" shapeId="89" nodeId="142858" castsShadows="true" receiveShadows="true" materialIds="10"/>
           </TransformGroup>
         </Shape>
-        <Shape name="trafficCone" lockedgroup="true" translation="41.6722 -0.352203 17.7473" rotation="6.17879e-05 0.00863537 -0.000762419" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="142859" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
+        <Shape name="trafficCone" lockedgroup="true" translation="33.2255 -0.352257 11.7573" rotation="6.17879e-05 0.00863537 -0.000762419" shapeId="87" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" density="0.5" nodeId="142859" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37">
           <TransformGroup name="visual_lod" lodDistance="0 20" lodBlending="false" clipDistance="80" nodeId="142860">
             <Shape name="LOD0" shapeId="88" nodeId="142861" castsShadows="true" receiveShadows="true" materialIds="10"/>
             <Shape name="LOD1" shapeId="89" nodeId="142862" castsShadows="true" receiveShadows="true" materialIds="10"/>
@@ -38969,16 +38970,20 @@
         <ReferenceNode name="flowerPot05" translation="7.68542 -0.344475 6.6832" referenceId="841" nodeId="142879"/>
         <ReferenceNode name="flowerPot06" translation="7.89136 -0.344479 2.25812" rotation="0 -1.62844e-12 -4.03429e-13" referenceId="842" nodeId="142906"/>
         <ReferenceNode name="palletTruck" translation="8.83301 -0.344475 15.4679" rotation="-180 35.6531 -180" referenceId="780" nodeId="142917"/>
-        <ReferenceNode name="sunflowerEntrySign" translation="45.106 -0.360039 16.0767" rotation="6.00565e-06 12.5931 -9.78579e-07" referenceId="843" nodeId="142949"/>
-        <ReferenceNode name="sunflowerPaintedSilo" translation="44.7251 -0.346958 28.9037" rotation="180 25.6065 180" referenceId="844" nodeId="142988"/>
-        <ReferenceNode name="sunflowerBaleDecoration" translation="34.3734 -0.283924 -35.1614" rotation="-180 46.2863 -180" referenceId="845" nodeId="143020"/>
-        <ReferenceNode name="beehiveGeneric01" translation="-44.9685 -0.344475 -6.20461" rotation="0 49.42 0" referenceId="846" nodeId="143067"/>
-        <ReferenceNode name="beehiveGeneric01" translation="-44.3545 -0.344475 -7.30796" rotation="0 53.3189 0" referenceId="846" nodeId="143096"/>
-        <ReferenceNode name="beehiveGeneric01" translation="-43.8718 -0.344475 -8.68972" rotation="0 59.5897 0" referenceId="846" nodeId="143125"/>
-        <ReferenceNode name="beehiveGeneric01" translation="-42.3453 -0.344475 -13.1232" rotation="0 35.636 0" referenceId="846" nodeId="143154"/>
-        <ReferenceNode name="beehiveGeneric01" translation="-41.2572 -0.344475 -14.0673" rotation="0 17.8082 0" referenceId="846" nodeId="143183"/>
+        <ReferenceNode name="sunflowerPaintedSilo" translation="44.7251 -0.346958 28.9037" rotation="180 25.6065 180" referenceId="843" nodeId="142988"/>
+        <ReferenceNode name="sunflowerBaleDecoration" translation="34.3734 -0.283924 -35.1614" rotation="-180 46.2863 -180" referenceId="844" nodeId="143020"/>
+        <ReferenceNode name="beehiveGeneric01" translation="-44.9685 -0.344475 -6.20461" rotation="0 49.42 0" referenceId="845" nodeId="143067"/>
+        <ReferenceNode name="beehiveGeneric01" translation="-44.3545 -0.344475 -7.30796" rotation="0 53.3189 0" referenceId="845" nodeId="143096"/>
+        <ReferenceNode name="beehiveGeneric01" translation="-43.8718 -0.344475 -8.68972" rotation="0 59.5897 0" referenceId="845" nodeId="143125"/>
+        <ReferenceNode name="beehiveGeneric01" translation="-42.3453 -0.344475 -13.1232" rotation="0 35.636 0" referenceId="845" nodeId="143154"/>
+        <ReferenceNode name="beehiveGeneric01" translation="-41.2572 -0.344475 -14.0673" rotation="0 17.8082 0" referenceId="845" nodeId="143183"/>
         <ReferenceNode name="streetLamp02" translation="33.1827 -0.485363 -48" rotation="-0 90 0" referenceId="792" nodeId="143212"/>
         <ReferenceNode name="streetLamp02" translation="-23.4415 -0.0999451 -47.7816" rotation="0 -90 0" referenceId="792" nodeId="143229"/>
+        <ReferenceNode name="greenHouseGlassLarge" translation="44.1681 -0.360039 13.6137" rotation="180 -1.86693e-05 180" referenceId="846" nodeId="168391"/>
+        <ReferenceNode name="garbageContainer01" translation="-29.3636 -0.344475 32.1958" rotation="0 90 0" referenceId="805" nodeId="168963"/>
+        <ReferenceNode name="garbageContainer01" translation="-29.3949 -0.344475 30.4526" rotation="0 90 0" referenceId="805" nodeId="168993"/>
+        <ReferenceNode name="waterPumpOld" translation="15.4257 -0.344475 33.4062" referenceId="847" nodeId="169024"/>
+        <ReferenceNode name="flowerStand" translation="30.745 -0.344791 -19.2615" rotation="-0 90 0" referenceId="812" nodeId="169063"/>
       </TransformGroup>
       <TransformGroup name="vehicleDealer" translation="-933.189 32.3674 214.108" rotation="-1.17454e-05 87.8977 -2.53953e-05" nodeId="143246">
         <TransformGroup name="fenceGroup01" translation="248.197 -32.3672 924.707" rotation="-0.000371632 -87.8978 0.000372314" nodeId="143247">
@@ -40027,24 +40032,24 @@
           <TransformGroup name="props" nodeId="143958"/>
           <TransformGroup name="aiSplines" nodeId="143959"/>
         </TransformGroup>
-        <ReferenceNode name="vehicleDealer" rotation="-3.73715e-13 -0 0" referenceId="853" nodeId="144233"/>
+        <ReferenceNode name="vehicleDealer" rotation="-3.73715e-13 -0 0" referenceId="854" nodeId="144233"/>
         <TransformGroup name="preplaced_vehicleDealerWorkshop" lockedgroup="true" translation="48.7018 7.62939e-06 28.9219" rotation="-0.000371632 -87.8978 0.000372314" nodeId="144430">
           <TransformGroup name="placeable" nodeId="144431">
-            <ReferenceNode name="sellingStationVehicles" referenceId="854" nodeId="144450"/>
+            <ReferenceNode name="sellingStationVehicles" referenceId="855" nodeId="144450"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="144463"/>
           <TransformGroup name="aiSplines" nodeId="144464"/>
         </TransformGroup>
         <TransformGroup name="preplaced_hds9184M_placeable" lockedgroup="true" translation="80.3044 -0.002 -4.82228" rotation="0 2.102 0" nodeId="144465">
           <TransformGroup name="placeable" nodeId="144466">
-            <ReferenceNode name="hds9184M_placeable" referenceId="855" nodeId="144472"/>
+            <ReferenceNode name="hds9184M_placeable" referenceId="856" nodeId="144472"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="144476"/>
           <TransformGroup name="aiSplines" nodeId="144477"/>
         </TransformGroup>
         <TransformGroup name="preplaced_chargingStation" lockedgroup="true" translation="-19.9025 0.00614166 25.748" rotation="-0.000371632 0 0.000372314" nodeId="144478">
           <TransformGroup name="placeable" nodeId="144479">
-            <ReferenceNode name="chargingStation" referenceId="856" nodeId="144517"/>
+            <ReferenceNode name="chargingStation" referenceId="857" nodeId="144517"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="144544"/>
           <TransformGroup name="aiSplines" nodeId="144545"/>
@@ -40065,7 +40070,7 @@
         </TransformGroup>
         <TransformGroup name="preplaced_easyShed01" lockedgroup="true" translation="74.8383 -0.00164795 -17.1589" rotation="-0.000371632 -87.8978 0.000372314" nodeId="144586">
           <TransformGroup name="placeable" nodeId="144587">
-            <ReferenceNode name="easyShed01" referenceId="857" nodeId="144637"/>
+            <ReferenceNode name="easyShed01" referenceId="858" nodeId="144637"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="144672"/>
           <TransformGroup name="aiSplines" nodeId="144673"/>
@@ -40103,64 +40108,64 @@
       <TransformGroup name="mainFarm" translation="-91.9828 32.5727 400.242" nodeId="144766">
         <TransformGroup name="preplaced_farmHouse04" lockedgroup="true" translation="4.78101 0.688 -73.4269" nodeId="144767">
           <TransformGroup name="placeable" nodeId="144768">
-            <ReferenceNode name="farmHouse04" referenceId="858" nodeId="144855"/>
+            <ReferenceNode name="farmHouse04" referenceId="859" nodeId="144855"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="144918"/>
           <TransformGroup name="aiSplines" nodeId="144919"/>
         </TransformGroup>
         <TransformGroup name="preplaced_dieselTanks02" lockedgroup="true" translation="10.4862 0.481773 -29.1995" nodeId="144920">
           <TransformGroup name="placeable" nodeId="144921">
-            <ReferenceNode name="dieselTanks02" referenceId="859" nodeId="144969"/>
+            <ReferenceNode name="dieselTanks02" referenceId="860" nodeId="144969"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="145003"/>
           <TransformGroup name="aiSplines" nodeId="145004"/>
         </TransformGroup>
         <TransformGroup name="preplaced_binRow1" lockedgroup="true" translation="-60 -0.2227 52.418" nodeId="145005">
           <TransformGroup name="placeable" nodeId="145006">
-            <ReferenceNode name="flatBottomBin3605" referenceId="860" nodeId="145115"/>
+            <ReferenceNode name="flatBottomBin3605" referenceId="861" nodeId="145115"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="145191"/>
           <TransformGroup name="aiSplines" nodeId="145192"/>
         </TransformGroup>
         <TransformGroup name="preplaced_binRow2" lockedgroup="true" translation="-47 -0.2227 52.418" nodeId="145193">
           <TransformGroup name="placeable" nodeId="145194">
-            <ReferenceNode name="flatBottomBin3605" referenceId="860" nodeId="145195"/>
+            <ReferenceNode name="flatBottomBin3605" referenceId="861" nodeId="145195"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="145271"/>
           <TransformGroup name="aiSplines" nodeId="145272"/>
         </TransformGroup>
         <TransformGroup name="preplaced_binRow3" lockedgroup="true" translation="-34 -0.2227 52.418" nodeId="145273">
           <TransformGroup name="placeable" nodeId="145274">
-            <ReferenceNode name="flatBottomBin3605" referenceId="860" nodeId="145275"/>
+            <ReferenceNode name="flatBottomBin3605" referenceId="861" nodeId="145275"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="145351"/>
           <TransformGroup name="aiSplines" nodeId="145352"/>
         </TransformGroup>
         <TransformGroup name="preplaced_binRow4" lockedgroup="true" translation="-21 -0.2227 52.418" nodeId="145353">
           <TransformGroup name="placeable" nodeId="145354">
-            <ReferenceNode name="flatBottomBin3605" referenceId="860" nodeId="145355"/>
+            <ReferenceNode name="flatBottomBin3605" referenceId="861" nodeId="145355"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="145431"/>
           <TransformGroup name="aiSplines" nodeId="145432"/>
-          <ReferenceNode name="electricConnection02" translation="23.9098 1.19168 -58.3342" rotation="0 -89.5179 0" referenceId="861" nodeId="145449"/>
+          <ReferenceNode name="electricConnection02" translation="23.9098 1.19168 -58.3342" rotation="0 -89.5179 0" referenceId="862" nodeId="145449"/>
         </TransformGroup>
         <TransformGroup name="preplaced_binRow5" lockedgroup="true" translation="-8 -0.2227 52.418" nodeId="145456">
           <TransformGroup name="placeable" nodeId="145457">
-            <ReferenceNode name="flatBottomBin3605" referenceId="860" nodeId="145458"/>
+            <ReferenceNode name="flatBottomBin3605" referenceId="861" nodeId="145458"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="145534"/>
           <TransformGroup name="aiSplines" nodeId="145535"/>
         </TransformGroup>
         <TransformGroup name="preplaced_hopperBin1" lockedgroup="true" translation="27.8558 0.47788 -30.242" nodeId="145536">
           <TransformGroup name="placeable" nodeId="145537">
-            <ReferenceNode name="hopperBin1805" referenceId="862" nodeId="145636" referenceChildPath="0>"/>
+            <ReferenceNode name="hopperBin1805" referenceId="863" nodeId="145636" referenceChildPath="0>"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="145715"/>
           <TransformGroup name="aiSplines" nodeId="145716"/>
         </TransformGroup>
         <TransformGroup name="preplaced_hopperBin2" lockedgroup="true" translation="33.9828 0.47788 -30.242" nodeId="145717">
           <TransformGroup name="placeable" nodeId="145718">
-            <ReferenceNode name="hopperBin1805" referenceId="862" nodeId="145719" referenceChildPath="0>"/>
+            <ReferenceNode name="hopperBin1805" referenceId="863" nodeId="145719" referenceChildPath="0>"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="145798"/>
           <TransformGroup name="aiSplines" nodeId="145799"/>
@@ -40181,7 +40186,7 @@
         </TransformGroup>
         <TransformGroup name="preplaced_garage01" lockedgroup="true" translation="20.837 0.481773 1.99219" rotation="-0 90 0" nodeId="145840">
           <TransformGroup name="placeable" nodeId="145841">
-            <ReferenceNode name="garage01" referenceId="863" nodeId="146154"/>
+            <ReferenceNode name="garage01" referenceId="864" nodeId="146154"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="146348"/>
           <TransformGroup name="aiSplines" nodeId="146349"/>
@@ -40195,18 +40200,18 @@
         </TransformGroup>
         <TransformGroup name="preplaced_sellingStationVehicles" lockedgroup="true" translation="30.7233 0.4818 2.38098" nodeId="146370">
           <TransformGroup name="placeable" nodeId="146371">
-            <ReferenceNode name="sellingStationVehicles" referenceId="854" nodeId="146372"/>
+            <ReferenceNode name="sellingStationVehicles" referenceId="855" nodeId="146372"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="146385"/>
           <TransformGroup name="aiSplines" nodeId="146386"/>
         </TransformGroup>
-        <ReferenceNode name="easyShed01" translation="-37.5392 -0.465134 1.04514" rotation="-180 32.0369 -180" referenceId="857" nodeId="146387"/>
-        <ReferenceNode name="letterBox06" translation="45.9537 0.119694 -121.756" rotation="-180 -1.86693e-05 -180" referenceId="864" nodeId="146432"/>
-        <ReferenceNode name="streetLight01" translation="45.5699 0.0326424 -83.6604" referenceId="865" nodeId="146467"/>
-        <ReferenceNode name="streetLight01" translation="45.5699 0.0326424 -70.8203" referenceId="865" nodeId="146487"/>
+        <ReferenceNode name="easyShed01" translation="-37.5392 -0.465134 1.04514" rotation="-180 32.0369 -180" referenceId="858" nodeId="146387"/>
+        <ReferenceNode name="letterBox06" translation="45.9537 0.119694 -121.756" rotation="-180 -1.86693e-05 -180" referenceId="865" nodeId="146432"/>
+        <ReferenceNode name="streetLight01" translation="45.5699 0.0326424 -83.6604" referenceId="866" nodeId="146467"/>
+        <ReferenceNode name="streetLight01" translation="45.5699 0.0326424 -70.8203" referenceId="866" nodeId="146487"/>
         <ReferenceNode name="streetLamp02" translation="58.5721 0.0689659 -119.389" rotation="0 -90 0" referenceId="792" nodeId="146507"/>
         <ReferenceNode name="streetLamp02" translation="106.395 0.0584602 -1.1868" rotation="180 -21.678 -180" referenceId="792" nodeId="146524"/>
-        <ReferenceNode name="electricalBox01" translation="31.137 0.167538 -119.314" rotation="0 -10.1982 0" referenceId="866" nodeId="146666" referenceChildPath="0>"/>
+        <ReferenceNode name="electricalBox01" translation="31.137 0.167538 -119.314" rotation="0 -10.1982 0" referenceId="867" nodeId="146666" referenceChildPath="0>"/>
         <TransformGroup name="gasTank05" lockedgroup="true" translation="2.34055 0.477882 10.1774" rotation="0 180 0" nodeId="146672">
           <TransformGroup name="visual_lod" lodDistance="0 12" lodBlending="false" clipDistance="70" nodeId="146673">
             <Shape name="LOD0" shapeId="152" nodeId="146674" castsShadows="true" receiveShadows="true" materialIds="26"/>
@@ -40235,22 +40240,22 @@
           <Shape name="barbedWire" shapeId="159" clipDistance="65" nodeId="146691" castsShadows="true" receiveShadows="true" materialIds="15"/>
           <Shape name="col" shapeId="160" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="146692" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
         </TransformGroup>
-        <ReferenceNode name="bridgeRiver_lod" translation="291.947 7.2 571.955" rotation="0.0197823 58.0396 0" referenceId="878" nodeId="146725"/>
-        <ReferenceNode name="vehicleBarge" translation="435.032 -4.1633 685.43" rotation="-180 -36.5048 -180" referenceId="879" nodeId="146806"/>
-        <ReferenceNode name="grainBargeTerminal02" translation="427.904 1.2503 620.204" rotation="180 53.2292 180" referenceId="880" nodeId="146901"/>
+        <ReferenceNode name="bridgeRiver_lod" translation="291.947 7.2 571.955" rotation="0.0197823 58.0396 0" referenceId="879" nodeId="146725"/>
+        <ReferenceNode name="vehicleBarge" translation="435.032 -4.1633 685.43" rotation="-180 -36.5048 -180" referenceId="880" nodeId="146806"/>
+        <ReferenceNode name="grainBargeTerminal02" translation="427.904 1.2503 620.204" rotation="180 53.2292 180" referenceId="881" nodeId="146901"/>
         <Shape name="ShipMover_bargeRiverManvel" translation="-1154.88 -4.5666 -1877.59" shapeId="161" nodeId="146933" castsShadows="false" receiveShadows="false" nonRenderable="true" distanceBlending="false" renderedInViewports="false">
-          <ReferenceNode name="ShipStatic_vehicleBargeManvel" translation="23.6913 0.100819 -47.4309" rotation="0 -27.5461 0" referenceId="879" nodeId="146934"/>
+          <ReferenceNode name="ShipStatic_vehicleBargeManvel" translation="23.6913 0.100819 -47.4309" rotation="0 -27.5461 0" referenceId="880" nodeId="146934"/>
         </Shape>
         <TransformGroup name="preplaced_limeStation" lockedgroup="true" translation="414.901 0.2526 614.99" rotation="0 9.57744 0" nodeId="146971">
           <TransformGroup name="placeable" nodeId="146972">
-            <ReferenceNode name="limeStation" referenceId="881" nodeId="147029"/>
+            <ReferenceNode name="limeStation" referenceId="882" nodeId="147029"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="147073"/>
           <TransformGroup name="aiSplines" nodeId="147074"/>
         </TransformGroup>
         <TransformGroup name="preplaced_grainBargeTerminal02Triggers" lockedgroup="true" translation="467.039 1.6164 634.56" rotation="0 -52.2238 0" nodeId="147075">
           <TransformGroup name="placeable" nodeId="147076">
-            <ReferenceNode name="grainBargeTerminal02Triggers" referenceId="882" nodeId="147089"/>
+            <ReferenceNode name="grainBargeTerminal02Triggers" referenceId="883" nodeId="147089"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="147097"/>
           <TransformGroup name="aiSplines" nodeId="147098"/>
@@ -41493,7 +41498,7 @@
           <TransformGroup name="props" nodeId="148160"/>
           <TransformGroup name="aiSplines" nodeId="148161"/>
         </TransformGroup>
-        <ReferenceNode name="lifeBuoyActive" translation="417.836 1.73704 645.952" rotation="-88.2443 32.7254 0" referenceId="895" nodeId="148171"/>
+        <ReferenceNode name="lifeBuoyActive" translation="417.836 1.73704 645.952" rotation="-88.2443 32.7254 0" referenceId="896" nodeId="148171"/>
       </TransformGroup>
       <TransformGroup name="roadSystem" translation="1583.12 30.0141 -224.05" nodeId="148175">
         <TransformGroup name="bridgeRoad14x40m" lockedgroup="true" translation="322.484 1.88438 -1322.68" clipDistance="200" nodeId="148176">
@@ -41503,13 +41508,13 @@
           </TransformGroup>
           <Shape name="col" shapeId="181" static="true" collisionFilterGroup="0x207c" collisionFilterMask="0xfffffbff" nodeId="148180" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="37"/>
         </TransformGroup>
-        <ReferenceNode name="drainageTunnel03" translation="379.017 -0.0652752 313.539" rotation="-0 -90 0" referenceId="899" nodeId="148218"/>
-        <ReferenceNode name="drainageTunnel03" translation="391.625 -0.0652752 313.539" rotation="-0 -90 0" referenceId="899" nodeId="148235"/>
-        <ReferenceNode name="drainageTunnel03" translation="-550.579 -0.876917 348.784" rotation="-0 -90 0" referenceId="899" nodeId="148252"/>
-        <ReferenceNode name="drainageTunnel03" translation="-542.547 -0.876917 346.823" rotation="-0 -90 0" referenceId="899" nodeId="148269"/>
+        <ReferenceNode name="drainageTunnel03" translation="379.017 -0.0652752 313.539" rotation="-0 -90 0" referenceId="900" nodeId="148218"/>
+        <ReferenceNode name="drainageTunnel03" translation="391.625 -0.0652752 313.539" rotation="-0 -90 0" referenceId="900" nodeId="148235"/>
+        <ReferenceNode name="drainageTunnel03" translation="-550.579 -0.876917 348.784" rotation="-0 -90 0" referenceId="900" nodeId="148252"/>
+        <ReferenceNode name="drainageTunnel03" translation="-542.547 -0.876917 346.823" rotation="-0 -90 0" referenceId="900" nodeId="148269"/>
       </TransformGroup>
       <TransformGroup name="river" nodeId="148286">
-        <ReferenceNode name="canoe" translation="97.2068 20.486 355.244" rotation="0 34.5211 0" referenceId="900" nodeId="148297"/>
+        <ReferenceNode name="canoe" translation="97.2068 20.486 355.244" rotation="0 34.5211 0" referenceId="901" nodeId="148297"/>
       </TransformGroup>
     </TransformGroup>
     <TransformGroup name="electricity" nodeId="148302">
