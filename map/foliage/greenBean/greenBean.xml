@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="greenBean" shownOnMap="true" useForFieldMissions="false">
         <mapColors default="0.0110 0.6939 0.4287 1" colorBlind="0.4233 0.4020 0.2832 1" />
-        <harvest litersPerSqm="0.6975" chopperUseHaulm="true" />
+        <harvest litersPerSqm="0.304" chopperUseHaulm="true" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="true" increasesDensity="true" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="0" needsRolling="false" litersPerSqm="0.028" isAvailable="true" />

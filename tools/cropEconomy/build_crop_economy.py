@@ -8,12 +8,17 @@ Calibrated for Precision Farming (optional, but the map is built around it):
 PF's yield map runs 50-125%, where 100% is twice the crop file's base yield
 (base plus the full management bonus). So:
 
-1. Yields: <harvest litersPerSqm> in map/foliage/<crop>/<crop>.xml is half
-   the real average. 100% on the PF yield map = the county average. Sandy
-   loam (PF potential 1.0) managed perfectly reaches 100%; loam (1.25) can
-   beat the county by a quarter, loamy sand (0.8) and silty clay (0.9) trail
-   it. Without PF, a fully managed field (fertilized, limed, plowed or
-   mulched, rolled, weeded) also lands near 2x base: the county average.
+1. Yields: <harvest litersPerSqm> in map/foliage/<crop>/<crop>.xml is set so
+   a typically managed field yields the county average: half the real
+   average, divided by TYPICAL_MANAGEMENT (0.85). The county average is a
+   mix of good and average farmers on every kind of ground, so it should be
+   what an average player gets, not a perfect one. Manvel's cropland soil
+   mix averages out to PF potential 1.0 (silty clay 46%, sandy loam 26%,
+   loam 22%, loamy sand 7%), so soil needs no correction. Management does:
+   two fertilizer passes, weeds controlled and the plow bonus, with lime
+   now and then, is about 85% of the full +100% bonus. So 85% on the PF
+   yield map (or the same management without PF) = the county average;
+   a perfect sandy-loam field reaches 100% = 1.18x the county, loam more.
 2. Forage and mower converters in map/config/fruitTypes.xml, scaled so
    chopping or mowing a crop yields the same silage or straw as before.
 3. Sell prices: <fillType> overrides in map/config/fillTypes.xml. Hard pays
@@ -33,6 +38,7 @@ Rerun after tools/manvelCrops/build_manvel_crops.py, which regenerates the
 foliage files and fruitTypes.xml from the base game.
 """
 import argparse
+import glob
 import os
 import re
 
@@ -42,7 +48,8 @@ M2_PER_ACRE = 4046.86
 HA_PER_ACRE = M2_PER_ACRE / 10000
 L_PER_GAL = 3.78541
 NORMAL = 1.8                 # Normal multiplies sell prices by 1.8 (checked on the price screen)
-YIELD_RATIO = 0.5            # base yield = half the real average (PF 100% = 2x base)
+TYPICAL_MANAGEMENT = 0.85     # share of the full management bonus a typical player reaches
+YIELD_RATIO = 0.5 / TYPICAL_MANAGEMENT  # base yield; typical management (0.85 x 2x base) = real average
 SEASON_AMPLITUDE = 0.07
 RISE_PERIODS = 8
 SPRAY_L_HA = 36000           # sprayType litersPerSecond x 36000 = L/ha (PF: lime 0.09 -> 3240 L/ha)
@@ -85,6 +92,70 @@ CROPS = [
 ]
 # Fill types priced as a fixed ratio of another, as in the base game.
 LINKED = {"SUGARBEET_CUT": "SUGARBEET"}
+
+# Crops nobody grows around Manvel but a player still can. No real data, so
+# each takes the yield ratio and price ratio (Manvel / base game) of its
+# nearest real relative above; "AVG" is the acre-weighted grain and oilseed
+# average (ACRES). harvest = Manvel harvest periods for the seasonal curve
+# (from tools/manvelCrops), None = flat. Cotton, sugarcane and both rices
+# can't be planted here (manvelCrops disables them) and are left alone.
+# keep_conv: rescale forage converters so silage stays at base amounts, as
+# for the real crops. Poplar is False: its chips are the crop, so chips per
+# hectare follow its yield and the WOODCHIPS price (forestry) stays put.
+ANALOGS = [
+    dict(fill="SORGHUM", folder="sorghum", like="MAIZE", harvest=(6, 7), keep_conv=True),
+    dict(fill="GREENBEAN", folder="greenBean", like="SOYBEAN", harvest=(5, 6), keep_conv=True),
+    dict(fill="PEA", folder="pea", like="SOYBEAN", harvest=(4, 5), keep_conv=True),
+    dict(fill="BEETROOT", folder="beetRoot", like="SUGARBEET", harvest=(6, 7), keep_conv=True),
+    dict(fill="CARROT", folder="carrot", like="POTATO", harvest=(6, 7), keep_conv=True),
+    dict(fill="PARSNIP", folder="parsnip", like="POTATO", harvest=(6, 7), keep_conv=True),
+    dict(fill="SPINACH", folder="spinach", like="AVG", harvest=None, keep_conv=True),
+    dict(fill="GRAPE", folder="grape", like="AVG", harvest=None, keep_conv=True),
+    dict(fill="OLIVE", folder="olive", like="AVG", harvest=None, keep_conv=True),
+    dict(fill="POPLAR", folder="poplar", like="AVG", harvest=None, keep_conv=False),
+]
+
+# Grass and hay. NASS 2025 North Dakota state overview: hay other than
+# alfalfa 1.85 t/ac at $68/t (alfalfa 1.9 t at $92; FS25 has no alfalfa).
+# A season is CUTS cuts; tedding turns grass windrow into hay liter for
+# liter. Grass base yield is set so a typically managed field's cuts add up
+# to that tonnage. The hay price is real on Hard; fresh grass, silage,
+# chaff and straw keep their base-game price ratio to hay. Converters are
+# not rescaled: mowing grass makes less windrow, as it should. Meadow
+# (base game file, unfertilized, mowed from field edges) keeps its yield
+# and gets the new prices.
+HAY = dict(fill="DRYGRASS_WINDROW", tons_ac=1.85, usd_ton=68.0, cuts=3,
+           src="NASS 2025 ND state overview, hay excl. alfalfa")
+FORAGE_LINKED = ["GRASS_WINDROW", "GRASS", "SILAGE", "CHAFF", "FORAGE_MIXING"]
+# Straw is priced from auction sales, not from hay. USDA AMS Dakota Hay
+# Auction, Corsica SD, 2025-08-11: wheat straw rounds $75-80/t, average
+# $77.45 (barley and oat straw $75). Pipestone MN rounds the same year sold
+# at $35-38 a bale, which fits that price for a bale of about 900 lb.
+STRAW = dict(fill="STRAW", usd_ton=77.45, src="USDA AMS Dakota Hay Auction, Corsica SD, 2025-08-11, wheat straw")
+
+# --- downstream: what animals, greenhouses and factories make -------------
+# FS25's animal and greenhouse output rates aren't real (a cow gives about a
+# sixth of a real cow's milk, a sheep far more wool than a real one), so a
+# real price per liter would make some of them exploits. Instead they earn
+# at the same scale as field crops: base price x the acre-weighted grain and
+# oilseed value ratio (yield ratio x price ratio, "AVG" in 3b, about 0.18).
+# That keeps the base game's balance between livestock, greenhouses and
+# field crops.
+CROP_VALUE_SCALED = ["MILK", "GOATMILK", "BUFFALOMILK", "EGG", "WOOL", "HONEY",
+                     "TOMATO", "LETTUCE", "STRAWBERRY", "SPRING_ONION", "NAPACABBAGE",
+                     "CHILLI", "GARLIC", "ENOKI", "OYSTER", "RICESAPLINGS"]
+# Priced as fertilizer, as the base game does (same ratio to solid fertilizer).
+FERTILIZER_LINKED = ["MANURE", "LIQUIDMANURE", "DIGESTATE"]
+# Production outputs: every recipe in the base game's placeables is read.
+# Each output's price moves by how much its cheapest recipe's inputs moved
+# (input value at Manvel prices / at base prices), so no recipe pays a
+# better margin than it does in the base game. Routes through crops that got
+# cheaper than others (oats for flour, for example) set the price; the rest
+# earn less than base. The wood chain is unchanged, so its outputs are too.
+# Electricity and methane are also vehicle fuels, so their prices stay; the
+# preplaced biogas plant makes less electricity instead (BIOGAS).
+PRODUCTION_SKIP = {"ELECTRICCHARGE", "METHANE", "WOODCHIPS"}
+BIOGAS = "assets/bga250kwStandalone/bga250kw.xml"     # preplaced; base: $data/placeables/planET/bga250kw
 
 # --- inputs ---------------------------------------------------------------
 # Weights: Grand Forks County acres (thousands), 2022 Census of Agriculture
@@ -157,6 +228,16 @@ def set_price(block, price, factors=None):
     return out
 
 
+def mean_factor(block):
+    """Average of a fillType block's 12 monthly price factors (1.0 if it has none).
+    A target sale price is divided by this so the year-average selling price
+    is the target, whatever seasonal curve the base game gives the fill type.
+    Inputs aren't: the factors move selling prices (FillTypeDesc economy
+    history), and the inputs are bought."""
+    f = [float(x) for x in re.findall(r'<factor period="\d+" value="([\d.]+)"', block)]
+    return sum(f) / len(f) if f else 1.0
+
+
 def weighted(values):
     """Acre-weighted mean of {crop: value} over ACRES."""
     return sum(ACRES[k] * values[k] for k in ACRES) / sum(ACRES.values())
@@ -208,6 +289,53 @@ def main():
         blocks.append(set_price(blk, f"{p:.5f}", s["factors"]))
         print(f"{fill:10} {p:.4f} $/L (base ratio to {src}: {vprice / s['vprice']:.2f})")
 
+    # 3b. crops with no real data: copy their nearest relative's ratios
+    ratio = {k: (by_fill[k]["lps"] / by_fill[k]["base_lps"], by_fill[k]["newp"] / by_fill[k]["vprice"])
+             for k in by_fill}
+    ratio["AVG"] = (weighted({k: ratio[k][0] for k in ACRES}), weighted({k: ratio[k][1] for k in ACRES}))
+    print(f"\nno real data (ratios of the crop named, AVG = acre-weighted grain/oilseed "
+          f"{ratio['AVG'][0]:.3f} yield, {ratio['AVG'][1]:.3f} price):")
+    for c in ANALOGS:
+        blk = fill_block(base_fill, c["fill"])
+        c["vprice"] = float(re.search(r'<economy\s+pricePerLiter="([\d.]+)"', blk).group(1))
+        bfol = read(os.path.join(data, "foliage", c["folder"], c["folder"] + ".xml"))[0]
+        c["base_lps"] = float(re.search(r'<harvest litersPerSqm="([\d.]+)"', bfol).group(1))
+        ry, rp = ratio[c["like"]]
+        c["lps"] = round(c["base_lps"] * ry, 3)
+        c["factors"] = season_factors(c["harvest"]) if c["harvest"] else None
+        c["newp"] = round(c["vprice"] * rp, 5)
+        blocks.append(set_price(blk, f'{c["newp"]:.5f}', c["factors"]))
+        print(f"  {c['fill']:10} like {c['like']:9} yield {c['base_lps']:7.3f} -> {c['lps']:7.3f}"
+              f"   price {c['vprice']:.4f} -> {c['newp']:.4f}   value {ry * rp * 100:4.0f}% of base")
+
+    # 3c. grass and hay at North Dakota numbers
+    hblk = fill_block(base_fill, HAY["fill"])
+    hmass = float(re.search(r'massPerLiter\s*="([\d.]+)"', hblk).group(1))
+    hbase = float(re.search(r'<economy\s+pricePerLiter="([\d.]+)"', hblk).group(1))
+    hay_p = round(HAY["usd_ton"] / 907.185 * hmass, 5)
+    hay_f = hay_p / hbase
+    blocks.append(set_price(hblk, f"{hay_p:.5f}"))
+    gbase = float(re.search(r'<harvest litersPerSqm="([\d.]+)"',
+                            read(os.path.join(data, "foliage", "grass", "grass.xml"))[0]).group(1))
+    cut_l = HAY["tons_ac"] * 907.185 / M2_PER_ACRE / HAY["cuts"] / hmass      # L/m2 of hay per cut
+    grass_lps = round(cut_l / (2 * TYPICAL_MANAGEMENT), 3)
+    print(f"\ngrass and hay ({HAY['src']}: {HAY['tons_ac']} t/ac, ${HAY['usd_ton']:.0f}/t, {HAY['cuts']} cuts):")
+    print(f"  GRASS yield {gbase:.3f} -> {grass_lps:.3f} L/m2 ({grass_lps / gbase * 100:.0f}% of base)")
+    print(f"  {HAY['fill']:17}{hay_p:8.5f} $/L   base {hbase:.3f}   ({hay_f * 100:.1f}% of base)")
+    for fill in FORAGE_LINKED:
+        blk = fill_block(base_fill, fill)
+        vprice = float(re.search(r'<economy\s+pricePerLiter="([\d.]+)"', blk).group(1))
+        p_ = round(vprice * hay_f, 5)
+        blocks.append(set_price(blk, f"{p_:.5f}"))
+        print(f"  {fill:17}{p_:8.5f} $/L   base {vprice:.3f}")
+    sblk = fill_block(base_fill, STRAW["fill"])
+    smass = float(re.search(r'massPerLiter\s*="([\d.]+)"', sblk).group(1))
+    sbase = float(re.search(r'<economy\s+pricePerLiter="([\d.]+)"', sblk).group(1))
+    straw_p = round(STRAW["usd_ton"] / 907.185 * smass / mean_factor(sblk), 5)
+    blocks.append(set_price(sblk, f"{straw_p:.5f}"))
+    print(f"  {'STRAW':17}{straw_p:8.5f} $/L   base {sbase:.3f}   (${STRAW['usd_ton']:.2f}/t, {STRAW['src']})")
+    grass = dict(folder="grass", lps=grass_lps)
+
     # 4. inputs
     seed_l_ha = {k: by_fill[k]["seed_lps"] * 10000 for k in ACRES}
     seed_usd_ha = {k: NDSU_INPUTS[k][0] / HA_PER_ACRE for k in ACRES}
@@ -235,11 +363,73 @@ def main():
           ", ".join(f"{k.lower()} ${by_fill[k]['seed_lps'] * M2_PER_ACRE * inputs['SEEDS']:.0f}/{NDSU_INPUTS[k][0]:.0f}"
                     for k in NDSU_INPUTS))
 
+    # 5. downstream: animal and greenhouse products, manure, productions
+    base_p = {}
+    for m_ in re.finditer(r'<fillType name="([A-Z_0-9]+)".*?</fillType>', base_fill, re.S):
+        pm = re.search(r'<economy\s+pricePerLiter="([\d.]+)"', m_.group(0))
+        if pm:
+            base_p[m_.group(1)] = float(pm.group(1))
+    new_p = dict(base_p)
+    for b in blocks:
+        new_p[re.search(r'<fillType name="([A-Z_0-9]+)"', b).group(1)] = float(
+            re.search(r'<economy\s+pricePerLiter="([\d.]+)"', b).group(1))
+    crop_value = ratio["AVG"][0] * ratio["AVG"][1]
+    fert_f = inputs["FERTILIZER"] / base_p["FERTILIZER"]
+    print(f"\nanimal and greenhouse products x{crop_value:.3f} (crop value), manure x{fert_f:.3f} (fertilizer):")
+    fixed = {}
+    for fill in CROP_VALUE_SCALED:
+        fixed[fill] = base_p[fill] * crop_value
+    for fill in FERTILIZER_LINKED:
+        fixed[fill] = base_p[fill] * fert_f
+    for fill, p_ in fixed.items():
+        new_p[fill] = p_
+        print(f"  {fill:17}{p_:8.5f} $/L   base {base_p[fill]:.3f}")
+
+    recipes = []      # (output, amount, [(input, amount)])
+    for f_ in sorted(glob.glob(os.path.join(data, "placeables", "**", "*.xml"), recursive=True)):
+        t = read(f_)[0]
+        if "<productions" not in t:
+            continue
+        for pr in re.finditer(r'<production\b([^>]*)>(.*?)</production>', t, re.S):
+            ins = [(n, float(x)) for n, x in re.findall(r'<input\s+fillType="([A-Z_0-9]+)"\s+amount="([\d.]+)"', pr.group(2))]
+            for n, x in re.findall(r'<output\s+fillType="([A-Z_0-9]+)"\s+amount="([\d.]+)"', pr.group(2)):
+                recipes.append((n, float(x), ins))
+    priced = {re.search(r'<fillType name="([A-Z_0-9]+)"', b).group(1) for b in blocks} | set(fixed)
+    outputs = sorted({r[0] for r in recipes} - PRODUCTION_SKIP - priced)
+
+    def factor(ins):
+        old = sum(a * base_p.get(n, 0) for n, a in ins)
+        return sum(a * new_p.get(n, 0) for n, a in ins) / old if old else None
+
+    for _ in range(20):           # outputs feed other recipes (flour -> bread -> ...); settle
+        for o in outputs:
+            fs = [x for x in (factor(r[2]) for r in recipes if r[0] == o) if x is not None]
+            if fs and o in base_p:
+                new_p[o] = base_p[o] * min(fs)
+    print("\nproduction outputs (cheapest recipe's input change; unchanged ones left out):")
+    for o in outputs:
+        if o in base_p and abs(new_p[o] / base_p[o] - 1) > 0.001:
+            fixed[o] = new_p[o]
+            print(f"  {o:20}{new_p[o]:8.4f} $/L   base {base_p[o]:.3f}   x{new_p[o] / base_p[o]:.3f}")
+    for fill, p_ in fixed.items():
+        blocks.append(set_price(fill_block(base_fill, fill), f"{p_:.5f}"))
+
+    # preplaced biogas plant: electricity follows its input's price change
+    bga_base = read(os.path.join(data, "placeables", "planET", "bga250kw", "bga250kw.xml"))[0]
+    bga_edits = []
+    print("\nbiogas plant (preplaced), electricity per cycle:")
+    for pr in re.finditer(r'<production id="([^"]+)".*?</production>', bga_base, re.S):
+        ins = [(n, float(x)) for n, x in re.findall(r'<input\s+fillType="([A-Z_0-9]+)"\s+amount="([\d.]+)"', pr.group(0))]
+        el = float(re.search(r'<output\s+fillType="ELECTRICCHARGE"\s+amount="([\d.]+)"', pr.group(0)).group(1))
+        f = factor(ins)
+        bga_edits.append((pr.group(1), round(el * f)))
+        print(f"  {pr.group(1):20}{el:6.0f} -> {round(el * f):5d}   (input x{f:.3f})")
+
     # converters: keep forage and mowing output where the base game has it
     conv_edits = []
     for conv in ("FORAGEHARVESTER", "MOWER"):
         sec = re.search(r'<fruitTypeConverter name="%s">.*?</fruitTypeConverter>' % conv, base_fruit, re.S).group(0)
-        for c in CROPS:
+        for c in CROPS + [a for a in ANALOGS if a["keep_conv"]]:
             m_ = re.search(r'<converter from="%s" to="([A-Z_]+)" factor="([\d.]+)"' % c["fill"], sec)
             if m_:
                 conv_edits.append((conv, c["fill"], m_.group(1), round(float(m_.group(2)) * c["base_lps"] / c["lps"], 3)))
@@ -249,7 +439,7 @@ def main():
         print("\n(dry run, nothing written)")
         return
 
-    for c in CROPS:
+    for c in CROPS + ANALOGS + [grass]:
         p = os.path.join(root, "map", "foliage", c["folder"], c["folder"] + ".xml")
         t, crlf, bom = read(p)
         t2, n = re.subn(r'(<harvest litersPerSqm=")[\d.]+(")', r"\g<1>%s\2" % c["lps"], t, count=1)
@@ -276,7 +466,20 @@ def main():
         assert "    </fillTypes>" in t
         t = t.replace("    </fillTypes>", gen + "\n    </fillTypes>", 1)
     write(p, t, crlf, bom)
-    print("\nwrote foliage yields, fruitTypes.xml converters, fillTypes.xml prices")
+
+    p = os.path.join(root, BIOGAS)
+    t, crlf, bom = read(p)
+    for pid, amt in bga_edits:
+        sec = re.search(r'<production id="%s".*?</production>' % pid, t, re.S)
+        new_sec, n = re.subn(r'(<output\s+fillType="ELECTRICCHARGE"\s+amount=")[\d.]+(")',
+                             r"\g<1>%d\2" % amt, sec.group(0), count=1)
+        assert n == 1, pid
+        t = t[:sec.start()] + new_sec + t[sec.end():]
+    note = "<!-- ELECTRICCHARGE amounts generated by tools/cropEconomy/build_crop_economy.py -->"
+    if note not in t:
+        t = t.replace("        <productions ", "        " + note + "\n        <productions ", 1)
+    write(p, t, crlf, bom)
+    print("\nwrote foliage yields, fruitTypes.xml converters, fillTypes.xml prices, biogas outputs")
 
 
 if __name__ == "__main__":

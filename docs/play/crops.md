@@ -48,17 +48,19 @@ You can grow these, but NPCs don't and they never appear in contracts. Around Ma
 
 FS25's peas are vegetable peas, not the dry field peas North Dakota actually grows, which is why they're on this list and not the main one.
 
+None of these has real Valley numbers, so each yields and pays like its nearest real crop: sorghum like corn, peas and green beans like soybeans, red beet like sugar beets, carrots and parsnips like potatoes, spinach like the grain average. See [Prices and yields]({{ site.baseurl }}/play/prices/).
+
 ### Forage, cover crops and trees
 
 | Crop | Notes |
 |---|---|
-| Grass | Plant April–August. Cut for hay through the summer. |
+| Grass | Plant April–August. Cut for hay through the summer, three cuts a season. Yields and prices are North Dakota's: about 1.85 tons of hay an acre a season. |
 | Oilseed radish | Late-season cover crop; worked in rather than harvested. |
 | Poplar | Plant April–June. |
 
 ### Not grown here
 
-Cotton, sugarcane, rice and long-grain rice exist in the game files but have no planting window on Manvel. You can't plant them. Grapes and olives keep their base-game behavior and never appear in field missions.
+Cotton, sugarcane, rice and long-grain rice exist in the game files but have no planting window on Manvel. You can't plant them. Grapes and olives keep their base-game growth and never appear in field missions; their yields and prices are scaled like the grain average, as is poplar's.
 
 ![A farmstead with red barns and grain bins in winter, stubble rows showing through the snow]({{ site.baseurl }}/assets/images/winter-stubble.jpg)
 

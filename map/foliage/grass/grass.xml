@@ -38,7 +38,7 @@
     </foliageLayer>
     <fruitType name="grass" shownOnMap="true" useForFieldMissions="false">
         <mapColors default="0.0423 0.1221 0.0252 1" colorBlind="1.0000 0.9473 0.0369 1" />
-        <harvest litersPerSqm="4.37" groundType="GRASS_CUT" />
+        <harvest litersPerSqm="1.162" groundType="GRASS_CUT" />
         <windrow fillType="grass_windrow" />
         <growth resetsSpray="true" growthRequiresLime="false" />
         <soil lowDensityRequired="false" increasesDensity="false" consumesLime="false" startSprayLevel="1" />

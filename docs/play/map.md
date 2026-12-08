@@ -59,7 +59,7 @@ Manvel Implement, a Case IH dealer, because Case IH is who covers this part of t
 
 Up in the far northeast corner (farmland 52) is a PlanET biogas plant with a bunker silo, a machine hall and a manure tank. The site is invented; the idea isn't. Grand Forks County raises about 30,000 hogs in a handful of big confinement barns, and Grand Forks already runs a biorefinery on ag byproducts.
 
-- Feed it **silage, manure, liquid manure or cut sugar beets**. It produces electricity and methane, which are sold automatically, plus digestate to spread on your fields.
+- Feed it **silage, manure, liquid manure or cut sugar beets**. It produces electricity and methane, which are sold automatically, plus digestate to spread on your fields. Silage is cheap here, so the plant makes less power per load than the base game's: about a tenth from silage, a third from manure.
 - You can sell those inputs to the plant before you own it.
 - The plant can be bought on its own from its walk-up trigger, and farmland 52 can be bought separately.
 

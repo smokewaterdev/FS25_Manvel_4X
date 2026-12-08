@@ -36,7 +36,14 @@ Version 0.9.2.0 drops the scaling. Yields, prices and inputs are real, and only 
 
 ## Yields
 
-`tools/cropEconomy/build_crop_economy.py` sets each crop's base yield to half its real average. Precision Farming's yield map runs 50–125%, and 100% is twice the base yield: the base plus the full management bonus. So 100% is the real average, a perfectly managed sandy-loam field (PF potential 1.0) reaches it, and the other soil zones top out at 125%, 90% and 80% of it ([Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/#the-problem-with-four-soil-types)).
+`tools/cropEconomy/build_crop_economy.py` sets each crop's base yield from its real average. Precision Farming's yield map runs 50–125%, and 100% is twice the base yield: the base plus the full management bonus. The soil zones top out at 125%, 100%, 90% and 80% ([Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/#the-problem-with-four-soil-types)).
+
+From 0.9.2.0 to 0.9.3.0 the base yield was half the real average, so 100%, a *perfectly* managed sandy-loam field, was the county average. That was the wrong reading of a county average, which is ordinary farmers on every kind of ground. Since 0.9.4.0 the base yield is half the real average divided by 0.85, so 85% on the yield map is the county average:
+
+- **Soil needs no correction.** Sampled under the fields, Manvel's cropland is 46% silty clay (0.9), 26% sandy loam (1.0), 22% loam (1.25) and 7% loamy sand (0.8), which averages to 1.00.
+- **Management does.** In the game's own bonus split (FS22 values: fertilizer 45%, weeds 20%, plowing 15%, lime 15%, mulching and rolling 2.5% each), two fertilizer passes, weed control, the plow bonus and lime half the time come to about +87% of the possible +100%; one pass and no lime about +79%. 85% sits between them.
+
+A perfectly managed sandy-loam field now harvests 118% of the county average, prime loam 147%. Yields are up 18% on 0.9.3.0; prices and inputs are unchanged.
 
 We checked that reading against a real harvest: a soybean field on a 0.9.1.1 save showed 78% on the yield map and 4.3 t/ha in the combine, and 78% × 2 × that version's 2.72 t/ha base comes to 4.25.
 
@@ -83,17 +90,17 @@ Inputs are the hard part, because FS25 has one product where a real farm has doz
 
 On Normal, a sandy-loam acre at 100% on the yield map:
 
-| Crop | Base game | 0.9.1.1 | 0.9.2.0 |
-|---|---:|---:|---:|
-| Corn | $5,140 | $6,960 | $990 |
-| Sunflowers | $5,100 | $5,440 | $770 |
-| Barley | $4,380 | $4,740 | $670 |
-| Canola | $5,100 | $4,620 | $650 |
-| Soybeans | $5,120 | $4,300 | $610 |
-| Spring wheat | $4,370 | $4,120 | $585 |
-| Oats | $4,420 | $3,440 | $490 |
+| Crop | Base game | 0.9.1.1 | 0.9.2.0 | 0.9.4.0 |
+|---|---:|---:|---:|---:|
+| Corn | $5,140 | $6,960 | $990 | $1,160 |
+| Sunflowers | $5,100 | $5,440 | $770 | $910 |
+| Barley | $4,380 | $4,740 | $670 | $790 |
+| Canola | $5,100 | $4,620 | $650 | $760 |
+| Soybeans | $5,120 | $4,300 | $610 | $720 |
+| Spring wheat | $4,370 | $4,120 | $585 | $690 |
+| Oats | $4,420 | $3,440 | $490 | $580 |
 
-Gross income from grain drops to an eighth to a fifth of the base game's. Inputs drop too, though less: a wheat acre's seed, fertilizer and herbicide went from about $640 to $250.
+Gross income from grain drops to an eighth to a fifth of the base game's. 0.9.4.0 lifts a perfectly managed acre 18% by calibrating to typical management (see Yields); an acre at the county average grosses what 0.9.2.0's 100% acre did. Inputs drop too, though less: a wheat acre's seed, fertilizer and herbicide went from about $640 to $250.
 
 ## The net-return option we didn't use
 
@@ -102,9 +109,15 @@ Gross income from grain drops to an eighth to a fifth of the base game's. Inputs
 ## What's still not real
 
 - **One seed price.** As above. Corn and canola are cheap to plant and small grains expensive.
-- **Missing costs.** No drying charge for corn or sunflowers, no fungicide or insecticide, no crop insurance, no storage. Corn gains the most from that.
+- **Missing costs.** No drying charge for corn or sunflowers, no fungicide or insecticide, no crop insurance. The co-op charges real storage, 4¢ a bushel a month (North Dakota elevators run 3.5–5.5¢); farm bins are free. Corn gains the most from that.
 - **Sugar beets and potatoes** carry real yields and prices but almost none of their real costs: seed potatoes, fungicide programs, storage, and for beets the co-op's processing share. They out-earn grain by far more than in reality.
-- **Everything else**: specialty crops, vegetables, livestock products, production chains and contract rewards are base game, several times real. A player who wants a real-scale farm should stay in field crops.
+- **Contracts**: field contracts are set in `map/map.xml`'s `<missions>` block. GIANTS' default per-hectare rates were sized against its own crop values (a $2,500/ha harvest contract next to a roughly $3,000/ha wheat crop), so each harvest rate is 2,500 × that crop's Manvel-to-base value ratio (wheat $395, corn $570, soybeans $350) and other field work is the default × 0.17, the grain and oilseed average. That keeps contracts in proportion to farming, not at real custom rates: NDSU's 2024 survey has straight-combining small grains at $36.49 an acre, about $90/ha. Mowing, tedding and baling are scaled to grass's value against base (about 2.5%) the same way: mowing $60/ha, tedding $35, baling $55, wrapping $28 a bale.
+- **Crops nobody grows here**: sorghum, green beans, peas, red beet, carrots, parsnips, spinach, grapes, olives and poplar have no Grand Forks data, but left at base they paid six to twenty-four times a wheat acre (peas, carrots and grapes over twenty). Each now copies its nearest real relative's yield and price ratios (`ANALOGS` in the script): sorghum like corn, green beans and peas like soybeans, red beet like sugar beets, carrots and parsnips like potatoes, and the rest like the acre-weighted grain and oilseed average (0.47 yield, 0.38 price). Poplar's chips follow its yield, so the woodchip price forestry uses stays base. Cotton, sugarcane and the rices can't be planted here.
+- **Grass and hay**: left at base, one cut of hay grossed about 5 times a season of wheat, and grass cuts three times a season. Now a typically managed field's three cuts make North Dakota's average, 1.85 tons of hay an acre, at $68 a ton on Hard (NASS 2025, hay other than alfalfa; alfalfa was 1.9 t at $92, and FS25 has none). Grass base yield is 1.162 L/m² (27% of base), assuming tedding turns windrow into hay liter for liter; hay is $0.00525/L (9.4% of base). Fresh grass, silage, chaff and mixed ration keep their base-game price ratio to hay. Hay now earns about 0.4 times a wheat acre, as it really does. Meadow on the field edges keeps its yield and takes the new prices.
+- **Straw**: tied to hay at first, which put it near $58 a ton on Hard against real auction prices around $75-80. It's now priced on its own: wheat straw rounds averaged $77.45 a ton at the Dakota Hay Auction, Corsica SD, on 11 August 2025 (barley and oat straw $75). Pipestone, MN sold wheat straw rounds the same year at $35-38 a bale, which fits that price for a bale of about 900 lb. The price is divided by the average of the base game's monthly factors, so the year-average sale price on Hard is $77.45 a ton.
+- **Livestock and greenhouses**: with hay and silage at real prices and milk at base, a cow's feed fell from about a third of its milk to 3%. Pricing milk, eggs and wool at real per-liter prices doesn't fix it, because FS25's animals don't make real amounts: a game cow gives about 150 L of milk a month against roughly 900 for a real one, while a sheep makes about 60 L of wool a month. So animal and greenhouse products take the same factor as the field crops, base × 0.177 (the acre-weighted grain and oilseed yield ratio 0.468 × price ratio 0.378). That keeps the base game's balance between a barn and a field. Milk ends up $0.12/L on Hard against a real $0.48.
+- **Production chains**: every recipe in the base game's placeables is read. Each output moves by how much its cheapest recipe's inputs moved, so no recipe beats its base-game margin. The cost is that routes through crops that fell less now lose money: flour follows oats (×0.16), so milling wheat (×0.49) sells for less than the wheat. Sugar ×0.32, canola oil ×0.43, sunflower oil ×0.24, dairy ×0.18. Manure, slurry and digestate keep the base game's ratio to solid fertilizer (×0.34). Wood products don't move, since wood doesn't.
+- **Biogas**: electricity and methane are also vehicle fuels, so their prices stay base. The preplaced plant's own XML makes less electricity instead, by the same input rule: silage 1,273 → 119 per cycle, manure and slurry 303 → 103, cut beets 152 → 49. A plant bought from the shop keeps base output.
 
 ## Sources
 

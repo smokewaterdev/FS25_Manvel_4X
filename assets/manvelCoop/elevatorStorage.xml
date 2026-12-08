@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
-<placeable type="silo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="$data/shared/xml/schema/placeable.xsd">
+<placeable type="manvelElevatorStorage" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="$data/shared/xml/schema/placeable.xsd">
     <storeData>
         <name>Manvel Cooperative Storage</name>
         <image>$data/store/store_empty.png</image>
@@ -55,6 +55,12 @@
 
     <infoTrigger triggerNode="infoTrigger" showAllPlayers="true"/>
 
+    <!-- "Sell from co-op storage" walk-up trigger by the co-op office
+         (scripts/ManvelStorageSale.lua). Position is in this placeable's own
+         frame, which is rotated 180 degrees: world (-1182, 1785), in-game
+         readout 866, 3833. -->
+    <manvelStorageSale triggerFilename="assets/manvelCoop/storageSaleTrigger.i3d" markerFilename="$data/shared/assets/marker/markerIconWrench.i3d" position="-0.36 0 11.81"/>
+
     <silo>
         <loadingStation supportsExtension="false">
             <loadTrigger triggerNode="loadingTriggerTrain" dischargeNode="dischargeNodeTrain" fillLitersPerSecond="1500" fillTypeCategories="BULK">
@@ -66,7 +72,12 @@
             <unloadTrigger exactFillRootNode="unloadNodeTrain" fillTypeCategories="BULK" fillTypesExclude="WOODCHIPS SUGARBEET_CUT SILAGE GRASS_WINDROW DRYGRASS_WINDROW STRAW CHAFF FORAGE"/>
         </unloadingStation>
         <storages perFarm="true">
-            <storage fillTypeCategories="BULK" capacity="500000" costsPerFillLevelAndDay="0.005" isExtension="false"/>
+            <!-- Storage fee: 4 cents a bushel a month (ND elevators run 3.5-5.5 cents;
+             McLean County 2026: 3.5 corn, 4 beans), $0.04 / 35.24 L = $0.001135 a
+             liter a month, over 3 in-game days a month = 0.000378 a liter a day.
+             The game charges hourly and multiplies by the economy's cost
+             multiplier, so this is the real rate on Hard. Base game: 0.005. -->
+            <storage fillTypeCategories="BULK" capacity="500000" costsPerFillLevelAndDay="0.000378" isExtension="false"/>
         </storages>
     </silo>
 

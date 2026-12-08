@@ -10,19 +10,20 @@ nav_order: 6
 1. TOC
 {:toc}
 
-Manvel runs field crops at real North Dakota numbers: yields, sell prices, and the seed, fertilizer, herbicide, lime and diesel that go into them. It's calibrated for Precision Farming, which is optional but the way this map is meant to be played. Here's what's real, what isn't, and what that does to the pace of the game.
+Manvel runs field crops at real North Dakota numbers: yields, sell prices, and the seed, fertilizer, herbicide, lime and diesel that go into them. It's calibrated for Precision Farming, which is optional but the way this map is meant to be played. Here's what's real, what isn't, and what that does to the pace of the game. Every number side by side with the base game and another popular map is on [Economy]({{ site.baseurl }}/play/economy/).
 
 ## The short version
 
 | | On Manvel |
 |---|---|
 | **Land** | Real. Priced from each parcel's soil, anchored to 2026 Grand Forks County auction results. |
-| **Yields** | Real. 100% on the Precision Farming yield map is the Grand Forks County average. Better ground beats it, worse ground doesn't reach it. |
+| **Yields** | Real. A typically managed field grows the Grand Forks County average: 85% on the Precision Farming yield map. Manage better or farm better ground and you beat it. |
 | **Crop prices** | Real on Hard. Normal pays 1.8× real, the game's own difficulty multiplier. |
 | **Seasonal price swings** | Lowest at harvest, about 6% above average by spring or early summer. Sugar beets pay one contract price all year. |
 | **Seed, fertilizer, herbicide, lime, diesel** | Real on every difficulty, set so an average acre costs what NDSU budgets for this area. |
 | **Equipment, wages** | Base game. Close to real for small and mid-size machines. |
-| **Specialty crops, livestock products** | Base game, so they pay several times real. See [what's still not real](#whats-still-not-real). |
+| **Specialty crops** (sorghum, peas, green beans, red beet, carrots, parsnips, spinach, grapes, olives, poplar) | Not grown here, so no real numbers. Each is scaled like its nearest real crop, so none out-earns the Valley's own. |
+| **Livestock products, greenhouse crops** | Base game, so they pay several times real. See [what's still not real](#whats-still-not-real). |
 
 The result: income per acre is a fraction of the base game's, and machinery takes years to pay off instead of a season. That's the point.
 
@@ -34,34 +35,36 @@ The table is in [Working the ground]({{ site.baseurl }}/play/working-the-ground/
 
 ## Yields
 
-Precision Farming's yield map runs from 50% to 125%. At 100% a field harvests twice its crop's base yield: the base plus the full bonus for nitrogen, pH and the rest. Manvel sets each base yield to half the county average, so **100% on the yield map is a real Grand Forks County crop**.
+Precision Farming's yield map runs from 50% to 125%. At 100% a field harvests twice its crop's base yield: the base plus the full bonus for nitrogen, pH and the rest. A county average is what ordinary farmers get on ordinary ground, not perfect ones, so Manvel sets each base yield so that **85% on the yield map, typical management, is a real Grand Forks County crop**. Two fertilizer passes, weeds controlled and lime now and then gets you there. Perfect management beats the county.
 
 How high you can get depends on the soil zone. PF gives each soil type its own potential:
 
 | Soil zone | PF calls it | Best possible, perfectly managed |
 |---|---|---:|
-| Prime | Loam | 125% of the county average |
-| Normal | Sandy loam | 100% |
-| Moderately limited | Silty clay | 90% |
-| Wet or flood-prone | Loamy sand | 80% |
+| Prime | Loam | 147% of the county average |
+| Normal | Sandy loam | 118% |
+| Moderately limited | Silty clay | 106% |
+| Wet or flood-prone | Loamy sand | 94% |
+
+Manvel's cropland averages out to normal ground (nearly half of it is silty clay, a fifth prime loam), so across the map the soil zones even out.
 
 Short on nitrogen or off on pH, you land below that. Per acre:
 
-| Crop | Grand Forks average (PF 100%) | Manvel base yield | Base game base yield |
+| Crop | Grand Forks average (PF 85%) | Manvel base yield | Base game base yield |
 |---|---:|---:|---:|
-| Spring wheat | 55.8 bu | 28 bu | 103 bu |
-| Barley | 75 bu | 37.5 bu | 121 bu |
-| Oats | 107 bu | 53.5 bu | 80 bu |
-| Canola | 1,845 lb | 920 lb | 3,100 lb |
-| Corn | 146 bu | 73 bu | 117 bu |
-| Soybeans | 34.6 bu | 17.3 bu | 46.8 bu |
-| Sunflowers | 2,020 lb | 1,010 lb | 1,620 lb |
-| Sugar beets | 28.8 t | 14.4 t | 18 t |
-| Potatoes | 327 cwt | 164 cwt | 276 cwt |
+| Spring wheat | 55.8 bu | 32.8 bu | 103 bu |
+| Barley | 75 bu | 44.1 bu | 121 bu |
+| Oats | 107 bu | 62.9 bu | 80 bu |
+| Canola | 1,845 lb | 1,085 lb | 3,100 lb |
+| Corn | 146 bu | 86 bu | 117 bu |
+| Soybeans | 34.6 bu | 20.4 bu | 46.8 bu |
+| Sunflowers | 2,020 lb | 1,188 lb | 1,620 lb |
+| Sugar beets | 28.8 t | 17 t | 18 t |
+| Potatoes | 327 cwt | 192 cwt | 276 cwt |
 
 Fully managed, the base game's wheat and canola yielded three and a half to nearly four times the county. Chopping a crop for silage or mowing it for straw gives the same amount as in the base game; those conversions were adjusted to match.
 
-Without Precision Farming, the base game's own bonuses for fertilizer, lime, plowing and the rest still lift yields above base. Manvel isn't tuned for that case.
+Without Precision Farming, the base game's own bonuses for fertilizer, lime, plowing and the rest lift yields the same way, up to twice base: the same typical management lands on the county average there too, minus the soil zones.
 
 ## Crop prices
 
@@ -96,6 +99,7 @@ Buy prices aren't scaled by difficulty, so these are real on Normal too:
 | Herbicide | $0.27/L | $1.20/L | NDSU herbicide cost per acre, one pass |
 | Lime | $0.053/L | $0.225/L | $40 a ton |
 | Diesel | $0.67/L | $1.50/L | $2.55 a gallon (NDSU 2026) |
+| Propane | $0.49/L | not in base game | EIA North Dakota residential propane, late November 2026: $1.855 a gallon |
 
 FS25 has one seed for every crop, so one price has to cover all of them. It's set so the county's crop mix costs what it really does. Small grains pay too much for seed, corn and canola too little:
 
@@ -113,7 +117,7 @@ Per acre. Manvel's fertilizer column is what PF needs to put back the nitrogen a
 
 ## Which crop pays
 
-On Normal, a sandy-loam acre at 100% on the yield map, average price:
+On Normal, an acre at the county average (85% on the yield map, typical management), average price:
 
 | Crop | Gross | After seed, fertilizer, herbicide | Base game gross, same acre |
 |---|---:|---:|---:|
@@ -127,7 +131,7 @@ On Normal, a sandy-loam acre at 100% on the yield map, average price:
 | Spring wheat | $585 | ~$335 | $4,370 |
 | Oats | $490 | ~$295 | $4,420 |
 
-Grain earns an eighth to a fifth of what it did in the base game. Diesel, wages and machinery still come out of what's left.
+Grain earns an eighth to a fifth of what it did in the base game. A perfectly managed sandy-loam acre (100%) grosses 18% more, prime loam nearly half again. Diesel, wages and machinery still come out of what's left.
 
 Corn leads soybeans by more than it really does, because the game doesn't charge for corn's expensive seed or for drying. Sugar beets and potatoes lead everything by far more than on a real farm: most of their real costs (seed potatoes, fungicide programs, storage, the co-op's processing share) aren't in the game, though both need expensive equipment to get into. Potatoes are planted from potatoes, so their seed is bought at the potato price.
 
@@ -139,9 +143,13 @@ With real crop income, that makes equipment a long-term decision. A combine that
 
 ## What's still not real
 
-- **Specialty crops, vegetables, grapes and olives, and livestock products** (milk, eggs, wool and the rest) keep base-game prices, several times real. They out-earn field crops by far more than they would in the Valley.
-- **Contracts** pay base-game rewards, which may now be worth more than farming the same field yourself.
-- **Production chains** (flour, bakery, oil mill and the rest) buy and sell at base-game prices.
+- **Specialty crops** aren't real numbers either, since nobody grows them here. Each copies the yield and price scaling of its nearest real crop: sorghum like corn, peas and green beans like soybeans, red beet like sugar beets, carrots and parsnips like potatoes, spinach, grapes, olives and poplar like the grain and oilseed average.
+- **Livestock products and greenhouse crops** earn at the same scale as field crops, not at real prices: base price × 0.18, the grain and oilseed average's value against base. GIANTS' animals don't produce real amounts (a cow gives about a sixth of a real cow's milk, a sheep far more wool than a real one), so a real price per liter would have made some of them a gold mine. Milk is $0.12 a liter on Hard, about a quarter of the real price; per cow it pays roughly what it does in the base game, relative to a field of wheat.
+- **Hay is real, with two assumptions.** A grass field's three cuts a season add up to North Dakota's average, 1.85 tons of hay an acre, at $68 a ton on Hard (NASS 2025, hay other than alfalfa). Fresh grass, silage, chaff and mixed ration keep the base game's price ratio to hay, so they drop with it.
+- **Straw is priced from auction sales:** $77 a ton on Hard averaged over the year, what wheat straw rounds brought at the Dakota Hay Auction in Corsica, SD in August 2025. A 5,000 L round bale weighs about 660 lb in the game, so it sells for around $26 on Hard and $46 on Normal, less at harvest and more in spring. The combine leaves the base game's straw, about a ton an acre.
+- **Contracts** are scaled to the map's crop values, not to real custom rates. A harvest contract pays per hectare about what GIANTS pays next to a base-game crop, relative to the crop's value: wheat $395/ha before the difficulty bonus, roughly four times NDSU's custom combining rate. Field work is the game default × 0.17. Mowing, tedding and baling are scaled to grass the same way.
+- **Production chains** (flour, bakery, oil mill and the rest) sell at base-game prices moved by how much their inputs moved, using the cheapest recipe, so no recipe pays a better margin than in the base game. Some pay much less: flour is priced off oats, which fell furthest, so milling wheat or barley no longer beats selling the grain. Manure, slurry and digestate are priced as fertilizer. Wood products are unchanged.
+- **The biogas plant** makes less electricity per load instead of paying less for it, since electricity and methane are also what EVs and methane tractors buy. A bunker of silage makes about a tenth of the base game's power, manure about a third. A biogas plant bought from the shop keeps base-game output.
 - **One seed price** for every crop, as above.
 - **Inputs added by other mods** (urea, starter fertilizer, seed treatment and the like) keep their own prices, which may now be several times the map's.
 

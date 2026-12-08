@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="sunflower" shownOnMap="true" useForFieldMissions="true">
         <mapColors default="0.8227 0.5972 0.0160 1" colorBlind="0.1384 0.1559 0.2423 1" />
-        <harvest litersPerSqm="0.323" cutHeight="1.0" chopperType="CHOPPER_MAIZE" forageCutHeight="0.15" beeYieldBonusPercentage="0.05" />
+        <harvest litersPerSqm="0.381" cutHeight="1.0" chopperType="CHOPPER_MAIZE" forageCutHeight="0.15" beeYieldBonusPercentage="0.05" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="true" increasesDensity="false" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="0" litersPerSqm="0.0143" isAvailable="true" defaultSowingGroundType="PLANTED" />

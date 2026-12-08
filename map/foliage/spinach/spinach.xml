@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="spinach" shownOnMap="true" useForFieldMissions="false">
         <mapColors default="0.3419 0.6307 0.0273 1" colorBlind="0.8879 0.8069 0.7913 1" />
-        <harvest litersPerSqm="2.31">
+        <harvest litersPerSqm="1.081">
             <transition src="harvestReady" target="harvested" />
             <transition src="harvestReadySecond" target="harvestedSecond" />
         </harvest>

@@ -44,6 +44,27 @@ Found a bug? Report it: github.com/smokewaterdev/FS25_Manvel_4X/issues
     </maps>
 
 
+    <l10n>
+        <text name="manvel_storageSale_action"><en>Sell from co-op storage</en></text>
+        <text name="manvel_storageSale_title"><en>Manvel Cooperative</en></text>
+        <text name="manvel_storageSale_chooseCrop"><en>Pick a crop. You choose how much on the next screen.</en></text>
+        <text name="manvel_storageSale_cropLine"><en>%s - %s at %s per 1,000 l</en></text>
+        <text name="manvel_storageSale_nothing"><en>You have nothing in co-op storage that the co-op buys right now.</en></text>
+        <text name="manvel_storageSale_amountPrompt"><en>%s to sell, in liters (you have %s, about %s)</en></text>
+        <text name="manvel_storageSale_confirm"><en>Sell</en></text>
+    </l10n>
+
+    <placeableSpecializations>
+        <specialization name="manvelStorageSale" className="ManvelStorageSale" filename="scripts/ManvelStorageSale.lua"/>
+    </placeableSpecializations>
+
+    <placeableTypes>
+        <!-- Co-op elevator storage: a base silo plus selling straight from storage. -->
+        <type name="manvelElevatorStorage" parent="silo" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="manvelStorageSale"/>
+        </type>
+    </placeableTypes>
+
     <!--storeItems>
         <storeItem xmlFilename="dc401.xml"/>
     </storeItems-->

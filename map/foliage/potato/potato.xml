@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="potato" shownOnMap="true" useForFieldMissions="true">
         <mapColors default="0.2622 0.1248 0.0782 1" colorBlind="0.7991 0.7304 0.3419 1" />
-        <harvest litersPerSqm="2.443" beeYieldBonusPercentage="0.05" groundType="SOWN" />
+        <harvest litersPerSqm="2.875" beeYieldBonusPercentage="0.05" groundType="SOWN" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="true" increasesDensity="true" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="90" needsRolling="false" litersPerSqm="0.3733" isAvailable="true" defaultSowingGroundType="RIDGE_SOWN" />

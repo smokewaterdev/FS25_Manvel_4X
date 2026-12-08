@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="olive" shownOnMap="true" useForFieldMissions="false">
         <mapColors default="0.0908 0.0467 0.0865 1" colorBlind="0.0469 0.0484 0.0597 1" />
-        <harvest litersPerSqm="1.84" cutHeight="0.20">
+        <harvest litersPerSqm="0.861" cutHeight="0.20">
             <transition src="harvestReady" target="harvested" />
             <transition src="harvestReadyWeed" target="harvestedWeed" />
         </harvest>

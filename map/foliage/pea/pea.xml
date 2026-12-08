@@ -2,7 +2,7 @@
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
     <fruitType name="pea" shownOnMap="true" useForFieldMissions="false">
         <mapColors default="0.0252 0.2664 0.1221 1" colorBlind="0.8879 0.8069 0.7913 1" />
-        <harvest litersPerSqm="0.96" chopperUseHaulm="true" />
+        <harvest litersPerSqm="0.418" chopperUseHaulm="true" />
         <growth resetsSpray="true" growthRequiresLime="true" />
         <soil lowDensityRequired="true" increasesDensity="true" consumesLime="true" startSprayLevel="0" />
         <seeding directionSnapAngle="0" needsRolling="false" litersPerSqm="0.025" isAvailable="true" />

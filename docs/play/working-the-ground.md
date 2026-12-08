@@ -39,12 +39,12 @@ Precision Farming names its four soil types by texture. On Manvel they stand for
 
 | Zone | PF calls it | Best yield, perfectly managed | What it is |
 |---|---|---:|---|
-| Prime | Loam | 125% | Well-drained silt loam and levee ground |
-| Normal | Sandy loam | 100% | The baseline: ordinary good cropland |
-| Moderately limited | Silty clay | 90% | Mixed drainage, salinity, flood-prone ground |
-| Wet or flood-prone | Loamy sand | 80% | Wet depressions, old channels, the river bottom |
+| Prime | Loam | 125% (147% of the county) | Well-drained silt loam and levee ground |
+| Normal | Sandy loam | 100% (118%) | The baseline: ordinary good cropland |
+| Moderately limited | Silty clay | 90% (106%) | Mixed drainage, salinity, flood-prone ground |
+| Wet or flood-prone | Loamy sand | 80% (94%) | Wet depressions, old channels, the river bottom |
 
-100% is the Grand Forks County average yield. So when PF says part of a field is loamy sand, read it as "the wet spot." The reasoning behind the table is in [Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/).
+85% on the yield map, typical management, is the Grand Forks County average yield. So when PF says part of a field is loamy sand, read it as "the wet spot." The reasoning behind the table is in [Soil map and land prices]({{ site.baseurl }}/journal/soil-and-land/).
 
 {: .note }
 Saves started before version 0.9.2.0 have the bottom two the other way round: silty clay is the wet spot and loamy sand the moderately limited ground. Precision Farming copies the soil map into a save when the career starts, so only a new career picks up the change. Land prices are the same either way.

@@ -36,7 +36,47 @@
     <collectibles filename="map/config/collectibles.xml"/>
     <helpline filename="$dataS/helpLine.xml"/>
     <gameplayHints filename="$dataS/gameplayHints.xml"/>
-    <missions vehicleFilename="$dataS/missionVehicles.xml"/>
+    <!-- Contract pay rebalanced to this map's economy. GIANTS pays field contracts
+         a flat rate per hectare tuned to base-game yields and prices; Manvel's
+         real-world yields and prices make a crop worth about 13 to 23 percent of its
+         base-game value (litersPerSqm x pricePerLiter, ours over base). Harvest is
+         set per crop to 2500 x that crop's ratio, so a harvest contract stays worth
+         roughly what GIANTS intended next to the crop. Other field work uses the
+         grain and oilseed average, 0.17, times the game default (plow 2800,
+         cultivate 1500, sow 2000, fertilize 1500, herbicide 1500, weed 2000,
+         hoe 1500, stone picking 2200). Mowing, tedding and baling follow grass
+         the same way: grass value is 2.5% of base (yield 27%, hay price
+         9.4%), times the defaults (mow 2500, tedder 1500, bale 2200 per ha);
+         bale wrapping is paid per bale, so it follows the hay price alone
+         (default 300 per bale). -->
+    <missions vehicleFilename="$dataS/missionVehicles.xml">
+        <harvestMission rewardPerHa="415">
+            <fruitType name="WHEAT" value="395"/>
+            <fruitType name="BARLEY" value="450"/>
+            <fruitType name="OAT" value="325"/>
+            <fruitType name="CANOLA" value="380"/>
+            <fruitType name="MAIZE" value="570"/>
+            <fruitType name="SUNFLOWER" value="445"/>
+            <fruitType name="SOYBEAN" value="350"/>
+            <fruitType name="POTATO" value="1580"/>
+            <fruitType name="SUGARBEET" value="755"/>
+        </harvestMission>
+        <plowMission rewardPerHa="470"/>
+        <cultivateMission rewardPerHa="250"/>
+        <sowMission rewardPerHa="330"/>
+        <fertilizeMission rewardPerHa="250"/>
+        <herbicideMission rewardPerHa="250"/>
+        <weedMission rewardPerHa="330"/>
+        <hoeMission rewardPerHa="250"/>
+        <stonePickMission rewardPerHa="370"/>
+        <mowMission rewardPerHa="60"/>
+        <tedderMission rewardPerHa="35"/>
+        <baleMission rewardPerHa="55"/>
+        <baleWrapMission rewardPerBale="28"/>
+        <!-- Irrigation contracts come from the optional FS25_RealisticWeather mod,
+             which reads its rate from here (its default 1500). Ignored without it. -->
+        <irrigationMission rewardPerHa="250"/>
+    </missions>
     <treeTypes maxNumTrees="14000"/>
     <bales filename="$data/maps/maps_bales.xml"/>
     <!-- 7 channels = 127 tippable height types (default 6 = 63). Must match the
