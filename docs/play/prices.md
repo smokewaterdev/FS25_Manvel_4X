@@ -10,7 +10,7 @@ nav_order: 6
 1. TOC
 {:toc}
 
-Manvel runs field crops at real North Dakota numbers: yields, sell prices, and the seed, fertilizer, herbicide, lime and diesel that go into them. It's calibrated for Precision Farming, which is optional but the way this map is meant to be played. Here's what's real, what isn't, and what that does to the pace of the game.
+Manvel runs field crops at real North Dakota numbers: yields, sell prices, and the seed, fertilizer, herbicide, lime and diesel that go into them. It's calibrated for Precision Farming, which is optional but the way this map is meant to be played. Here's what's real, what isn't, and what that does to the pace of the game. Every number side by side with the base game and another popular map is on [Economy]({{ site.baseurl }}/play/economy/).
 
 ## The short version
 

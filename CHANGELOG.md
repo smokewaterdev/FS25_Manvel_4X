@@ -51,6 +51,11 @@ this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
 ### Added
+- **Economy page on the website** (`docs/play/economy.md`, under Playing
+  Manvel): every price, yield, input, contract and land number side by side
+  with the base game and another popular US map, with a gross-per-acre chart.
+  Drawn from `docs/_data/economy.json`, regenerated from the game files after
+  each economy change. Website only; nothing in the mod changes.
 - **Sell grain straight from co-op storage.** A walk-up prompt by the co-op
   office ("Sell from co-op storage", wrench marker on the ground) sells what
   your farm has stored at the elevator without loading it out: pick a crop

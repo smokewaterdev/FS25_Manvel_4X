@@ -672,3 +672,132 @@ body {
     }
   }
 }
+
+// ---------- Economy page ----------
+// Columns grouped by map: base game, another map, Manvel.
+
+$map-base: #9a9184;
+$map-other: $field;
+$map-manvel: $wheat;
+
+.main-content .econ {
+  table {
+    font-size: 0.85rem;
+  }
+
+  th,
+  td {
+    white-space: nowrap;
+    min-width: 0; // the theme gives every cell 7.5rem, too wide for six columns
+    padding: 0.45rem 0.6rem;
+  }
+
+  th[colspan] {
+    text-align: center;
+  }
+
+  th.map-base,
+  th.map-other,
+  th.map-manvel {
+    border-top: 3px solid transparent;
+  }
+
+  th.map-base { border-top-color: $map-base; }
+  th.map-other { border-top-color: $map-other; }
+  th.map-manvel { border-top-color: $map-manvel; }
+
+  td.num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  td.pct {
+    color: #6b6256;
+  }
+
+  td.map-manvel {
+    background-color: rgba($wheat, 0.08);
+  }
+
+  td.item {
+    white-space: normal;
+    min-width: 11rem;
+    max-width: 20rem;
+
+    .unit,
+    .note {
+      display: block;
+      font-size: 0.72rem;
+      line-height: 1.35;
+      color: #6b6256;
+    }
+
+    .note {
+      margin-top: 0.15rem;
+      font-style: italic;
+    }
+  }
+}
+
+.main-content .econ-bars {
+  margin: 1rem 0 2rem;
+  font-size: 0.8rem;
+}
+
+.econ-legend {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.6rem;
+
+  span::before {
+    content: "";
+    display: inline-block;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-right: 0.35rem;
+    border-radius: 2px;
+    vertical-align: -1px;
+    background: currentColor;
+  }
+
+  .map-base { color: $map-base; }
+  .map-other { color: $map-other; }
+  .map-manvel { color: darken($map-manvel, 10%); }
+}
+
+.econ-bar-row {
+  display: grid;
+  grid-template-columns: minmax(7rem, 11rem) 1fr;
+  gap: 0.6rem;
+  align-items: center;
+  margin-bottom: 0.45rem;
+}
+
+.econ-bar-group {
+  display: grid;
+  gap: 2px;
+  padding-right: 4.5rem; // room for the value label past the longest bar
+}
+
+.econ-bar {
+  height: 0.9rem;
+  min-width: 2px;
+  border-radius: 2px;
+  position: relative;
+
+  span {
+    position: absolute;
+    left: calc(100% + 0.35rem);
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.7rem;
+    color: #6b6256;
+    white-space: nowrap;
+    line-height: 1;
+  }
+
+  &.map-base { background: $map-base; }
+  &.map-other { background: $map-other; }
+  &.map-manvel { background: $map-manvel; }
+}
