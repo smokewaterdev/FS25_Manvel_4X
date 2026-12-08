@@ -21,9 +21,14 @@ Grass and hay use North Dakota's hay average (NASS 2025, hay other than
 alfalfa: 1.85 t/ac at $68/t). Grass base yield is set so a typically
 managed field's three cuts (`HAY["cuts"]`) make that tonnage, assuming
 tedding turns windrow into hay liter for liter; the hay price is real on
-Hard. Fresh grass, silage, chaff and straw keep their base-game price ratio
+Hard. Fresh grass, silage, chaff and mixed ration keep their base-game price ratio
 to hay (`FORAGE_LINKED`). Grass converters aren't rescaled, so mowing makes
 less windrow. Meadow keeps its base-game yield and takes the new prices.
+
+Straw (`STRAW`) is priced from auction sales, not from hay: $77.45 a ton,
+wheat straw rounds at the Dakota Hay Auction, Corsica SD, 2025-08-11. The
+price is divided by the average of the base game's monthly factors
+(`mean_factor`), so the year-average sale price is the auction price.
 
 ```
 python tools/cropEconomy/build_crop_economy.py --game "C:/Farming Simulator 2025"

@@ -8,7 +8,10 @@
     edit that script, not the block between its marker comments.
 
     PROPANE is for the Manvel Cooperative propane buy point
-    (assets/manvelCoop/propaneBuyPoint.i3d).
+    (assets/manvelCoop/propaneBuyPoint.i3d). Price: EIA North Dakota
+    residential propane, $1.855/gal (week of 23 November 2026) = $0.490/L.
+    That's heating-season pricing; NDSU notes North Dakota propane runs
+    highest October-January and lowest April-June.
 
     ANHYDROUS (anhydrous ammonia, NH3) is loaded on the road side of the
     co-op propane tanks (assets/manvelCoop/anhydrousBuyPoint.xml); its spray
@@ -33,7 +36,7 @@
     <fillTypes>
         <fillType name="PROPANE" title="$l10n_fillType_propane" showOnPriceTable="true" unitShort="$l10n_unit_literShort">
             <physics massPerLiter="0.90" maxPhysicalSurfaceAngle="0"/>
-            <economy pricePerLiter="1"/>
+            <economy pricePerLiter="0.490"/>
         </fillType>
         <fillType name="ANHYDROUS" title="Anhydrous Ammonia" showOnPriceTable="false" unitShort="$l10n_unit_literShort">
             <physics massPerLiter="0.62" maxPhysicalSurfaceAngle="0"/>
@@ -700,9 +703,14 @@
                       displacement         ="$data/fillPlanes/chaff_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
                       distance             ="$data/fillPlanes/distance/chaffDistance_diffuse.png" />
         </fillType>
+        <fillType name="FORAGE_MIXING" title="$l10n_fillType_forage_mixing" showOnPriceTable="false" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter ="0.30" maxPhysicalSurfaceAngle="40" />
+            <economy pricePerLiter="0.00366" />
+            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_forageMix.png" />
+        </fillType>
         <fillType name="STRAW" title="$l10n_fillType_straw" showOnPriceTable="true" isBulkType="true" isBaleType="true" unitShort="$l10n_unit_literShort">
             <physics massPerLiter="0.06" maxPhysicalSurfaceAngle="50" />
-            <economy pricePerLiter="0.00384">
+            <economy pricePerLiter="0.00449">
                 <factors>
                     <factor period="1"  value="1.00" />
                     <factor period="2"  value="1.07" />
@@ -727,11 +735,6 @@
                       height               ="$data/fillPlanes/straw_height.png"
                       displacement         ="$data/fillPlanes/straw_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
                       distance             ="$data/fillPlanes/distance/strawDistance_diffuse.png" />
-        </fillType>
-        <fillType name="FORAGE_MIXING" title="$l10n_fillType_forage_mixing" showOnPriceTable="false" unitShort="$l10n_unit_literShort">
-            <physics massPerLiter ="0.30" maxPhysicalSurfaceAngle="40" />
-            <economy pricePerLiter="0.00366" />
-            <image   hud          ="$dataS/menu/hud/fillTypes/hud_fill_forageMix.png" />
         </fillType>
         <fillType name="SEEDS" title="$l10n_fillType_seeds" showOnPriceTable="true" isBulkType="true" unitShort="$l10n_unit_literShort">
             <physics massPerLiter="0.35" maxPhysicalSurfaceAngle="15" />

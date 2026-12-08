@@ -126,7 +126,12 @@ ANALOGS = [
 # and gets the new prices.
 HAY = dict(fill="DRYGRASS_WINDROW", tons_ac=1.85, usd_ton=68.0, cuts=3,
            src="NASS 2025 ND state overview, hay excl. alfalfa")
-FORAGE_LINKED = ["GRASS_WINDROW", "GRASS", "SILAGE", "CHAFF", "STRAW", "FORAGE_MIXING"]
+FORAGE_LINKED = ["GRASS_WINDROW", "GRASS", "SILAGE", "CHAFF", "FORAGE_MIXING"]
+# Straw is priced from auction sales, not from hay. USDA AMS Dakota Hay
+# Auction, Corsica SD, 2025-08-11: wheat straw rounds $75-80/t, average
+# $77.45 (barley and oat straw $75). Pipestone MN rounds the same year sold
+# at $35-38 a bale, which fits that price for a bale of about 900 lb.
+STRAW = dict(fill="STRAW", usd_ton=77.45, src="USDA AMS Dakota Hay Auction, Corsica SD, 2025-08-11, wheat straw")
 
 # --- downstream: what animals, greenhouses and factories make -------------
 # FS25's animal and greenhouse output rates aren't real (a cow gives about a
@@ -223,6 +228,16 @@ def set_price(block, price, factors=None):
     return out
 
 
+def mean_factor(block):
+    """Average of a fillType block's 12 monthly price factors (1.0 if it has none).
+    A target sale price is divided by this so the year-average selling price
+    is the target, whatever seasonal curve the base game gives the fill type.
+    Inputs aren't: the factors move selling prices (FillTypeDesc economy
+    history), and the inputs are bought."""
+    f = [float(x) for x in re.findall(r'<factor period="\d+" value="([\d.]+)"', block)]
+    return sum(f) / len(f) if f else 1.0
+
+
 def weighted(values):
     """Acre-weighted mean of {crop: value} over ACRES."""
     return sum(ACRES[k] * values[k] for k in ACRES) / sum(ACRES.values())
@@ -313,6 +328,12 @@ def main():
         p_ = round(vprice * hay_f, 5)
         blocks.append(set_price(blk, f"{p_:.5f}"))
         print(f"  {fill:17}{p_:8.5f} $/L   base {vprice:.3f}")
+    sblk = fill_block(base_fill, STRAW["fill"])
+    smass = float(re.search(r'massPerLiter\s*="([\d.]+)"', sblk).group(1))
+    sbase = float(re.search(r'<economy\s+pricePerLiter="([\d.]+)"', sblk).group(1))
+    straw_p = round(STRAW["usd_ton"] / 907.185 * smass / mean_factor(sblk), 5)
+    blocks.append(set_price(sblk, f"{straw_p:.5f}"))
+    print(f"  {'STRAW':17}{straw_p:8.5f} $/L   base {sbase:.3f}   (${STRAW['usd_ton']:.2f}/t, {STRAW['src']})")
     grass = dict(folder="grass", lps=grass_lps)
 
     # 4. inputs
