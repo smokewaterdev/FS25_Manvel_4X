@@ -41,6 +41,9 @@ The first pass came out at 42% moderately limited, 25% normal, 21% prime and 12%
 
 We borrowed the idea, though not the data, from the Ray County, Missouri map: a soil map should create yield zones *inside* fields, not scatter four soil types at random. Ray County is driven by slope, trees and ditches because that's Missouri. Manvel is driven by water.
 
+{: .important }
+The map's soil map is 2,048 × 2,048, and Precision Farming on its own only takes 1,024. Without the PF Configurator, PF ignores this map and uses a stock one of its own. See [The soil map nobody saw]({{ site.baseurl }}/journal/soil-map-configurator/).
+
 ## Land prices from the same data
 
 The stock farmland config Manvel started with was a straight copy of the base game's: $60,000 a hectare everywhere, every parcel at the same multiplier. That's about $24,000 an acre. Real comparisons:

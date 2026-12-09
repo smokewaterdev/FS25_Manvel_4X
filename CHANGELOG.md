@@ -51,6 +51,12 @@ this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
 ### Added
+- **Three dev journal entries** (`docs/journal/`): "Past the field"
+  (livestock, factories, straw and contracts, moved out of the crop-prices
+  entry), "What map XML can't reach" (the economy script and the onion
+  bug) and "The soil map nobody saw" (Precision Farming without the
+  configurator). The soil entry is linked from "Soil map and land prices".
+  Website only; nothing in the mod changes.
 - **Animal prices and DLC crops scaled to the map economy** (new
   `scripts/ManvelEconomy.lua`, loaded from `modDesc.xml` `extraSourceFiles`,
   reading the generated `map/config/manvelEconomy.xml`). Map XML can't reach
