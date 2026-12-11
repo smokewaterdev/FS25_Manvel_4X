@@ -61,7 +61,7 @@ This is a small grain farm, about 175 cropped acres, and the machinery is sized 
 | Hauling grain | International Transtar II with a Lode-King Distinction triple-hopper | About 51,800 L, roughly six combine tanks. |
 | Getting around | International Series 200 pickup | |
 | Filling bins | AGI Westfield MKX 13-94 swing-hopper auger | Parked at the bin row. The cart's spout or the truck's gates go over the swing hopper, and the auger lifts the grain into whichever bin it's pointed at. |
-| Emptying bins | AGI Westfield UTX 44 conveyor | Loads grain out of the bins and hopper bins into the truck. |
+| Emptying bins | AGI Westfield UTX 44 conveyor | Loads grain out of the bins into the truck. |
 | Yard work | Quicke Q4M loader with a pallet fork, Case IH 1,000 kg weight | The loader fits the Puma, which has the Quicke brackets. A bucket and a dual big-bag lifter are parked beside it. |
 | Snow | Samasz Jump 320 blade | 3.2 m. For the yard and the lane; the loader bucket handles the piles. |
 | Seed on hand | Two big bags of seed | Parked in the yard, full. Hang them on the bag lifter to fill the drill or planter. |
@@ -73,7 +73,7 @@ The farm is made up, but the machines are what a place this size around Manvel w
 - **A small grain cart, not a big one.** Most Valley grain farms run a cart, and an 850-bushel Demco fits a place this size. All three fields are within about 700 m of the yard, so the cart can take grain straight to the bins and save the truck for hauling to the elevator.
 - **The Challenger came from up the road.** Caterpillar sold its Challenger tractor line to AGCO in 2001, and the Cat dealer in Grand Forks kept selling Challengers to Red River Valley farms. The MT600 series dates from right after that sale. Around here the Challenger name mostly means big tracked tractors, so a wheeled one is a less common sight, but not an odd one.
 - **Two seeding tools, because the game splits the crops.** The drill handles small grains, canola and grass seed. Soybeans, corn, sunflowers and beets go in with a planter, and the Maestro won't plant into stubble, so the 980 goes over the ground first. That's roughly how the Valley does it too: most farms around here still work the ground before planting, to dry and warm the heavy clay.
-- **Bins, an auger and a conveyor, no pit.** Five flat-bottom bins and two hopper bins is a typical setup for a farm this size, and they're filled the way most of them are: a swing-hopper auger, fed by the cart or the truck. Use the normal unload, not "unload here", or the grain goes on the ground. A drive-over pit and a leg come later, if the farm grows into them.
+- **Bins, an auger and a conveyor, no pit.** Five flat-bottom bins and two smaller smoothwall bins is a typical setup for a farm this size, and they're filled the way most of them are: a swing-hopper auger, fed by the cart or the truck. Use the normal unload, not "unload here", or the grain goes on the ground. A drive-over pit and a leg come later, if the farm grows into them.
 - **A spreader, because the ground needs lime.** With Precision Farming, the first job on new ground is a soil sample and a pass of lime, so the farm starts with a spreader instead of renting one.
 - **A baler for the straw.** The first crop is wheat, and its straw is worth baling. There's no mower yet; hay is a step up.
 - **Everything is a step up away.** A bigger cart, a corn head, a bigger sprayer, more land, then bigger iron. The starting fleet is where you begin, not where you end up.

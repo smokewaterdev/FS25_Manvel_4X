@@ -95,6 +95,15 @@ this section's contents under a new version heading (and bump
   0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
 
 ### Changed
+- **Smoothwall bins replace the two hopper bins by the barn** (`map/map.i3d`,
+  `map/config/placeables.xml`). Same spots, same spacing; the base-game AGI
+  smoothwall bin is smaller (5.2 m across against the hopper bin's 6 m pad,
+  76,000 L against 125,000) and holds the same grains, seed, fertilizer and
+  feed. New preplaced names and uniqueIds (`preplaced_smoothwallBin1`-`2`).
+  Starting farm page updated. **Save note:** the old hopper bins' uniqueIds
+  are gone from the map, so existing saves drop them (both were empty in the
+  test saves); whether the new bins appear in an existing save still needs a
+  check in game. New careers get them.
 - **Docs: Precision Farming needs the PF Configurator on Manvel.** Tested in
   a new career with Precision Farming alone: PF rejects the map's 2048 soil
   map ("Found soil map with wrong size... needs to be 1024"), falls back to
