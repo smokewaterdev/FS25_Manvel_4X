@@ -40,12 +40,13 @@ All four are invented businesses. The realism is in the choices around them, lik
 - **Feed, not livestock.** TMR and pig food load from the middle spout, because a co-op's feed side is believable. Buying and selling animals isn't: in the Valley that happens at sale barns and on contract, not at the elevator. An animal dealer, if one comes, gets its own lot.
 - **Anhydrous got its own tank.** It started as a second trigger on the propane tanks; now it's a separate bulk tank beside propane, relabelled for NH3, in its own bollarded bay.
 - **Two scales for a one-way yard.** Every truck weighs twice, loaded and empty. Trucks loop through the yard in one direction, so there's a scale on the way in and another on the way out.
+- **A tank yard you'd pass an inspection with.** The herbicide and liquid fertilizer tanks, plus a third tank for looks, stand inside a low concrete containment wall, with a curbed load pad in front where the sprayer or tender parks, draining to a sump. That's how real retailers keep a spill out of the ditch: tanks in a diked area, loading on a pad that drains to a sump. The co-op still sells only the two products; the third tank is scenery.
 
 ## Still on the list
 
 Ideas, not promises:
 
 - Barge terminal: a truck scale and probe, a proper one-way truck lane, waterfront detail.
-- Co-op: chemical containment around the liquid tanks, a tender-loading apron, a small office.
+- Co-op: a small office.
 - Farmers Market: a packing shed with a loading dock, vendor stalls, a seasonal overflow lot.
 - Dealer: display rows, a delivery apron, a wash bay, a small test plot.

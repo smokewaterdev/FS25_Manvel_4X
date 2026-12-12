@@ -86,6 +86,7 @@ Also:
 
 ## Coordinates
 
+- Field numbers are farmland numbers. The number on the in-game map, and the `fieldId` in `fields.xml`, is the farmland the field sits on, not the number in the field's node name in `map.i3d`. On Manvel the node `field21` is field 14 and `field46` is field 32. Look the farmland up before editing a field's start state, or you set the wrong field.
 - In-game position readouts run 0–4096; i3d world coordinates run −2048 to +2048. Subtract 2048 from X and Z to convert.
 - North is −Z. Row 0 of the heightmap image is z = −2048.
 

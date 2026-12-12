@@ -51,6 +51,12 @@ this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
 ### Added
+- **Dev journal: "Which field is field 21?"** (`docs/journal/field-numbers.md`):
+  field node names against farmland numbers, the one-pass field-edge
+  script, and the land-price misalignment. Also on the website: the tools
+  page lists `geScripts` and the corrected pricing source, the gotchas page
+  says field numbers are farmland numbers, and the public-sites entry has
+  the co-op tank yard. Website only.
 - **GE script to fix a field's edge in one pass**
   (`tools/geScripts/Manvel_FixFieldEdgeBySpline.lua`): per field, clears
   field soil that leaks past the edge spline, fills the field's own soil
