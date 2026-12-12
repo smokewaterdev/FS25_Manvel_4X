@@ -2236,7 +2236,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="431" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="-1167.79 45.6127 1720.13" rotation="129.567 -5.56775 180" visibility="false" nodeId="432" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="949.109 42.6926 449.987" rotation="125.668 36.6021 180" visibility="false" nodeId="432" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="434" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="49" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -40462,6 +40462,13 @@
           <TransformGroup name="aiSplines" nodeId="145889"/>
         </TransformGroup>
         <ReferenceNode name="streetLamp02" translation="-54.1937 -0.0527534 22.3426" rotation="-1.3642e-05 2.1023 4.31149e-07" referenceId="793" nodeId="145890"/>
+        <TransformGroup name="preplaced_floodLight1" lockedgroup="true" translation="-18.1992 -0.00259399 -29.1227" rotation="180 180 180" nodeId="169189">
+          <TransformGroup name="placeable" nodeId="169190">
+            <ReferenceNode name="floodLight1" referenceId="787" nodeId="169191"/>
+          </TransformGroup>
+          <TransformGroup name="props" nodeId="169207"/>
+          <TransformGroup name="aiSplines" nodeId="169208"/>
+        </TransformGroup>
       </TransformGroup>
       <TransformGroup name="mainFarm" translation="-91.9828 32.5727 400.242" nodeId="145907">
         <TransformGroup name="preplaced_farmHouse04" lockedgroup="true" translation="4.78101 0.688 -73.4269" nodeId="145908">
@@ -40661,7 +40668,7 @@
           <Shape name="barbedWire" shapeId="166" clipDistance="65" nodeId="148347" castsShadows="true" receiveShadows="true" materialIds="15"/>
           <Shape name="col" shapeId="167" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="148348" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="38"/>
         </TransformGroup>
-        <TransformGroup name="oneDirectionRight" lockedgroup="true" translation="589.878 7.25542 538.4" rotation="180 88.2333 180" nodeId="148349">
+        <TransformGroup name="oneDirectionRight" lockedgroup="true" translation="589.456 7.25542 537.338" rotation="-180 79.6298 -180" nodeId="148349">
           <TransformGroup name="joint" joint="true" breakableJoint="true" jointBreakForce="25" jointBreakTorque="25" rotMinX="0" rotMaxX="0" transMinX="0" transMaxX="0" rotMinY="0" rotMaxY="0" transMinY="0" transMaxY="0" rotMinZ="0" rotMaxZ="0" transMinZ="0" transMaxZ="0" clipDistance="88" nodeId="148350">
             <Shape name="colMain" translation="0.000106812 1.90735e-06 0" rotation="0.000550699 5.33608e-06 -2.32264e-09" shapeId="8" dynamic="true" collisionFilterMask="0xfffffbff" nodeId="148351" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="38">
               <Shape name="rectangularSign" shapeId="16" clipDistance="120" nodeId="148352" castsShadows="true" receiveShadows="true" materialIds="50"/>
@@ -41857,6 +41864,13 @@
           <TransformGroup name="aiSplines" nodeId="149302"/>
         </TransformGroup>
         <ReferenceNode name="lifeBuoyActive" translation="417.73 0.724066 645.81" rotation="-89.5091 32.7255 0.0314161" referenceId="901" nodeId="149312"/>
+        <TransformGroup name="preplaced_weighingStationSmall" lockedgroup="true" translation="586.961 6.84262 561.195" rotation="-3.78986e-12 -50.9602 2.73044e-05" nodeId="169080">
+          <TransformGroup name="placeable" nodeId="169081">
+            <ReferenceNode name="weighingStationSmall" referenceId="797" nodeId="169082"/>
+          </TransformGroup>
+          <TransformGroup name="props" nodeId="169145"/>
+          <TransformGroup name="aiSplines" nodeId="169146"/>
+        </TransformGroup>
       </TransformGroup>
       <TransformGroup name="roadSystem" translation="1583.12 30.0141 -224.05" nodeId="149316">
         <TransformGroup name="bridgeRoad14x40m" lockedgroup="true" translation="322.484 1.88438 -1322.68" clipDistance="200" nodeId="149317">
@@ -43898,6 +43912,13 @@
       <Attribute name="uniqueId" type="string" value="preplaced_floodLight1_b151b5c80ee84caaa441c09d11346349"/>
       <Attribute name="xmlFilename" type="string" value="$data/placeables/brandless/floodLights/level01/floodLight01.xml"/>
     </UserAttribute>
+    <UserAttribute nodeId="169189">
+      <Attribute name="aiSplines" type="string" value="2"/>
+      <Attribute name="boughtWithFarmlandOverwrite" type="boolean" value="false"/>
+      <Attribute name="onCreate" type="scriptCallback" value="Placeable.onCreate"/>
+      <Attribute name="uniqueId" type="string" value="preplaced_floodLight1_d6034bc6f0c244a3a802f0c2d0b2e33f"/>
+      <Attribute name="xmlFilename" type="string" value="$data/placeables/brandless/floodLights/level01/floodLight01.xml"/>
+    </UserAttribute>
     <UserAttribute nodeId="145908">
       <Attribute name="aiSplines" type="string" value="2"/>
       <Attribute name="boughtWithFarmlandOverwrite" type="boolean" value="false"/>
@@ -44082,6 +44103,13 @@
       <Attribute name="onCreate" type="scriptCallback" value="Placeable.onCreate"/>
       <Attribute name="uniqueId" type="string" value="preplaced_floodLight1_00e35e09d3f74062a557f977f43a8030"/>
       <Attribute name="xmlFilename" type="string" value="$data/placeables/brandless/floodLights/level01/floodLight01.xml"/>
+    </UserAttribute>
+    <UserAttribute nodeId="169080">
+      <Attribute name="aiSplines" type="string" value="2"/>
+      <Attribute name="boughtWithFarmlandOverwrite" type="boolean" value="false"/>
+      <Attribute name="onCreate" type="scriptCallback" value="Placeable.onCreate"/>
+      <Attribute name="uniqueId" type="string" value="preplaced_weighingStationSmall_42770bf27f3346e293b10eba40466a7f"/>
+      <Attribute name="xmlFilename" type="string" value="$data/placeables/brandless/weighingStations/weighingStationSmall/weighingStationSmall.xml"/>
     </UserAttribute>
     <UserAttribute nodeId="149443">
       <Attribute name="isElectricityMainGroup" type="boolean" value="true"/>

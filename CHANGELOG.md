@@ -51,6 +51,10 @@ this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
 ### Added
+- **A second truck scale at the barge and another floodlight at the
+  dealership** (`map/map.i3d`, `map/config/placeables.xml`), each a working
+  preplaced placeable with its own `uniqueId`. **New careers only:** an
+  existing save deletes preplaced placeables it doesn't already know.
 - **Dev journal: "Which field is field 21?"** (`docs/journal/field-numbers.md`):
   field node names against farmland numbers, the one-pass field-edge
   script, and the land-price misalignment. Also on the website: the tools

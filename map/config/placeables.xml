@@ -25,6 +25,7 @@
     <placeable isPreplaced="true" uniqueId="preplaced_limeStation_0447dc7b7511f55272aed7883c0c73502"/>
     <placeable isPreplaced="true" uniqueId="preplaced_grainBargeTerminal02Triggers_15d79aa4f1d8f319650a9629a36cc443f"/>
     <placeable isPreplaced="true" uniqueId="preplaced_weighingStationSmall_0ef0c848e84d0f69447fb649a9726b579"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_weighingStationSmall_42770bf27f3346e293b10eba40466a7f"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_1be7cf98b14002e15de6b57efa4834704"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_59e4801f2cb04dfc8f618c6f1eeaa1a2"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_a91c73bd304f4ed98f9a0c5e1d77b6c3"/>
@@ -55,6 +56,7 @@
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_e4ade004f4f74152a9d571191a8e876a"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_d6ff5f05530a48d09e0202b6b62f6532" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_08b2112fc7c24570a564f42199485aef" farmId="0"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_d6034bc6f0c244a3a802f0c2d0b2e33f" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_f3b4eb01180e4250b88da1c4f3d622af" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_ae1d4ab5add142c79df9d2189ffd6e57" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_b151b5c80ee84caaa441c09d11346349" farmId="0"/>
