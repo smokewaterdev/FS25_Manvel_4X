@@ -152,13 +152,13 @@
             <spray type="NONE" level="0" />
         </field>
         <field fieldId="31" weedState="0">
-            <fruit type="MAIZE" growthState="HARVESTREADYGREEN" />
-            <ground type="SOWN" angle="0" />
+            <fruit type="WHEAT" growthState="HARVESTREADY" />
+            <ground type="HARVEST_READY" angle="0" />
             <spray type="NONE" level="0" />
         </field>
         <field fieldId="32" weedState="0">
-            <fruit type="WHEAT" growthState="HARVESTREADY" />
-            <ground type="HARVEST_READY" angle="0" />
+            <fruit type="MAIZE" growthState="HARVESTREADYGREEN" />
+            <ground type="SOWN" angle="0" />
             <spray type="NONE" level="0" />
         </field>
         <field fieldId="33" weedState="0">
@@ -167,7 +167,7 @@
             <spray type="NONE" level="0" />
         </field>
         <field fieldId="34" weedState="0">
-            <fruit type="SOYBEAN" growthState="GREENMIDDLE2" />
+            <fruit type="MAIZE" growthState="HARVESTREADYGREEN" />
             <ground type="SOWN" angle="0" />
             <spray type="NONE" level="0" />
         </field>

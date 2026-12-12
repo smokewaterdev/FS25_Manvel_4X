@@ -103,6 +103,15 @@ this section's contents under a new version heading (and bump
   0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
 
 ### Changed
+- **Starting farm reworked: fields 21, 32 and 34.** Field 25, across the
+  river, is no longer part of the starting farm; field 34 takes its place.
+  Field 32 is corn instead of wheat and field 34 corn instead of soybeans,
+  both at the same stage as the map's other corn; field 21 stays soybeans.
+  The starting fleet gets a corn head (Capello Diamant 8, 8-row, 6 m,
+  parked in the yard). Field 31, beside the farm, is wheat instead of corn.
+  `farmlands.xml`, `fields.xml` and the crop tool's `field_states` changed;
+  the starting-farm, working-the-ground and home pages say so. **New
+  careers only;** existing saves keep their land, crops and fleet.
 - **Field edges repainted on every field** with the new field-edge script:
   each field's soil now matches its start state in `fields.xml` right up to
   the edge (in GE most fields showed another field's state, and field 5,

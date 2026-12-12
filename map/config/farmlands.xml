@@ -22,13 +22,13 @@
     <farmland id="21" priceScale="0.873" npcName="FORESTER" defaultFarmProperty="true" />
     <farmland id="22" priceScale="1.057" npcName="FORESTER" />
     <farmland id="23" priceScale="1.034" npcName="FORESTER" />
-    <farmland id="25" priceScale="1.123" npcName="FORESTER" defaultFarmProperty="true" />
+    <farmland id="25" priceScale="1.123" npcName="FORESTER" />
     <farmland id="28" priceScale="0.958" npcName="FORESTER" />
     <farmland id="30" priceScale="0.999" npcName="FORESTER" />
     <farmland id="31" priceScale="0.697" npcName="FORESTER" />
     <farmland id="32" priceScale="0.91" npcName="FORESTER" defaultFarmProperty="true" />
     <farmland id="33" priceScale="1.032" npcName="FORESTER" />
-    <farmland id="34" priceScale="1.171" npcName="FORESTER" />
+    <farmland id="34" priceScale="1.171" npcName="FORESTER" defaultFarmProperty="true" />
     <farmland id="35" priceScale="1.056" npcName="FORESTER" />
     <farmland id="36" priceScale="1" npcName="FORESTER" />
     <farmland id="37" priceScale="1" npcName="FORESTER" />
