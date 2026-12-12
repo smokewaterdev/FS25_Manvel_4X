@@ -29,7 +29,7 @@ Built from real data for this exact area.
 | **Hay and straw** | Hay at North Dakota's average yield and price (USDA, 2025). Straw at what wheat straw rounds brought at the Dakota Hay Auction in August 2025, $77 a ton. | [Prices and yields]({{ site.baseurl }}/play/prices/#whats-still-not-real) |
 | **Trees** | Species that grow here: American elm, boxelder, bur oak, cottonwood, green ash, basswood | [Around the map]({{ site.baseurl }}/play/map/#where-this-is) |
 | **Homesteads** | Several farmyards sit exactly where real homesteads stand | [Around the map]({{ site.baseurl }}/play/map/#homesteads) |
-| **Traffic** | About ten vehicles on the gravel at once, at the speeds people actually drive it | [Around the map]({{ site.baseurl }}/play/map/#traffic) |
+| **Traffic** | At most four vehicles on the gravel at once, at the speeds people actually drive it. Tuned down after feedback from a local | [Around the map]({{ site.baseurl }}/play/map/#traffic) |
 
 ## Real, translated into the game
 

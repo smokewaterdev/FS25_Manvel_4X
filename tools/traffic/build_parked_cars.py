@@ -40,7 +40,14 @@ FRONT_LEFT = (737.0, 2408.0)
 FRONT_RIGHT = (710.0, 2408.0)
 BACK_RIGHT = (710.0, 2415.0)
 
-NUM_CARS = 7
+NUM_CARS = 7       # stalls laid out across the lot
+# Stalls that get a parkedCar node. FS25's traffic system puts a car on every
+# parkedCar node, every time: the schema has no occupancy setting and mapUS's
+# 208 parked spots carry no attributes, so the only way to show a lot that
+# isn't full is fewer nodes. Three of seven, two together and one apart,
+# reads as a market lot on an ordinary day. (Randomizing it would mean
+# hooking the traffic system's undocumented internals.)
+OCCUPIED = (0, 1, 4)
 SPACING_M = 3.5     # centre-to-centre across the row
 CAR_YAW_DEG = 0.0   # a row along X parks cars facing +/-Z; add 180 to flip
                     # them nose-out (matches how the base game's own mapUS
@@ -110,6 +117,8 @@ def main():
     nodes = []
     node_id = 2
     for i in range(NUM_CARS):
+        if i not in OCCUPIED:
+            continue
         t = i / (NUM_CARS - 1) if NUM_CARS > 1 else 0.5
         x = x0 + (x1 - x0) * t
         y = sample_height(x, z_center)
@@ -122,7 +131,7 @@ def main():
         print(f"  car {i + 1}: ({x:.2f}, {y:.2f}, {z_center:.2f})")
 
     spacing = SPACING_M
-    print(f"\n{NUM_CARS} cars, {spacing:.2f}m apart, centred at z={z_center:.2f}")
+    print(f"\n{len(OCCUPIED)} of {NUM_CARS} stalls filled, {spacing:.2f}m apart, centred at z={z_center:.2f}")
 
     i3d = f'''<?xml version="1.0" encoding="iso-8859-1"?>
 <i3D name="manvel_parked_cars" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">

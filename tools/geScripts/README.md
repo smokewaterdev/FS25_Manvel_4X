@@ -17,8 +17,8 @@ Both take every selected spline at once; select all the roads you want and
 run once, so junctions are handled in one pass. Use the road centerline
 splines (hidden, under `roadSystem` in the scenegraph: `primaryRoadNN`,
 `secondaryRoadNN`) with offset 0. Traffic lane splines work too with
-"Offset from spline" at -1.5: both lanes are right-hand lanes 1.5 m off the
-centreline (`tools/traffic`, `LANE_OFFSET_M`), so -1.5 puts either one back
+"Offset from spline" at -2.25: both lanes are right-hand lanes 2.25 m off the
+centreline (`tools/traffic`, `LANE_OFFSET_M`), so -2.25 puts either one back
 on the centre.
 
 Neither has an undo. Commit first; to discard a run, close GE without

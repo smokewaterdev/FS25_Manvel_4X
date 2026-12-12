@@ -95,6 +95,28 @@ this section's contents under a new version heading (and bump
   0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
 
 ### Changed
+- **Less traffic, and a parking lot that isn't full** (`map/config/trafficSystem.xml`,
+  `map/map.i3d`, `tools/traffic/build_parked_cars.py`). `maxNumVehicles`
+  10 -> 4, after a local said 10 still felt like too much for these roads.
+  The Farmers Market lot had a parked car on all seven of its spots every
+  load: FS25 fills every `parkedCar` node and has no occupancy setting, so
+  four nodes are removed and three remain (stalls 1, 2 and 5). The
+  generator gained `OCCUPIED` to match. Map page, How real is it and the
+  traffic journal updated. **Save note:** traffic lives in the map, so saves
+  stay compatible.
+- **Traffic lanes centred and 1.5 m wider apart** (`tools/traffic/build_traffic_network.py`,
+  imported into `map/map.i3d`). Lanes sat 1.5 m either side of the road
+  centreline, sized for a 6 m road; the painted roads measure about 9 m
+  (secondary 8 m), so they're now 2.25 m either side, 4.5 m apart. The
+  traffic group also carried a -0.5 m X/Z nudge from Giants Editor that
+  lined it up with the off-centre fine-gravel strip and left every lane
+  about 0.7 m off the road splines; the regenerated group sits at zero.
+  Same 133 curves, same names, network still closed (0 dead ends).
+  Right turns branch 6.75 m back instead of 4.5. Two bend corners (the
+  primaryRoad05/01 and 06/07 junctions) get slightly tighter inside turns,
+  about 1.8 m radius against 2.4. GE script comments and the traffic
+  journal entry updated to the new offset. **Save note:** traffic splines
+  live in the map, so saves stay compatible.
 - **Smoothwall bins replace the two hopper bins by the barn** (`map/map.i3d`,
   `map/config/placeables.xml`). Same spots, same spacing; the base-game AGI
   smoothwall bin is smaller (5.2 m across against the hopper bin's 6 m pad,

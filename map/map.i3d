@@ -2178,7 +2178,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="423" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="-42.6141 44.9538 411.496" rotation="130.733 31.7851 -180" visibility="false" nodeId="424" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="-1281.36 56.393 336.83" rotation="140.359 70.7449 180" visibility="false" nodeId="424" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="426" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="48" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -42493,192 +42493,188 @@
       </TransformGroup>
       <TransformGroup name="objects" nodeId="149841"/>
     </TransformGroup>
-    <TransformGroup name="trafficSystem" translation="-0.5 -0.1 -0.5" nodeId="149842">
-      <Shape name="primaryRoad01_seg0_laneA" shapeId="192" nodeId="149843" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad01_seg0_laneA_exit" shapeId="193" nodeId="149844" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad01_seg0_laneB" shapeId="194" nodeId="149845" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad01_seg0_laneB_appr" shapeId="195" nodeId="149846" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad01_seg1_laneA" shapeId="196" nodeId="149847" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad01_seg1_laneA_appr" shapeId="197" nodeId="149848" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad01_seg1_laneB" shapeId="198" nodeId="149849" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad01_seg1_laneB_exit" shapeId="199" nodeId="149850" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad01_seg2_laneA" shapeId="200" nodeId="149851" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad01_seg2_laneB" shapeId="201" nodeId="149852" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad02_seg0_laneA" shapeId="202" nodeId="149853" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad02_seg0_laneA_exit" shapeId="203" nodeId="149854" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad02_seg0_laneB" shapeId="204" nodeId="149855" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad02_seg0_laneB_appr" shapeId="205" nodeId="149856" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad02_seg1_laneA" shapeId="206" nodeId="149857" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad02_seg1_laneA_appr" shapeId="207" nodeId="149858" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad02_seg1_laneB" shapeId="208" nodeId="149859" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad02_seg1_laneB_exit" shapeId="209" nodeId="149860" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad02_seg2_laneA" shapeId="210" nodeId="149861" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad02_seg2_laneB" shapeId="211" nodeId="149862" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg0_laneA" shapeId="212" nodeId="149863" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg0_laneA_exit" shapeId="213" nodeId="149864" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg0_laneB" shapeId="214" nodeId="149865" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg0_laneB_appr" shapeId="215" nodeId="149866" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg1_laneA" shapeId="216" nodeId="149867" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg1_laneA_appr" shapeId="217" nodeId="149868" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg1_laneA_exit" shapeId="218" nodeId="149869" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg1_laneB" shapeId="219" nodeId="149870" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg1_laneB_appr" shapeId="220" nodeId="149871" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg1_laneB_exit" shapeId="221" nodeId="149872" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg2_laneA" shapeId="222" nodeId="149873" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg2_laneA_appr" shapeId="223" nodeId="149874" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg2_laneB" shapeId="224" nodeId="149875" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg2_laneB_exit" shapeId="225" nodeId="149876" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg3_laneA" shapeId="226" nodeId="149877" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad03_seg3_laneB" shapeId="227" nodeId="149878" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad04_seg0_laneA" shapeId="228" nodeId="149879" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad04_seg0_laneA_appr" shapeId="229" nodeId="149880" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad04_seg0_laneB" shapeId="230" nodeId="149881" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad04_seg0_laneB_exit" shapeId="231" nodeId="149882" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad05_seg0_laneA" shapeId="232" nodeId="149883" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad05_seg0_laneA_appr" shapeId="233" nodeId="149884" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad05_seg0_laneB" shapeId="234" nodeId="149885" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad05_seg0_laneB_exit" shapeId="235" nodeId="149886" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad06_seg0_laneA" shapeId="236" nodeId="149887" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad06_seg0_laneB" shapeId="237" nodeId="149888" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad07_seg0_laneA" shapeId="238" nodeId="149889" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad07_seg0_laneA_exit" shapeId="239" nodeId="149890" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad07_seg0_laneB" shapeId="240" nodeId="149891" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad07_seg0_laneB_appr" shapeId="241" nodeId="149892" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad07_seg1_laneA" shapeId="242" nodeId="149893" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad07_seg1_laneA_appr" shapeId="243" nodeId="149894" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad07_seg1_laneB" shapeId="244" nodeId="149895" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad07_seg1_laneB_exit" shapeId="245" nodeId="149896" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad08_seg0_laneA" shapeId="246" nodeId="149897" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad08_seg0_laneB" shapeId="247" nodeId="149898" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad08_seg1_laneA" shapeId="248" nodeId="149899" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad08_seg1_laneB" shapeId="249" nodeId="149900" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad09_seg0_laneA" shapeId="250" nodeId="149901" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad09_seg0_laneA_exit" shapeId="251" nodeId="149902" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad09_seg0_laneB" shapeId="252" nodeId="149903" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad09_seg0_laneB_appr" shapeId="253" nodeId="149904" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad10_seg0_laneA" shapeId="254" nodeId="149905" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad10_seg0_laneA_exit" shapeId="255" nodeId="149906" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad10_seg0_laneB" shapeId="256" nodeId="149907" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad10_seg0_laneB_appr" shapeId="257" nodeId="149908" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad10_seg1_laneA" shapeId="258" nodeId="149909" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad10_seg1_laneA_appr" shapeId="259" nodeId="149910" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad10_seg1_laneB" shapeId="260" nodeId="149911" castsShadows="false" receiveShadows="false"/>
-      <Shape name="primaryRoad10_seg1_laneB_exit" shapeId="261" nodeId="149912" castsShadows="false" receiveShadows="false"/>
-      <Shape name="secondaryRoad01_seg0_laneA" shapeId="262" nodeId="149913" castsShadows="false" receiveShadows="false"/>
-      <Shape name="secondaryRoad01_seg0_laneA_appr" shapeId="263" nodeId="149914" castsShadows="false" receiveShadows="false"/>
-      <Shape name="secondaryRoad01_seg0_laneB" shapeId="264" nodeId="149915" castsShadows="false" receiveShadows="false"/>
-      <Shape name="secondaryRoad01_seg0_laneB_exit" shapeId="265" nodeId="149916" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_primaryRoad01_start_uturn" shapeId="266" nodeId="149917" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_primaryRoad02_start_uturn" shapeId="267" nodeId="149918" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_primaryRoad03_end_uturn" shapeId="268" nodeId="149919" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_primaryRoad03_start_uturn" shapeId="269" nodeId="149920" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_primaryRoad04_end_uturn" shapeId="270" nodeId="149921" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_primaryRoad07_end_uturn" shapeId="271" nodeId="149922" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_primaryRoad08_end_uturn" shapeId="272" nodeId="149923" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_primaryRoad08_start_uturn" shapeId="273" nodeId="149924" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_primaryRoad09_start_uturn" shapeId="274" nodeId="149925" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_primaryRoad10_end_uturn" shapeId="275" nodeId="149926" castsShadows="false" receiveShadows="false"/>
-      <Shape name="edge_secondaryRoad01_end_uturn" shapeId="276" nodeId="149927" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j0_primaryRoad010laneB_to_primaryRoad031laneA" shapeId="277" nodeId="149928" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j0_primaryRoad010laneB_to_primaryRoad032laneB" shapeId="278" nodeId="149929" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j0_primaryRoad011laneA_to_primaryRoad031laneA" shapeId="279" nodeId="149930" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j0_primaryRoad011laneA_to_primaryRoad032laneB" shapeId="280" nodeId="149931" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j0_primaryRoad031laneB_to_primaryRoad010laneA" shapeId="281" nodeId="149932" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j0_primaryRoad031laneB_to_primaryRoad011laneB" shapeId="282" nodeId="149933" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j0_primaryRoad032laneA_to_primaryRoad010laneA" shapeId="283" nodeId="149934" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j0_primaryRoad032laneA_to_primaryRoad011laneB" shapeId="284" nodeId="149935" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j1_primaryRoad020laneB_to_primaryRoad030laneA" shapeId="285" nodeId="149936" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j1_primaryRoad020laneB_to_primaryRoad031laneB" shapeId="286" nodeId="149937" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j1_primaryRoad021laneA_to_primaryRoad030laneA" shapeId="287" nodeId="149938" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j1_primaryRoad021laneA_to_primaryRoad031laneB" shapeId="288" nodeId="149939" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j1_primaryRoad030laneB_to_primaryRoad020laneA" shapeId="289" nodeId="149940" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j1_primaryRoad030laneB_to_primaryRoad021laneB" shapeId="290" nodeId="149941" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j1_primaryRoad031laneA_to_primaryRoad020laneA" shapeId="291" nodeId="149942" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j1_primaryRoad031laneA_to_primaryRoad021laneB" shapeId="292" nodeId="149943" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j2_primaryRoad070laneB_to_primaryRoad100laneA" shapeId="293" nodeId="149944" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j2_primaryRoad070laneB_to_primaryRoad101laneB" shapeId="294" nodeId="149945" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j2_primaryRoad071laneA_to_primaryRoad100laneA" shapeId="295" nodeId="149946" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j2_primaryRoad071laneA_to_primaryRoad101laneB" shapeId="296" nodeId="149947" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j2_primaryRoad100laneB_to_primaryRoad070laneA" shapeId="297" nodeId="149948" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j2_primaryRoad100laneB_to_primaryRoad071laneB" shapeId="298" nodeId="149949" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j2_primaryRoad101laneA_to_primaryRoad070laneA" shapeId="299" nodeId="149950" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j2_primaryRoad101laneA_to_primaryRoad071laneB" shapeId="300" nodeId="149951" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j3_primaryRoad080laneB_to_primaryRoad090laneA" shapeId="301" nodeId="149952" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j3_primaryRoad081laneA_to_primaryRoad090laneA" shapeId="302" nodeId="149953" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j3_primaryRoad090laneB_to_primaryRoad080laneA" shapeId="303" nodeId="149954" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j3_primaryRoad090laneB_to_primaryRoad081laneB" shapeId="304" nodeId="149955" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j4_primaryRoad012laneB_to_primaryRoad022laneA" shapeId="305" nodeId="149956" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j4_primaryRoad022laneB_to_primaryRoad012laneA" shapeId="306" nodeId="149957" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j5_primaryRoad032laneB_to_primaryRoad040laneB" shapeId="307" nodeId="149958" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j5_primaryRoad033laneA_to_primaryRoad040laneB" shapeId="308" nodeId="149959" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j5_primaryRoad040laneA_to_primaryRoad032laneA" shapeId="309" nodeId="149960" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j5_primaryRoad040laneA_to_primaryRoad033laneB" shapeId="310" nodeId="149961" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j6_primaryRoad011laneB_to_primaryRoad050laneB" shapeId="311" nodeId="149962" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j6_primaryRoad012laneA_to_primaryRoad050laneB" shapeId="312" nodeId="149963" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j6_primaryRoad050laneA_to_primaryRoad011laneA" shapeId="313" nodeId="149964" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j6_primaryRoad050laneA_to_primaryRoad012laneB" shapeId="314" nodeId="149965" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j7_primaryRoad060laneB_to_primaryRoad070laneB" shapeId="315" nodeId="149966" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j7_primaryRoad070laneA_to_primaryRoad060laneA" shapeId="316" nodeId="149967" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j8_primaryRoad021laneB_to_secondaryRoad010laneB" shapeId="317" nodeId="149968" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j8_primaryRoad022laneA_to_secondaryRoad010laneB" shapeId="318" nodeId="149969" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j8_secondaryRoad010laneA_to_primaryRoad021laneA" shapeId="319" nodeId="149970" castsShadows="false" receiveShadows="false"/>
-      <Shape name="j8_secondaryRoad010laneA_to_primaryRoad022laneB" shapeId="320" nodeId="149971" castsShadows="false" receiveShadows="false"/>
-      <Shape name="br0_primaryRoad050laneB_to_primaryRoad060laneB" shapeId="321" nodeId="149972" castsShadows="false" receiveShadows="false"/>
-      <Shape name="br0_primaryRoad060laneA_to_primaryRoad050laneA" shapeId="322" nodeId="149973" castsShadows="false" receiveShadows="false"/>
-      <Shape name="br1_primaryRoad090laneB_to_primaryRoad100laneB" shapeId="323" nodeId="149974" castsShadows="false" receiveShadows="false"/>
-      <Shape name="br1_primaryRoad100laneA_to_primaryRoad090laneA" shapeId="324" nodeId="149975" castsShadows="false" receiveShadows="false"/>
-      <TransformGroup name="parkedCars" nodeId="149976">
+    <TransformGroup name="fieldEdgeSplines" visibility="false" nodeId="149984">
+      <Shape name="field1Edge" translation="-148.505 0 -1493.65" shapeId="192" nodeId="149985" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field2Edge" translation="95.8566 0 1549.04" shapeId="193" nodeId="149986" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field3Edge" translation="271.958 0 1554.76" shapeId="194" nodeId="149987" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field5Edge" translation="614.173 0 1743.46" shapeId="195" nodeId="149988" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field6Edge" translation="611.549 0 1045.67" shapeId="196" nodeId="149989" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field7Edge" translation="1195.52 0 1859.56" shapeId="197" nodeId="149990" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field8Edge" translation="1851.48 0 1954.5" shapeId="198" nodeId="149991" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field10Edge" translation="1506.96 0 1471.06" shapeId="199" nodeId="149992" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field11Edge" translation="1584.95 0 753.349" shapeId="200" nodeId="149993" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field12Edge" translation="1002.25 0 492.305" shapeId="201" nodeId="149994" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field13Edge" translation="546.257 0 292.549" shapeId="202" nodeId="149995" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field14Edge" translation="1713.32 0 692.835" shapeId="203" nodeId="149996" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field17Edge" translation="1513.53 0 -120.225" shapeId="204" nodeId="149997" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field18Edge" translation="841.722 0 -221.704" shapeId="205" nodeId="149998" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field19Edge" translation="1036.64 0 -509.384" shapeId="206" nodeId="149999" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field20Edge" translation="1801.3 0 -1414" shapeId="207" nodeId="150000" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field21Edge" translation="321.485 0 -906.82" shapeId="208" nodeId="150001" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field21EdgeHole1" translation="321.485 0 -906.82" shapeId="209" nodeId="150002" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field25Edge" translation="-633.189 0 -1534.52" shapeId="210" nodeId="150003" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field26Edge" translation="-381.445 0 -1853.07" shapeId="211" nodeId="150004" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field27Edge" translation="372.409 0 -1700.59" shapeId="212" nodeId="150005" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field28Edge" translation="892.433 0 -1958.35" shapeId="213" nodeId="150006" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field29Edge" translation="1655.24 0 -1872.17" shapeId="214" nodeId="150007" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field30Edge" translation="-1964.15 0 -1997.82" shapeId="215" nodeId="150008" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field31Edge" translation="-1311.24 0 -1847.34" shapeId="216" nodeId="150009" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field32Edge" translation="-2669.28 0 -865.063" shapeId="217" nodeId="150010" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field33Edge" translation="-1081.58 0 -1696.13" shapeId="218" nodeId="150011" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field34Edge" translation="-1786.92 0 -121.168" shapeId="219" nodeId="150012" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field35Edge" translation="-1370.98 0 204.034" shapeId="220" nodeId="150013" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field36Edge" translation="-1339.86 0 377.357" shapeId="221" nodeId="150014" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field37Edge" translation="-451.752 0 -1093.23" shapeId="222" nodeId="150015" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field38Edge" translation="-310.184 0 -635.236" shapeId="223" nodeId="150016" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field39Edge" translation="93.0954 0 -240.003" shapeId="224" nodeId="150017" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field40Edge" translation="-1004.02 0 -46.1007" shapeId="225" nodeId="150018" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field41Edge" translation="-1590.43 0 940.13" shapeId="226" nodeId="150019" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field42Edge" translation="-1245.45 0 1682.62" shapeId="227" nodeId="150020" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field44Edge" translation="-2064.89 0 1645.14" shapeId="228" nodeId="150021" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field45Edge" translation="-568.607 0 462.254" shapeId="229" nodeId="150022" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field46Edge" translation="244.584 0 805.26" shapeId="230" nodeId="150023" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field49Edge" translation="-1036.89 0 1726.29" shapeId="231" nodeId="150024" castsShadows="false" receiveShadows="false"/>
+      <Shape name="field50Edge" translation="-478.395 0 1467.64" shapeId="232" nodeId="150025" castsShadows="false" receiveShadows="false"/>
+    </TransformGroup>
+    <TransformGroup name="trafficSystem" nodeId="168841">
+      <Shape name="primaryRoad01_seg0_laneA" shapeId="233" nodeId="168842" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad01_seg0_laneA_exit" shapeId="234" nodeId="168843" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad01_seg0_laneB" shapeId="235" nodeId="168844" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad01_seg0_laneB_appr" shapeId="236" nodeId="168845" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad01_seg1_laneA" shapeId="237" nodeId="168846" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad01_seg1_laneA_appr" shapeId="238" nodeId="168847" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad01_seg1_laneB" shapeId="239" nodeId="168848" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad01_seg1_laneB_exit" shapeId="240" nodeId="168849" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad01_seg2_laneA" shapeId="241" nodeId="168850" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad01_seg2_laneB" shapeId="242" nodeId="168851" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad02_seg0_laneA" shapeId="243" nodeId="168852" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad02_seg0_laneA_exit" shapeId="244" nodeId="168853" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad02_seg0_laneB" shapeId="245" nodeId="168854" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad02_seg0_laneB_appr" shapeId="246" nodeId="168855" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad02_seg1_laneA" shapeId="247" nodeId="168856" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad02_seg1_laneA_appr" shapeId="248" nodeId="168857" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad02_seg1_laneB" shapeId="249" nodeId="168858" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad02_seg1_laneB_exit" shapeId="250" nodeId="168859" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad02_seg2_laneA" shapeId="251" nodeId="168860" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad02_seg2_laneB" shapeId="252" nodeId="168861" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg0_laneA" shapeId="253" nodeId="168862" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg0_laneA_exit" shapeId="254" nodeId="168863" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg0_laneB" shapeId="255" nodeId="168864" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg0_laneB_appr" shapeId="256" nodeId="168865" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg1_laneA" shapeId="257" nodeId="168866" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg1_laneA_appr" shapeId="258" nodeId="168867" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg1_laneA_exit" shapeId="259" nodeId="168868" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg1_laneB" shapeId="260" nodeId="168869" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg1_laneB_appr" shapeId="261" nodeId="168870" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg1_laneB_exit" shapeId="262" nodeId="168871" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg2_laneA" shapeId="263" nodeId="168872" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg2_laneA_appr" shapeId="264" nodeId="168873" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg2_laneB" shapeId="265" nodeId="168874" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg2_laneB_exit" shapeId="266" nodeId="168875" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg3_laneA" shapeId="267" nodeId="168876" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad03_seg3_laneB" shapeId="268" nodeId="168877" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad04_seg0_laneA" shapeId="269" nodeId="168878" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad04_seg0_laneA_appr" shapeId="270" nodeId="168879" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad04_seg0_laneB" shapeId="271" nodeId="168880" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad04_seg0_laneB_exit" shapeId="272" nodeId="168881" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad05_seg0_laneA" shapeId="273" nodeId="168882" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad05_seg0_laneA_appr" shapeId="274" nodeId="168883" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad05_seg0_laneB" shapeId="275" nodeId="168884" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad05_seg0_laneB_exit" shapeId="276" nodeId="168885" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad06_seg0_laneA" shapeId="277" nodeId="168886" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad06_seg0_laneB" shapeId="278" nodeId="168887" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad07_seg0_laneA" shapeId="279" nodeId="168888" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad07_seg0_laneA_exit" shapeId="280" nodeId="168889" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad07_seg0_laneB" shapeId="281" nodeId="168890" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad07_seg0_laneB_appr" shapeId="282" nodeId="168891" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad07_seg1_laneA" shapeId="283" nodeId="168892" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad07_seg1_laneA_appr" shapeId="284" nodeId="168893" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad07_seg1_laneB" shapeId="285" nodeId="168894" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad07_seg1_laneB_exit" shapeId="286" nodeId="168895" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad08_seg0_laneA" shapeId="287" nodeId="168896" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad08_seg0_laneB" shapeId="288" nodeId="168897" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad08_seg1_laneA" shapeId="289" nodeId="168898" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad08_seg1_laneB" shapeId="290" nodeId="168899" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad09_seg0_laneA" shapeId="291" nodeId="168900" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad09_seg0_laneA_exit" shapeId="292" nodeId="168901" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad09_seg0_laneB" shapeId="293" nodeId="168902" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad09_seg0_laneB_appr" shapeId="294" nodeId="168903" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad10_seg0_laneA" shapeId="295" nodeId="168904" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad10_seg0_laneA_exit" shapeId="296" nodeId="168905" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad10_seg0_laneB" shapeId="297" nodeId="168906" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad10_seg0_laneB_appr" shapeId="298" nodeId="168907" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad10_seg1_laneA" shapeId="299" nodeId="168908" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad10_seg1_laneA_appr" shapeId="300" nodeId="168909" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad10_seg1_laneB" shapeId="301" nodeId="168910" castsShadows="false" receiveShadows="false"/>
+      <Shape name="primaryRoad10_seg1_laneB_exit" shapeId="302" nodeId="168911" castsShadows="false" receiveShadows="false"/>
+      <Shape name="secondaryRoad01_seg0_laneA" shapeId="303" nodeId="168912" castsShadows="false" receiveShadows="false"/>
+      <Shape name="secondaryRoad01_seg0_laneA_appr" shapeId="304" nodeId="168913" castsShadows="false" receiveShadows="false"/>
+      <Shape name="secondaryRoad01_seg0_laneB" shapeId="305" nodeId="168914" castsShadows="false" receiveShadows="false"/>
+      <Shape name="secondaryRoad01_seg0_laneB_exit" shapeId="306" nodeId="168915" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_primaryRoad01_start_uturn" shapeId="307" nodeId="168916" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_primaryRoad02_start_uturn" shapeId="308" nodeId="168917" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_primaryRoad03_end_uturn" shapeId="309" nodeId="168918" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_primaryRoad03_start_uturn" shapeId="310" nodeId="168919" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_primaryRoad04_end_uturn" shapeId="311" nodeId="168920" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_primaryRoad07_end_uturn" shapeId="312" nodeId="168921" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_primaryRoad08_end_uturn" shapeId="313" nodeId="168922" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_primaryRoad08_start_uturn" shapeId="314" nodeId="168923" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_primaryRoad09_start_uturn" shapeId="315" nodeId="168924" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_primaryRoad10_end_uturn" shapeId="316" nodeId="168925" castsShadows="false" receiveShadows="false"/>
+      <Shape name="edge_secondaryRoad01_end_uturn" shapeId="317" nodeId="168926" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j0_primaryRoad010laneB_to_primaryRoad031laneA" shapeId="318" nodeId="168927" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j0_primaryRoad010laneB_to_primaryRoad032laneB" shapeId="319" nodeId="168928" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j0_primaryRoad011laneA_to_primaryRoad031laneA" shapeId="320" nodeId="168929" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j0_primaryRoad011laneA_to_primaryRoad032laneB" shapeId="321" nodeId="168930" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j0_primaryRoad031laneB_to_primaryRoad010laneA" shapeId="322" nodeId="168931" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j0_primaryRoad031laneB_to_primaryRoad011laneB" shapeId="323" nodeId="168932" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j0_primaryRoad032laneA_to_primaryRoad010laneA" shapeId="324" nodeId="168933" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j0_primaryRoad032laneA_to_primaryRoad011laneB" shapeId="325" nodeId="168934" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j1_primaryRoad020laneB_to_primaryRoad030laneA" shapeId="326" nodeId="168935" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j1_primaryRoad020laneB_to_primaryRoad031laneB" shapeId="327" nodeId="168936" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j1_primaryRoad021laneA_to_primaryRoad030laneA" shapeId="328" nodeId="168937" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j1_primaryRoad021laneA_to_primaryRoad031laneB" shapeId="329" nodeId="168938" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j1_primaryRoad030laneB_to_primaryRoad020laneA" shapeId="330" nodeId="168939" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j1_primaryRoad030laneB_to_primaryRoad021laneB" shapeId="331" nodeId="168940" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j1_primaryRoad031laneA_to_primaryRoad020laneA" shapeId="332" nodeId="168941" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j1_primaryRoad031laneA_to_primaryRoad021laneB" shapeId="333" nodeId="168942" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j2_primaryRoad070laneB_to_primaryRoad100laneA" shapeId="334" nodeId="168943" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j2_primaryRoad070laneB_to_primaryRoad101laneB" shapeId="335" nodeId="168944" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j2_primaryRoad071laneA_to_primaryRoad100laneA" shapeId="336" nodeId="168945" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j2_primaryRoad071laneA_to_primaryRoad101laneB" shapeId="337" nodeId="168946" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j2_primaryRoad100laneB_to_primaryRoad070laneA" shapeId="338" nodeId="168947" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j2_primaryRoad100laneB_to_primaryRoad071laneB" shapeId="339" nodeId="168948" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j2_primaryRoad101laneA_to_primaryRoad070laneA" shapeId="340" nodeId="168949" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j2_primaryRoad101laneA_to_primaryRoad071laneB" shapeId="341" nodeId="168950" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j3_primaryRoad080laneB_to_primaryRoad090laneA" shapeId="342" nodeId="168951" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j3_primaryRoad081laneA_to_primaryRoad090laneA" shapeId="343" nodeId="168952" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j3_primaryRoad090laneB_to_primaryRoad080laneA" shapeId="344" nodeId="168953" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j3_primaryRoad090laneB_to_primaryRoad081laneB" shapeId="345" nodeId="168954" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j4_primaryRoad012laneB_to_primaryRoad022laneA" shapeId="346" nodeId="168955" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j4_primaryRoad022laneB_to_primaryRoad012laneA" shapeId="347" nodeId="168956" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j5_primaryRoad032laneB_to_primaryRoad040laneB" shapeId="348" nodeId="168957" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j5_primaryRoad033laneA_to_primaryRoad040laneB" shapeId="349" nodeId="168958" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j5_primaryRoad040laneA_to_primaryRoad032laneA" shapeId="350" nodeId="168959" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j5_primaryRoad040laneA_to_primaryRoad033laneB" shapeId="351" nodeId="168960" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j6_primaryRoad011laneB_to_primaryRoad050laneB" shapeId="352" nodeId="168961" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j6_primaryRoad012laneA_to_primaryRoad050laneB" shapeId="353" nodeId="168962" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j6_primaryRoad050laneA_to_primaryRoad011laneA" shapeId="354" nodeId="168963" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j6_primaryRoad050laneA_to_primaryRoad012laneB" shapeId="355" nodeId="168964" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j7_primaryRoad060laneB_to_primaryRoad070laneB" shapeId="356" nodeId="168965" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j7_primaryRoad070laneA_to_primaryRoad060laneA" shapeId="357" nodeId="168966" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j8_primaryRoad021laneB_to_secondaryRoad010laneB" shapeId="358" nodeId="168967" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j8_primaryRoad022laneA_to_secondaryRoad010laneB" shapeId="359" nodeId="168968" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j8_secondaryRoad010laneA_to_primaryRoad021laneA" shapeId="360" nodeId="168969" castsShadows="false" receiveShadows="false"/>
+      <Shape name="j8_secondaryRoad010laneA_to_primaryRoad022laneB" shapeId="361" nodeId="168970" castsShadows="false" receiveShadows="false"/>
+      <Shape name="br0_primaryRoad050laneB_to_primaryRoad060laneB" shapeId="362" nodeId="168971" castsShadows="false" receiveShadows="false"/>
+      <Shape name="br0_primaryRoad060laneA_to_primaryRoad050laneA" shapeId="363" nodeId="168972" castsShadows="false" receiveShadows="false"/>
+      <Shape name="br1_primaryRoad090laneB_to_primaryRoad100laneB" shapeId="364" nodeId="168973" castsShadows="false" receiveShadows="false"/>
+      <Shape name="br1_primaryRoad100laneA_to_primaryRoad090laneA" shapeId="365" nodeId="168974" castsShadows="false" receiveShadows="false"/>
+      <TransformGroup name="parkedCars" translation="-0.5 -0.1 -0.5" nodeId="149976">
         <TransformGroup name="parkedCar" translation="-1335 32.206 363" nodeId="149977"/>
         <TransformGroup name="parkedCar" translation="-1331.5 32.206 363" nodeId="149978"/>
-        <TransformGroup name="parkedCar" translation="-1328 32.206 363" nodeId="149979"/>
-        <TransformGroup name="parkedCar" translation="-1324.5 32.206 363" nodeId="149980"/>
         <TransformGroup name="parkedCar" translation="-1321 32.206 363" nodeId="149981"/>
-        <TransformGroup name="parkedCar" translation="-1317.5 32.206 363" nodeId="149982"/>
-        <TransformGroup name="parkedCar" translation="-1314 32.206 363" nodeId="149983"/>
       </TransformGroup>
-    </TransformGroup>
-    <TransformGroup name="fieldEdgeSplines" visibility="false" nodeId="149984">
-      <Shape name="field1Edge" translation="-148.505 0 -1493.65" shapeId="325" nodeId="149985" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field2Edge" translation="95.8566 0 1549.04" shapeId="326" nodeId="149986" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field3Edge" translation="271.958 0 1554.76" shapeId="327" nodeId="149987" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field5Edge" translation="614.173 0 1743.46" shapeId="328" nodeId="149988" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field6Edge" translation="611.549 0 1045.67" shapeId="329" nodeId="149989" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field7Edge" translation="1195.52 0 1859.56" shapeId="330" nodeId="149990" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field8Edge" translation="1851.48 0 1954.5" shapeId="331" nodeId="149991" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field10Edge" translation="1506.96 0 1471.06" shapeId="332" nodeId="149992" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field11Edge" translation="1584.95 0 753.349" shapeId="333" nodeId="149993" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field12Edge" translation="1002.25 0 492.305" shapeId="334" nodeId="149994" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field13Edge" translation="546.257 0 292.549" shapeId="335" nodeId="149995" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field14Edge" translation="1713.32 0 692.835" shapeId="336" nodeId="149996" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field17Edge" translation="1513.53 0 -120.225" shapeId="337" nodeId="149997" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field18Edge" translation="841.722 0 -221.704" shapeId="338" nodeId="149998" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field19Edge" translation="1036.64 0 -509.384" shapeId="339" nodeId="149999" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field20Edge" translation="1801.3 0 -1414" shapeId="340" nodeId="150000" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field21Edge" translation="321.485 0 -906.82" shapeId="341" nodeId="150001" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field21EdgeHole1" translation="321.485 0 -906.82" shapeId="342" nodeId="150002" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field25Edge" translation="-633.189 0 -1534.52" shapeId="343" nodeId="150003" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field26Edge" translation="-381.445 0 -1853.07" shapeId="344" nodeId="150004" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field27Edge" translation="372.409 0 -1700.59" shapeId="345" nodeId="150005" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field28Edge" translation="892.433 0 -1958.35" shapeId="346" nodeId="150006" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field29Edge" translation="1655.24 0 -1872.17" shapeId="347" nodeId="150007" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field30Edge" translation="-1964.15 0 -1997.82" shapeId="348" nodeId="150008" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field31Edge" translation="-1311.24 0 -1847.34" shapeId="349" nodeId="150009" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field32Edge" translation="-2669.28 0 -865.063" shapeId="350" nodeId="150010" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field33Edge" translation="-1081.58 0 -1696.13" shapeId="351" nodeId="150011" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field34Edge" translation="-1786.92 0 -121.168" shapeId="352" nodeId="150012" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field35Edge" translation="-1370.98 0 204.034" shapeId="353" nodeId="150013" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field36Edge" translation="-1339.86 0 377.357" shapeId="354" nodeId="150014" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field37Edge" translation="-451.752 0 -1093.23" shapeId="355" nodeId="150015" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field38Edge" translation="-310.184 0 -635.236" shapeId="356" nodeId="150016" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field39Edge" translation="93.0954 0 -240.003" shapeId="357" nodeId="150017" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field40Edge" translation="-1004.02 0 -46.1007" shapeId="358" nodeId="150018" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field41Edge" translation="-1590.43 0 940.13" shapeId="359" nodeId="150019" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field42Edge" translation="-1245.45 0 1682.62" shapeId="360" nodeId="150020" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field44Edge" translation="-2064.89 0 1645.14" shapeId="361" nodeId="150021" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field45Edge" translation="-568.607 0 462.254" shapeId="362" nodeId="150022" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field46Edge" translation="244.584 0 805.26" shapeId="363" nodeId="150023" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field49Edge" translation="-1036.89 0 1726.29" shapeId="364" nodeId="150024" castsShadows="false" receiveShadows="false"/>
-      <Shape name="field50Edge" translation="-478.395 0 1467.64" shapeId="365" nodeId="150025" castsShadows="false" receiveShadows="false"/>
     </TransformGroup>
   </Scene>
 
@@ -43651,671 +43647,671 @@
       <Attribute name="saggingMin" type="integer" value="5"/>
       <Attribute name="useCustomValues" type="boolean" value="false"/>
     </UserAttribute>
-    <UserAttribute nodeId="149842">
+    <UserAttribute nodeId="168841">
       <Attribute name="onCreate" type="scriptCallback" value="TrafficSystem.onCreate"/>
       <Attribute name="xmlFile" type="string" value="map/config/trafficSystem.xml"/>
     </UserAttribute>
-    <UserAttribute nodeId="149843">
+    <UserAttribute nodeId="168842">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149844">
+    <UserAttribute nodeId="168843">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149845">
+    <UserAttribute nodeId="168844">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149846">
+    <UserAttribute nodeId="168845">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149847">
+    <UserAttribute nodeId="168846">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149848">
+    <UserAttribute nodeId="168847">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149849">
+    <UserAttribute nodeId="168848">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149850">
+    <UserAttribute nodeId="168849">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149851">
+    <UserAttribute nodeId="168850">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149852">
+    <UserAttribute nodeId="168851">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149853">
+    <UserAttribute nodeId="168852">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149854">
+    <UserAttribute nodeId="168853">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149855">
+    <UserAttribute nodeId="168854">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149856">
+    <UserAttribute nodeId="168855">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149857">
+    <UserAttribute nodeId="168856">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149858">
+    <UserAttribute nodeId="168857">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149859">
+    <UserAttribute nodeId="168858">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149860">
+    <UserAttribute nodeId="168859">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149861">
+    <UserAttribute nodeId="168860">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149862">
+    <UserAttribute nodeId="168861">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149863">
+    <UserAttribute nodeId="168862">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149864">
+    <UserAttribute nodeId="168863">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149865">
+    <UserAttribute nodeId="168864">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149866">
+    <UserAttribute nodeId="168865">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149867">
+    <UserAttribute nodeId="168866">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149868">
+    <UserAttribute nodeId="168867">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149869">
+    <UserAttribute nodeId="168868">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149870">
+    <UserAttribute nodeId="168869">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149871">
+    <UserAttribute nodeId="168870">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149872">
+    <UserAttribute nodeId="168871">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149873">
+    <UserAttribute nodeId="168872">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149874">
+    <UserAttribute nodeId="168873">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149875">
+    <UserAttribute nodeId="168874">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149876">
+    <UserAttribute nodeId="168875">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149877">
+    <UserAttribute nodeId="168876">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149878">
+    <UserAttribute nodeId="168877">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149879">
+    <UserAttribute nodeId="168878">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149880">
+    <UserAttribute nodeId="168879">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149881">
+    <UserAttribute nodeId="168880">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149882">
+    <UserAttribute nodeId="168881">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149883">
+    <UserAttribute nodeId="168882">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149884">
+    <UserAttribute nodeId="168883">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149885">
+    <UserAttribute nodeId="168884">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149886">
+    <UserAttribute nodeId="168885">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149887">
+    <UserAttribute nodeId="168886">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149888">
+    <UserAttribute nodeId="168887">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149889">
+    <UserAttribute nodeId="168888">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149890">
+    <UserAttribute nodeId="168889">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149891">
+    <UserAttribute nodeId="168890">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149892">
+    <UserAttribute nodeId="168891">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149893">
+    <UserAttribute nodeId="168892">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149894">
+    <UserAttribute nodeId="168893">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149895">
+    <UserAttribute nodeId="168894">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149896">
+    <UserAttribute nodeId="168895">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149897">
+    <UserAttribute nodeId="168896">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149898">
+    <UserAttribute nodeId="168897">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149899">
+    <UserAttribute nodeId="168898">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149900">
+    <UserAttribute nodeId="168899">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149901">
+    <UserAttribute nodeId="168900">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149902">
+    <UserAttribute nodeId="168901">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149903">
+    <UserAttribute nodeId="168902">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149904">
+    <UserAttribute nodeId="168903">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149905">
+    <UserAttribute nodeId="168904">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149906">
+    <UserAttribute nodeId="168905">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149907">
+    <UserAttribute nodeId="168906">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149908">
+    <UserAttribute nodeId="168907">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149909">
+    <UserAttribute nodeId="168908">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149910">
+    <UserAttribute nodeId="168909">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149911">
+    <UserAttribute nodeId="168910">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149912">
+    <UserAttribute nodeId="168911">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149913">
+    <UserAttribute nodeId="168912">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="56"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149914">
+    <UserAttribute nodeId="168913">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="56"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149915">
+    <UserAttribute nodeId="168914">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="56"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149916">
+    <UserAttribute nodeId="168915">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="56"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149917">
+    <UserAttribute nodeId="168916">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149918">
+    <UserAttribute nodeId="168917">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149919">
+    <UserAttribute nodeId="168918">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149920">
+    <UserAttribute nodeId="168919">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149921">
+    <UserAttribute nodeId="168920">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149922">
+    <UserAttribute nodeId="168921">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149923">
+    <UserAttribute nodeId="168922">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149924">
+    <UserAttribute nodeId="168923">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149925">
+    <UserAttribute nodeId="168924">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149926">
+    <UserAttribute nodeId="168925">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149927">
+    <UserAttribute nodeId="168926">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="15"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149928">
+    <UserAttribute nodeId="168927">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149929">
+    <UserAttribute nodeId="168928">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149930">
+    <UserAttribute nodeId="168929">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149931">
+    <UserAttribute nodeId="168930">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149932">
+    <UserAttribute nodeId="168931">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149933">
+    <UserAttribute nodeId="168932">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149934">
+    <UserAttribute nodeId="168933">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149935">
+    <UserAttribute nodeId="168934">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149936">
+    <UserAttribute nodeId="168935">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149937">
+    <UserAttribute nodeId="168936">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149938">
+    <UserAttribute nodeId="168937">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149939">
+    <UserAttribute nodeId="168938">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149940">
+    <UserAttribute nodeId="168939">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149941">
+    <UserAttribute nodeId="168940">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149942">
+    <UserAttribute nodeId="168941">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149943">
+    <UserAttribute nodeId="168942">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149944">
+    <UserAttribute nodeId="168943">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149945">
+    <UserAttribute nodeId="168944">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149946">
+    <UserAttribute nodeId="168945">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149947">
+    <UserAttribute nodeId="168946">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149948">
+    <UserAttribute nodeId="168947">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149949">
+    <UserAttribute nodeId="168948">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149950">
+    <UserAttribute nodeId="168949">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149951">
+    <UserAttribute nodeId="168950">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149952">
+    <UserAttribute nodeId="168951">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149953">
+    <UserAttribute nodeId="168952">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149954">
+    <UserAttribute nodeId="168953">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149955">
+    <UserAttribute nodeId="168954">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149956">
+    <UserAttribute nodeId="168955">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149957">
+    <UserAttribute nodeId="168956">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149958">
+    <UserAttribute nodeId="168957">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149959">
+    <UserAttribute nodeId="168958">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149960">
+    <UserAttribute nodeId="168959">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149961">
+    <UserAttribute nodeId="168960">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149962">
+    <UserAttribute nodeId="168961">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149963">
+    <UserAttribute nodeId="168962">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149964">
+    <UserAttribute nodeId="168963">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149965">
+    <UserAttribute nodeId="168964">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149966">
+    <UserAttribute nodeId="168965">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149967">
+    <UserAttribute nodeId="168966">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149968">
+    <UserAttribute nodeId="168967">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149969">
+    <UserAttribute nodeId="168968">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149970">
+    <UserAttribute nodeId="168969">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149971">
+    <UserAttribute nodeId="168970">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="25"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149972">
+    <UserAttribute nodeId="168971">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149973">
+    <UserAttribute nodeId="168972">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149974">
+    <UserAttribute nodeId="168973">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>
     </UserAttribute>
-    <UserAttribute nodeId="149975">
+    <UserAttribute nodeId="168974">
       <Attribute name="maxSpeedScale" type="float" value="1"/>
       <Attribute name="speedLimit" type="float" value="72"/>
       <Attribute name="vehicleTypes" type="integer" value="3"/>

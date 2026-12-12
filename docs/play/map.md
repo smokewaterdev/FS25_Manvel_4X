@@ -49,7 +49,7 @@ Down at the river. It takes field crops, and the lime station next to it loads *
 
 ### Farmers Market
 
-The vanilla US Farmers Market: pallets, bales and loose loads of specialty crops and products. It has its own parking lot, and the town traffic parks there. The hives along the tree line are a nod to North Dakota being the country's top honey state; they're scenery, so bring your own hives if you want honey.
+The vanilla US Farmers Market: pallets, bales and loose loads of specialty crops and products. It has its own parking lot, where the town traffic parks: a few cars, not a full lot. The hives along the tree line are a nod to North Dakota being the country's top honey state; they're scenery, so bring your own hives if you want honey.
 
 ### Vehicle dealer
 
@@ -69,4 +69,4 @@ Several farmyards on the map sit exactly where real homesteads have stood for ge
 
 ## Traffic
 
-Up to ten cars and trucks at a time on the gravel, which is about right for rural North Dakota. Mostly American models, about a quarter of them heavy trucks. Speeds are set to what traffic actually drives on loaded gravel, not the 55 mph limit on paper.
+Up to four cars and trucks at a time on the gravel. It was ten, and a local said even that felt like too much for these roads. Mostly American models, about a quarter of them heavy trucks. Speeds are set to what traffic actually drives on loaded gravel, not the 55 mph limit on paper.

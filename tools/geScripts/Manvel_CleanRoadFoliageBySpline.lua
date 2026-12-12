@@ -41,7 +41,7 @@ local refillState = 3
 local STEP = 0.5
 -- Sideways offset from the spline to the road centre, metres. Negative = left
 -- of the spline's direction of travel. Manvel's traffic lanes are right-hand
--- lanes 1.5 m off the centreline, so -1.5 puts either lane back on the centre.
+-- lanes 2.25 m off the centreline, so -2.25 puts either lane back on the centre.
 local splineOffset = 0.0
 
 -- Foliage that belongs on road verges, not crops.

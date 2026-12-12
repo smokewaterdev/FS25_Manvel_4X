@@ -20,12 +20,14 @@ Before anything else: **every one of the four rules that cost the most time here
 
 1. **Find junctions.** True crossings from segment intersection, T-junctions from a proximity pass, nearby hits clustered into one node.
 2. **Split roads** into junction-to-junction segments.
-3. **Lay two lanes** 1.5 m either side of each centerline. Each lane's own point order encodes its direction of travel, so US right-hand traffic falls out of the geometry. (The offset sign is the opposite of what the math suggests. Traffic first ran on the left, and that's how we found out.)
-4. **Connect turns** with Bezier curves built from the arriving and departing lane directions. Right turns cut the corner, branching 4.5 m back up the approach lane. Left turns cross the box from stop line to lane start.
+3. **Lay two lanes** 2.25 m either side of each centerline. Each lane's own point order encodes its direction of travel, so US right-hand traffic falls out of the geometry. (The offset sign is the opposite of what the math suggests. Traffic first ran on the left, and that's how we found out.)
+4. **Connect turns** with Bezier curves built from the arriving and departing lane directions. Right turns cut the corner, branching 6.75 m back up the approach lane. Left turns cross the box from stop line to lane start.
 5. **Cut lanes** wherever a turn branches off or merges in, because connectors may only attach at a lane's endpoint.
 6. **Close the map edges** with U-turns, because a lane that just stops is a dead end and gets dropped.
 
-The 4.5 m setback is derived, not picked. For a right turn of radius R at a square junction, the tangent point sits at lane offset + R from the crossing. Making R one lane width gives 1.5 + 3 = 4.5 m. A 3 m setback was tried first and gave a turn tighter than a lane is wide.
+The setback is derived, not picked. For a right turn of radius R at a square junction, the tangent point sits at lane offset + R from the crossing. Making R the distance between the two lanes gives 2.25 + 4.5 = 6.75 m. (With the first, narrower lanes that was 1.5 + 3 = 4.5 m; a 3 m setback was tried before that and gave a turn tighter than a lane is wide.)
+
+**Centred and widened in 0.9.4.** The lanes were first laid 1.5 m off the centreline, sized for a 6 m road. Measured across the painted road texture along every centreline, the roads are about 9 m wide (the secondary road 8 m), so opposing cars ran 3 m apart down the middle with half the road empty. The lanes are now 2.25 m off, 4.5 m apart. The whole traffic group had also been nudged half a metre in X and Z in Giants Editor, to line it up with the narrow strip of fine gravel down the middle of each road, which is painted half a texel off. The full road surface is centred on the road splines, so the nudge pushed every lane about 0.7 m off centre. The regenerated group sits at zero.
 
 ## Geometry lessons
 
@@ -35,11 +37,12 @@ The 4.5 m setback is derived, not picked. For a right turn of radius R at a squa
 
 ## Tuning for rural North Dakota
 
-- At most 10 vehicles at a time, not the stock 15.
+- At most 4 vehicles at a time. It started at 10 against the stock 15; a local who knows these roads said 10 still felt like too much, so in 0.9.4 it came down to 4.
 - An 18-vehicle pool weighted toward the US-only models. The school bus and the ice-cream truck were cut as out of place.
 - About 75% passenger cars, 25% heavy trucks.
 - Speeds set to what traffic actually drives on loaded gravel: 72 km/h (45 mph) on primary roads, 56 km/h (35 mph) on secondary, 25 km/h through turns.
 - The Farmers Market lot takes any passenger car, plus the tipper truck about one slot in thirteen. Stalls are 8 m deep so the tipper fits whichever space it lands in.
+- The lot had seven parked spots and was always full. FS25 fills every parked spot every time; there's no occupancy setting. So only three of the seven stalls have a spot now, two together and one apart. It's the same three cars' worth every load, but it no longer looks like a sale day.
 
 ## Checks worth rerunning
 

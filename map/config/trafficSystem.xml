@@ -1,6 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<trafficSystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" licensePlates="$data/maps/mapUS/licensePlates/aiLicensePlatesUS.i3d" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/trafficSystem.xsd" maxNumVehicles="10">
+<trafficSystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" licensePlates="$data/maps/mapUS/licensePlates/aiLicensePlatesUS.i3d" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/trafficSystem.xsd" maxNumVehicles="4">
     <!--
+      maxNumVehicles 4 (was 10, and 15 on mapEU): a local who knows these
+      roads said even 10 felt like too much. Section-line gravel out here
+      carries a handful of vehicles an hour, not a steady stream.
+
       Fleet for gravel section-line township roads northeast of Manvel, ND
       (Grand Forks County, Red River Valley). 'probability' and
       'probabilityParked' are relative weights, not percentages; the base
@@ -33,8 +37,8 @@
         clamped. Keep it 0 or 1.
 
         So: all 12 passenger cars plus tipperTruck are eligible, 13 in all,
-        giving a grain truck roughly a 1-in-13 chance per slot, about 0.5
-        trucks across the lot's 7 slots. The parkedCar nodes are spaced 3.5m
+        giving a grain truck roughly a 1-in-13 chance per slot, about 0.2
+        trucks across the lot's 3 filled stalls (of 7 laid out). The parkedCar nodes are spaced 3.5m
         apart with 8m of depth precisely so that truck fits whatever slot it
         randomly lands in without clipping its neighbours. The other heavies
         stay at 0: a cement truck or school bus in a farmers market lot reads
