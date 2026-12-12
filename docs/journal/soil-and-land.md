@@ -51,7 +51,7 @@ The stock farmland config Manvel started with was a straight copy of the base ga
 - A March 2026 Grand Forks County auction (reported by DTN Progressive Farmer) sold three tracts at $9,500, $7,850 and $3,000 an acre. The cheap one had a productivity index of 58.8; the expensive ones were around 89–90.
 - NDSU Extension's statewide cropland survey put North Dakota at about $3,500 an acre in 2024.
 
-Vanilla was three to eight times too high, and blind to soil. The pricing script reuses the soil classification: it rasterizes the same SSURGO data over each farmland parcel, measures what share of the parcel falls in each zone, and prices the blend:
+Vanilla was three to eight times too high, and blind to soil. The pricing script reads the same soil map Precision Farming uses, measures what share of each farmland parcel falls in each zone, and prices the blend:
 
 | Zone | $/acre | Multiplier |
 |---|---:|---:|
@@ -63,6 +63,6 @@ Vanilla was three to eight times too high, and blind to soil. The pricing script
 The $3,000 tier is pinned to the real PI 58.8 sale. The base price is set so a multiplier of 1.0 is exactly $6,500 an acre (16,062 $/ha), close to that auction's blended average.
 
 {: .note }
-The SSURGO polygons don't cover the whole map. Where they're missing, the script falls back to "normal". Parcels with poor coverage are rough estimates; the starting-farm parcels are fully covered.
+Until 0.9.4.0 the script priced every parcel from soil in the wrong place. It laid the soil data for the whole 8 km area the map was cut from over the 4 km farmland map, so each parcel got the soil from about twice as far from the map centre. Parcels near the middle came out close by luck; outer ones were priced on ground the survey didn't even cover, which also made it look like half the map lacked soil data. Now it reads Precision Farming's own soil map, so a parcel's price and its yields come from the same ground. Every parcel is covered by the survey. Nearly half the parcels moved by more than 10%, about as many up as down.
 
 Land, yields, crop prices and inputs are all at real levels now ([Yields and crop prices]({{ site.baseurl }}/journal/crop-prices/)), so a parcel pays for itself over about the same span of years it would here. That was a conscious choice: the map is supposed to feel like a place where expanding the farm is a real decision about *which* ground, not just how much money you have.

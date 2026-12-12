@@ -20,12 +20,12 @@ Start a **New Farmer** game and you own a working grain farm: a farmyard and thr
 
 | Farmland | What it is | Size | Price if you buy it |
 |---|---|---:|---:|
-| 59 | Home farmyard | 7 ac | ~$41,000 |
-| 21 | Field 21 | 114 ac | ~$645,000 |
-| 32 | Field 32 | 46 ac | ~$273,000 |
-| 34 | Field 34 | 75 ac | ~$570,000 |
+| 59 | Home farmyard | 7 ac | ~$42,000 |
+| 21 | Field 21 | 114 ac | ~$661,000 |
+| 32 | Field 32 | 46 ac | ~$299,000 |
+| 34 | Field 34 | 75 ac | ~$443,000 |
 
-Sizes are the whole farmland parcel, a bit more than the cropped field. Prices depend on each parcel's soil. See [Working the ground]({{ site.baseurl }}/play/working-the-ground/#land-prices) for how pricing works.
+Sizes are the whole farmland parcel, a bit more than the cropped field. Prices depend on each parcel's soil, which is why field 32, all normal ground, costs more per acre than 21 and 34, which have wet and limited patches. See [Working the ground]({{ site.baseurl }}/play/working-the-ground/#land-prices) for how pricing works.
 
 The farmyard buildings (house, shop, grain bins, fuel tank, yard lights) belong to farmland 59. They come with the yard rather than being handed to you separately, so in any start mode, whoever owns 59 owns the yard.
 

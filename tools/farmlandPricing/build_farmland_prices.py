@@ -7,21 +7,28 @@ to regenerate map/config/farmlands.xml's pricing.
 
 Method
 ------
-1. Rasterize the SAME SSURGO source (tools/soilMap/ssurgo_mapunits.geojson) and
-   CLASSES mapping used by build_soil_map.py, but over the FULL playable extent
-   (FULL_WEST/SOUTH..FULL_EAST/NORTH) at 4096x4096 (1 m/pixel) instead of the
-   quarter-area crop build_soil_map.py renders for the live PF soilMap.png.
-   This is authoring-time only -- it does NOT touch map/data/soilMap.png or the
-   compiled precisionFarming_soilMap.grle, so it has no effect on live PF yield
-   sampling or existing saves' baked PF data.
-2. Cross-tabulate against map/data/infoLayer_farmlands.png (also 4096x4096,
-   1 m/pixel -- pixel value == farmland id, 255 == no farmland) to get each
-   farmland's real soil-class mix.
+1. Read the live Precision Farming soil map, map/data/soilMap.png (2048 px over
+   the 4096 m playable area, from tools/soilMap/build_soil_map.py, hand edits
+   included), and scale it to 4096 px. Land prices and PF yields then come
+   from one source and can't drift apart.
+2. Cross-tabulate against map/data/infoLayer_farmlands.png (4096x4096, 1 m/px
+   over the same playable area; pixel value == farmland id, 255 == none) to
+   get each farmland's soil-class mix.
 3. Convert class mix to a priceScale using a 4-tier $/acre ladder anchored to
    real March 2026 Grand Forks County, ND auction comps (DTN Progressive
    Farmer): PI 58.8 tract sold at $3,000/ac, PI 88.9 at $9,500/ac. "Normal"
    (class 1, sandy loam) is pinned near the $6,500-6,800/ac blended average
    from that sale and NDSU Extension's ND cropland survey.
+4. Report SSURGO coverage per farmland: the SSURGO polygons are rasterized
+   over the playable area with build_soil_map.py's own extent, and parcels
+   below 50% real coverage are listed (the rest of their area is the soil
+   map's default "normal" class).
+
+Up to 0.9.4.0 this script rasterized SSURGO over the full 8192 m source extent
+into 4096 px and compared it pixel for pixel with the 4096 m farmland map, so
+every parcel was priced on soil from about twice as far from the map centre
+(plus a ~150 m north-south shift from the different centre). Parcels near the
+centre came out close by chance; outer ones did not.
 
 Price ladder ($/acre), and multiplier relative to the class-1 baseline:
     class 0 (loamy sand/water, strong limit):    $3,000/ac -> 0.462
@@ -34,12 +41,9 @@ per zone, so farmlands.xml comes out unchanged.)
 pricePerHa is set so priceScale=1.0 == $6,500/ac exactly:
     16062 $/ha = $6,500/ac x 2.47105 ac/ha
 
-Caveat: the SSURGO source polygons only densely cover part of the full extent
-(~64% of pixels at time of writing) -- unrepresented pixels fall back to the
-raster's default value 1 (normal). Farmlands 21, 25, 31, 32 are backed by
-~100% real classified pixels; several others (ids with 0% real coverage,
-printed below) are entirely on the default fallback and should be treated as
-rough estimates pending a wider SSURGO pull or hand-painted refinement.
+Coverage: as of 0.9.4.0 every farmland is backed by real SSURGO data over at
+least half its area (the script lists any that aren't). The old "~64%
+coverage" figure was an artifact of the misaligned extent described above.
 """
 from pathlib import Path
 import json
@@ -51,23 +55,16 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parents[2]
 SOURCE = REPO / "tools" / "soilMap" / "ssurgo_mapunits.geojson"
+SOIL_PNG = REPO / "map" / "data" / "soilMap.png"
 FARMLANDS_PNG = REPO / "map" / "data" / "infoLayer_farmlands.png"
 FARMLANDS_XML = REPO / "map" / "config" / "farmlands.xml"
-SIZE = 4096  # matches infoLayer_farmlands.png, 1 m/pixel over the full playable extent
+SIZE = 4096  # infoLayer_farmlands.png: 1 m/pixel over the 4096 m playable area
 
+# Same extent as tools/soilMap/build_soil_map.py: the central half of the
+# recorded 8192 m source extent, centred on the map's own centre.
 FULL_WEST, FULL_SOUTH = -97.1662471, 48.0588228
 FULL_EAST, FULL_NORTH = -97.0559409, 48.1324952
-
-# Same mapping as tools/soilMap/build_soil_map.py CLASSES.
-CLASSES = {
-    "2642511": 0, "2799686": 0,
-    "2642538": 0, "2642582": 0, "2799639": 0, "2799668": 0,
-    "2642581": 3, "2799637": 3, "2799711": 3,
-    "2642540": 1, "2642567": 1, "2799698": 1, "2799703": 1,
-    "2799706": 1, "2799718": 1,
-    "2642597": 2, "2799636": 2, "2799709": 2, "2799710": 2,
-    "2799715": 2, "2799719": 2, "2799720": 2,
-}
+CENTER_LON, CENTER_LAT = -97.11109399999998, 48.09429
 
 CLASS_ACRE_PRICE = {0: 3000, 1: 6500, 2: 9000, 3: 4500}
 BASE_ACRE_PRICE = CLASS_ACRE_PRICE[1]
@@ -79,9 +76,13 @@ def mercator_y(lat):
     return math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
 
 
-def rasterize():
-    west, east = FULL_WEST, FULL_EAST
-    south_y, north_y = mercator_y(FULL_SOUTH), mercator_y(FULL_NORTH)
+def ssurgo_coverage():
+    """SSURGO footprint over the playable area, aligned like build_soil_map.py."""
+    half_lon_span = (FULL_EAST - FULL_WEST) / 4
+    west, east = CENTER_LON - half_lon_span, CENTER_LON + half_lon_span
+    full_y_span = mercator_y(FULL_NORTH) - mercator_y(FULL_SOUTH)
+    center_y = mercator_y(CENTER_LAT)
+    south_y, north_y = center_y - full_y_span / 4, center_y + full_y_span / 4
 
     def point_to_pixel(pt):
         lon, lat = pt[:2]
@@ -95,29 +96,21 @@ def rasterize():
         elif geom["type"] == "MultiPolygon":
             yield from geom["coordinates"]
 
-    data = json.loads(SOURCE.read_text(encoding="utf-8"))
-    soil = Image.new("L", (SIZE, SIZE), 1)  # default fallback: class 1 (normal)
     coverage = Image.new("1", (SIZE, SIZE), 0)
-
-    for feature in data["features"]:
-        mukey = str(feature["properties"]["mukey"])
-        cls = CLASSES[mukey]
+    draw = ImageDraw.Draw(coverage)
+    for feature in json.loads(SOURCE.read_text(encoding="utf-8"))["features"]:
         for polygon in iter_polygons(feature["geometry"]):
-            mask = Image.new("1", (SIZE, SIZE), 0)
-            draw = ImageDraw.Draw(mask)
             draw.polygon([point_to_pixel(p) for p in polygon[0]], fill=1)
-            for hole in polygon[1:]:
-                draw.polygon([point_to_pixel(p) for p in hole], fill=0)
-            soil.paste(cls, mask=mask)
-            coverage.paste(1, mask=mask)
-
-    return np.array(soil), np.array(coverage)
+    return np.array(coverage)
 
 
 def compute_scales():
-    soil, coverage = rasterize()
+    soil_small = np.array(Image.open(SOIL_PNG))
+    scale = SIZE // soil_small.shape[0]
+    soil = soil_small.repeat(scale, 0).repeat(scale, 1)
     farm = np.array(Image.open(FARMLANDS_PNG))
     assert farm.shape == soil.shape, "farmlands/soil raster resolution mismatch"
+    coverage = ssurgo_coverage()
 
     scales, real_coverage = {}, {}
     for fid in sorted(set(np.unique(farm).tolist()) - {255}):
@@ -144,7 +137,7 @@ def write_farmlands_xml(scales):
         new_scale = scales.get(int(fid), 1)
         scale_str = "1" if new_scale == 1 else f"{new_scale:.3f}".rstrip("0").rstrip(".")
         out.append(f"{prefix}{scale_str}{suffix}")
-    new_xml = "\n".join(out)
+    new_xml = "\n".join(out) + ("\n" if orig.endswith("\n") else "")
     new_xml = re.sub(r'pricePerHa="\d+"', f'pricePerHa="{PRICE_PER_HA}"', new_xml)
     FARMLANDS_XML.write_text(new_xml, encoding="utf-8")
 

@@ -310,6 +310,17 @@ this section's contents under a new version heading (and bump
   already offered or accepted in an existing save pay the new rates too. Saves
   stay compatible.
 
+### Fixed
+- **Land prices now follow the soil under each parcel.** The pricing tool
+  (`tools/farmlandPricing/build_farmland_prices.py`) laid the soil survey
+  for the whole 8 km source area over the 4 km farmland map, so every
+  parcel was priced on soil from about twice as far from the map centre.
+  It now prices from Precision Farming's own `soilMap.png`, so a parcel's
+  price and its yields come from the same ground. 27 of 57 parcels moved by
+  more than 10%; starting field 34 drops from about $570,000 to $443,000.
+  Yields were never affected: PF's soil map was aligned correctly all along.
+  **New careers only;** a save keeps its own land prices.
+
 ## [0.9.3.0] - 2026-12-06
 
 ### Added

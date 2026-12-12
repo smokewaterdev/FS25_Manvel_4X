@@ -1,25 +1,25 @@
 # Manvel farmland pricing source
 
 `build_farmland_prices.py` derives `map/config/farmlands.xml`'s `pricePerHa`
-and per-farmland `priceScale` from the same SSURGO soil classification used
-by `tools/soilMap/build_soil_map.py`, and from real 2026 Grand Forks County,
-ND land-sale comps (see the script's docstring for the sources and math).
+and per-farmland `priceScale` from the live Precision Farming soil map
+(`map/data/soilMap.png`, made by `tools/soilMap/build_soil_map.py`) and from
+real 2026 Grand Forks County, ND land-sale comps (see the script's docstring
+for the sources and math). Because it prices from the same soil map PF reads
+for yields, land prices and yields can't disagree about a parcel's ground.
 
-It rasterizes the SSURGO source over the *full* playable extent (rather than
-the quarter-area crop the live PF `soilMap.png` uses) purely to compute
-pricing — it never touches `map/data/soilMap.png` or the compiled
-`precisionFarming_soilMap.grle`, so it has no effect on live PF yield
-sampling or existing saves' baked PF data.
+It only reads `soilMap.png`, `infoLayer_farmlands.png` and the SSURGO source
+(for a coverage report), and only writes `farmlands.xml`. It keeps every other
+attribute on each `<farmland>` line, including `defaultFarmProperty`.
 
 Rerun with `python3 build_farmland_prices.py` (needs Pillow + numpy) whenever:
 
-- `tools/soilMap/build_soil_map.py`'s `CLASSES` mapping changes, or
-- the soil map gets a hand-painted refinement pass (per
-  `tools/soilMap/README.md`), or
+- `soilMap.png` changes (a rerun of `build_soil_map.py`, or hand painting), or
 - the real-world comp prices baked into `CLASS_ACRE_PRICE` should be updated.
 
-As of the 2026-08-22 run, 19 of the 51 priced farmlands sit below 50% real
-SSURGO pixel coverage (the rest of their area falls back to the raster's
-default "normal" class because the source SSURGO polygons don't densely
-tile the full playable extent) — treat those as rough estimates. Farmlands
-21, 25, 31, and 32 are backed by ~100% real classified data.
+Price changes reach new careers only: a save keeps its own land prices.
+
+Until 0.9.4.0 the script rasterized SSURGO over the full 8192 m source extent
+and compared it pixel for pixel with the 4096 m farmland map, so parcels were
+priced on soil from about twice as far from the map centre. Rerunning it then
+reproduced the same wrong prices; the 0.9.4.0 run moved 27 of 57 parcels by
+more than 10%.
