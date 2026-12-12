@@ -193,7 +193,7 @@ field_states = [
     ("SOYBEAN", "GREENMIDDLE2", "SOWN"),
     ("CANOLA", "HARVESTREADY", "HARVEST_READY"),
     ("SUNFLOWER", "GREENBIG", "SOWN"),
-    ("GRASS", "HARVESTREADY", "GRASS"),
+    ("MAIZE", "HARVESTREADYGREEN", "SOWN"),  # fieldId 14 = GE field21 (forest island): corn, was grass
     ("POTATO", "GREENBIG", "SOWN"),
     ("MAIZE", "HARVESTREADYGREEN", "SOWN"),
     ("SOYBEAN", "GREENMIDDLE2", "SOWN"),

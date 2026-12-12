@@ -39,7 +39,7 @@ The farmyard buildings (house, shop, grain bins, fuel tank, yard lights) belong 
 
 So the first job is cutting wheat, and the beans follow in the fall. It's a balanced Red River Valley opening, and it doesn't make you buy beet or potato equipment on day one.
 
-The other fields on the map start with a mix of regional crops, so the county looks like a county and not one big barley field. Fields 8, 9 and 14 start as standing hay.
+The other fields on the map start with a mix of regional crops, so the county looks like a county and not one big barley field. Fields 8 and 9 start as standing hay.
 
 ## Starting fleet
 
