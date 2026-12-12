@@ -51,6 +51,14 @@ this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
 ### Added
+- **GE script to fix a field's edge in one pass**
+  (`tools/geScripts/Manvel_FixFieldEdgeBySpline.lua`): per field, clears
+  field soil that leaks past the edge spline, fills the field's own soil
+  (ground type from `fields.xml`) up to the edge, then paints a grass
+  texture band and a meadow strip outside, stopping at neighbouring fields
+  and leaving roads alone. Dry run. Tool only; nothing in the map changes
+  until it's run in GE. **Save-safe.** (Edits made with it reach new
+  careers only; each save keeps its own field soil and foliage.)
 - **Three dev journal entries** (`docs/journal/`): "Past the field"
   (livestock, factories, straw and contracts, moved out of the crop-prices
   entry), "What map XML can't reach" (the economy script and the onion
@@ -95,6 +103,18 @@ this section's contents under a new version heading (and bump
   0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
 
 ### Changed
+- **Field edges repainted on every field** with the new field-edge script:
+  each field's soil now matches its start state in `fields.xml` right up to
+  the edge (in GE most fields showed another field's state, and field 5,
+  GE node `field27`, had no soil at all), soil leaking past the edge is
+  cleared, and a grass texture band and meadow strip run around the
+  outside. Also the co-op tank yard's concrete pad. **New careers only;**
+  each save keeps its own soil and foliage, and a new career sets every
+  field from `fields.xml` anyway.
+- **Field 14 starts as corn instead of hay** (`map/config/fields.xml`
+  and the crop tool's `field_states`). Field 14 is the one with the forest
+  island (GE node `field21`). Fields 8 and 9 stay hay. **New careers
+  only;** existing saves keep whatever is growing.
 - **Co-op storage raised to 2,000,000 L per farm** (`assets/manvelCoop/elevatorStorage.xml`),
   about 56,800 bushels, from the base game's 500,000 L (about 14,200). The
   old cap was GIANTS' default, not sized for Manvel. 2,000,000 L is a
