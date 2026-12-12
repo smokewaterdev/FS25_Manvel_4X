@@ -782,6 +782,7 @@
     <File fileId="645" filename="../assets/background_terrain/background_terrain.i3d"/>
     <File fileId="802" filename="../assets/manvelCoop/anhydrousTankDecals_diffuse.dds"/>
     <File fileId="803" filename="../assets/manvelCoop/anhydrousTankDecals_specular.dds"/>
+    <File fileId="914" filename="../assets/manvelCoop/elevatorTriggersManvel.i3d"/>
     <File fileId="788" filename="../assets/manvelCoop/buyPointTrigger.i3d"/>
     <File fileId="714" filename="../assets/manvelCoop/dieselBuyPoint.i3d"/>
     <File fileId="798" filename="../assets/manvelCoop/propaneBuyPoint.i3d"/>
@@ -38451,7 +38452,7 @@
         </TransformGroup>
         <TransformGroup name="preplaced_elevatorInputsCoop" lockedgroup="true" translation="9.08264 0.0677147 -20.3556" rotation="0 180 0" nodeId="139713">
           <TransformGroup name="placeable" nodeId="139714">
-            <ReferenceNode name="grainElevatorTriggers" referenceId="789" nodeId="139755"/>
+            <ReferenceNode name="grainElevatorTriggers" referenceId="914" nodeId="139755"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="139782"/>
           <TransformGroup name="aiSplines" nodeId="139783"/>
@@ -38465,7 +38466,7 @@
         </TransformGroup>
         <TransformGroup name="preplaced_elevatorStorageCoop" lockedgroup="true" translation="15.7393 -0.160946 -20.4006" rotation="0 180 0" nodeId="139815">
           <TransformGroup name="placeable" nodeId="139816">
-            <ReferenceNode name="grainElevatorTriggers" referenceId="789" nodeId="139817"/>
+            <ReferenceNode name="grainElevatorTriggers" referenceId="914" nodeId="139817"/>
           </TransformGroup>
           <TransformGroup name="props" nodeId="139844"/>
           <TransformGroup name="aiSplines" nodeId="139845"/>
