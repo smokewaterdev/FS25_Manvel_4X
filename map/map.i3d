@@ -2178,7 +2178,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="423" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="-1281.36 56.393 336.83" rotation="140.359 70.7449 180" visibility="false" nodeId="424" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="-1193.96 41.048 1813.24" rotation="-14.6626 -0.805231 -8.37598e-07" visibility="false" nodeId="424" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="426" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="48" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -38426,7 +38426,7 @@
         <ReferenceNode name="streetLamp02" translation="-16.9882 0.321163 60.4767" rotation="-0 90 0" referenceId="792" nodeId="139950"/>
         <ReferenceNode name="electricConnection01" translation="-16.4512 0.0368843 49.8455" rotation="-0 90 0" referenceId="793" nodeId="139983"/>
         <ReferenceNode name="grainElevator" translation="9.08264 0.0677147 -20.3556" rotation="180 -1.86693e-05 180" referenceId="794" nodeId="140123"/>
-        <ReferenceNode name="storageGrate" translation="0.816772 0.0716057 -20.3876" rotation="-0 90 0" referenceId="795" nodeId="140201"/>
+        <ReferenceNode name="storageGrate" translation="8.62597 0.235197 -20.3876" rotation="-0 90 0" referenceId="795" nodeId="140201"/>
         <ReferenceNode name="sellGrate" translation="15.0535 0.424068 -20.3714" rotation="-0 90 0" referenceId="795" nodeId="140204"/>
         <TransformGroup name="preplaced_weighingStationOut" lockedgroup="true" translation="41.8854 0.0677147 -56.8063" rotation="0 -90 0" nodeId="140207">
           <TransformGroup name="placeable" nodeId="140208">
@@ -42673,7 +42673,11 @@
       <TransformGroup name="parkedCars" translation="-0.5 -0.1 -0.5" nodeId="149976">
         <TransformGroup name="parkedCar" translation="-1335 32.206 363" nodeId="149977"/>
         <TransformGroup name="parkedCar" translation="-1331.5 32.206 363" nodeId="149978"/>
+        <TransformGroup name="parkedCar" translation="-1328 32.206 363" nodeId="149979"/>
+        <TransformGroup name="parkedCar" translation="-1324.5 32.206 363" nodeId="149980"/>
         <TransformGroup name="parkedCar" translation="-1321 32.206 363" nodeId="149981"/>
+        <TransformGroup name="parkedCar" translation="-1317.5 32.206 363" nodeId="149982"/>
+        <TransformGroup name="parkedCar" translation="-1314 32.206 363" nodeId="149983"/>
       </TransformGroup>
     </TransformGroup>
   </Scene>

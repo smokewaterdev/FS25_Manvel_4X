@@ -19,25 +19,33 @@
     </storeData>
 
     <base>
-        <filename>$data/placeables/mapUS/sellingPoints/grainElevatorTriggers/grainElevatorTriggers.i3d</filename>
+        <filename>assets/manvelCoop/elevatorTriggersManvel.i3d</filename>
         <canBeDeleted>false</canBeDeleted>
     </base>
     <ai><updateAreas/></ai>
 
-    <!-- One of four placeables on GIANTS' trigger set for the mapUS grain elevator
-         (grainElevatorTriggers.i3d), which is laid out in the elevator model's own
-         coordinates. Each keeps only the nodes for its spot and deletes the rest:
-           spots 1 and 3, both spouts:       elevatorInputsBuyPoint.xml
-               (train spout 7.1 m: lime, fertilizer; truck spout 5.8 m: TMR, pig food)
-           spot 2, middle spout and grate:   elevatorStorage.xml (shifted 6.7 m along the lane)
-           spot 4, truck pit in the shed:    manvelCoop.xml
-         The other three sit exactly on the elevator's transform. The grain grates are
-         placed in map.i3d as references, so nothing here loads a second one. -->
+    <!-- One of four placeables on the trigger set for the mapUS grain elevator, laid out
+         in the elevator model's own coordinates. Bays from west to east:
+           bay 1, old train spout (7.1 m): lime, fertilizer, seed   elevatorInputsBuyPoint.xml
+           bay 2, middle spout (7.1 m):    TMR, pig food            elevatorInputsBuyPoint.xml
+           bay 3, truck spout (5.8 m) and the grate under it: storage   elevatorStorage.xml
+           bay 4, truck pit in the shed:   sell                     manvelCoop.xml
+         Grain sits on the east side by the bins, farm inputs on the west by the big
+         fertilizer bin. The sell pit uses GIANTS' grainElevatorTriggers.i3d as is. Storage
+         and inputs use a copy, assets/manvelCoop/elevatorTriggersManvel.i3d, which adds
+         node groups for bays 2 and 3 (GIANTS' set has nothing there); each placeable
+         deletes the groups it doesn't use. Lime, fertilizer, seed and feed share one
+         placeable on purpose: it inherits the old co-op lime station's uniqueId, and
+         existing saves delete preplaced placeables they don't already know. The grain
+         grates are placed in map.i3d as references, so nothing here loads a second one. -->
 
     <deletedNodes>
+        <deletedNode node="trainLoading"/>
+        <deletedNode node="trainUnloading"/>
         <deletedNode node="trailerLoading"/>
         <deletedNode node="trailerUnloading"/>
         <deletedNode node="teleportNode"/>
+        <deletedNode node="feedLoading"/>
     </deletedNodes>
 
     <placement useRandomYRotation="false" useManualYRotation="true"/>
@@ -46,11 +54,11 @@
     <indoorAreas/>
 
     <hotspots>
-        <hotspot type="UNLOADING" linkNode="unloadMarkerTrain" teleportNode="unloadMarkerTrain"/>
+        <hotspot type="UNLOADING" linkNode="unloadMarkerStorage" teleportNode="unloadMarkerStorage"/>
     </hotspots>
 
     <triggerMarkers>
-        <triggerMarker node="unloadMarkerTrain" filename="$data/shared/assets/marker/markerIconUnload.i3d" adjustToGround="true"/>
+        <triggerMarker node="unloadMarkerStorage" filename="$data/shared/assets/marker/markerIconUnload.i3d" adjustToGround="true"/>
     </triggerMarkers>
 
     <infoTrigger triggerNode="infoTrigger" showAllPlayers="true"/>
@@ -63,13 +71,13 @@
 
     <silo>
         <loadingStation supportsExtension="false">
-            <loadTrigger triggerNode="loadingTriggerTrain" dischargeNode="dischargeNodeTrain" fillLitersPerSecond="1500" fillTypeCategories="BULK">
-                <effectNode effectClass="PipeEffect" effectNode="pipeEffectTrain" materialType="pipe" fadeTime="0.5" maxBending="0" shapeScaleSpread="1 1 1 0" controlPoint="7.25 0 0 0"/>
-                <effectNode effectNode="pipeEffectSmokeTrain" materialType="unloadingSmoke" fadeTime="0.5"/>
+            <loadTrigger triggerNode="loadingTriggerStorage" dischargeNode="dischargeNodeStorage" fillLitersPerSecond="1500" fillTypeCategories="BULK">
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffectStorage" materialType="pipe" fadeTime="0.5" maxBending="0" shapeScaleSpread="1 1 1 0" controlPoint="6.25 0 0 0"/>
+                <effectNode effectNode="pipeEffectSmokeStorage" materialType="unloadingSmoke" fadeTime="0.5"/>
             </loadTrigger>
         </loadingStation>
         <unloadingStation supportsExtension="false">
-            <unloadTrigger exactFillRootNode="unloadNodeTrain" fillTypeCategories="BULK" fillTypesExclude="WOODCHIPS SUGARBEET_CUT SILAGE GRASS_WINDROW DRYGRASS_WINDROW STRAW CHAFF FORAGE"/>
+            <unloadTrigger exactFillRootNode="unloadNodeStorage" fillTypeCategories="BULK" fillTypesExclude="WOODCHIPS SUGARBEET_CUT SILAGE GRASS_WINDROW DRYGRASS_WINDROW STRAW CHAFF FORAGE"/>
         </unloadingStation>
         <storages perFarm="true">
             <!-- Storage fee: 4 cents a bushel a month (ND elevators run 3.5-5.5 cents;
@@ -77,7 +85,10 @@
              liter a month, over 3 in-game days a month = 0.000378 a liter a day.
              The game charges hourly and multiplies by the economy's cost
              multiplier, so this is the real rate on Hard. Base game: 0.005. -->
-            <storage fillTypeCategories="BULK" capacity="500000" costsPerFillLevelAndDay="0.000378" isExtension="false"/>
+            <!-- Capacity: 2,000,000 L per farm, about 56,800 bushels (base game 500,000,
+             GIANTS' default on all three maps). A believable share of a country elevator
+             for one farm's overflow; the real fee keeps home bins worth building. -->
+            <storage fillTypeCategories="BULK" capacity="2000000" costsPerFillLevelAndDay="0.000378" isExtension="false"/>
         </storages>
     </silo>
 
@@ -105,5 +116,19 @@
         <i3dMapping id="baleTrigger" node="0>3|5"/>
         <i3dMapping id="teleportNode" node="0>4"/>
         <i3dMapping id="infoTrigger" node="0>5"/>
+        <i3dMapping id="storageLoading" node="0>6"/>
+        <i3dMapping id="loadingTriggerStorage" node="0>6|0"/>
+        <i3dMapping id="dischargeNodeStorage" node="0>6|1"/>
+        <i3dMapping id="pipeEffectStorage" node="0>6|2|0"/>
+        <i3dMapping id="pipeEffectSmokeStorage" node="0>6|2|1"/>
+        <i3dMapping id="storageUnloading" node="0>7"/>
+        <i3dMapping id="unloadNodeStorage" node="0>7|0"/>
+        <i3dMapping id="unloadMarkerStorage" node="0>7|1"/>
+        <i3dMapping id="feedLoading" node="0>8"/>
+        <i3dMapping id="loadingTriggerFeed" node="0>8|0"/>
+        <i3dMapping id="dischargeNodeFeed" node="0>8|1"/>
+        <i3dMapping id="loadNodeAIFeed" node="0>8|2"/>
+        <i3dMapping id="pipeEffectFeed" node="0>8|3|0"/>
+        <i3dMapping id="pipeEffectSmokeFeed" node="0>8|3|1"/>
     </i3dMappings>
 </placeable>

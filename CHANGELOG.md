@@ -95,6 +95,25 @@ this section's contents under a new version heading (and bump
   0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
 
 ### Changed
+- **Co-op storage raised to 2,000,000 L per farm** (`assets/manvelCoop/elevatorStorage.xml`),
+  about 56,800 bushels, from the base game's 500,000 L (about 14,200). The
+  old cap was GIANTS' default, not sized for Manvel. 2,000,000 L is a
+  believable share of a country elevator for a grown farm's overflow; the
+  real storage fee (4 cents a bushel a month) still makes home bins pay off.
+  Map page and public-sites journal updated. **Save note:** capacity is
+  read from the map on load, so existing saves get the bigger storage.
+- **Co-op storage and feed swap bays** (`assets/manvelCoop/elevatorStorage.xml`,
+  `elevatorInputsBuyPoint.xml`, new `elevatorTriggersManvel.i3d` + `.shapes`;
+  storage grate moved in `map/map.i3d` in GE). Storage now dumps and
+  loads at the hopper spout next to the sell shed (bay 3), and TMR and
+  pig food load from the middle spout (bay 2). Grain is now on the east
+  side by the bins, inputs on the west by the big fertilizer bin, and
+  harvest trucks no longer cross the feed bay to store grain. GIANTS'
+  trigger set has no nodes at those positions, so storage and inputs use a
+  local copy with three node groups added (storage load and unload at bay
+  3, feed loading at bay 2); the sell pit keeps the vanilla file. Map page
+  and public-sites journal updated. **Save note:** same placeables and
+  uniqueIds, so stored grain carries over. Saves stay compatible.
 - **Less traffic, and a parking lot that isn't full** (`map/config/trafficSystem.xml`,
   `map/map.i3d`, `tools/traffic/build_parked_cars.py`). `maxNumVehicles`
   10 -> 4, after a local said 10 still felt like too much for these roads.
