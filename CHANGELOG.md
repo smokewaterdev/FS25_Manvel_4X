@@ -50,6 +50,15 @@ Changes since `0.9.4.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Added
+
+- **GE script to trim a field to an edited edge spline**
+  (`tools/geScripts/Manvel_TrimFieldToSpline.lua`). After a field's edge
+  spline is pulled in, it clears the field soil left between the old
+  outline and the new edge, repaints that area's texture, and rewrites the
+  field's `polygonPoints` from the spline. **Save compatibility:** a tool,
+  nothing in the map changes until it's run.
+
 ### Changed
 
 - **Website hero is the new loading-screen shot**

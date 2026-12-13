@@ -2326,7 +2326,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="482" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="-146.096 51.5048 -1310.59" rotation="-18.8464 -49.5229 -2.05505e-06" visibility="false" nodeId="483" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="751.781 63.8748 1424.65" rotation="148.778 -55.3935 -180" visibility="false" nodeId="483" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="485" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="58" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -18593,7 +18593,7 @@
       <ReferenceNode name="boxelder_stage03" translation="644.565 0.2879 2234.62" rotation="0 222.507 0" scale="0.905 0.905 0.905" referenceId="656" nodeId="55979"/>
       <ReferenceNode name="aspen_stage06_var02" translation="565.657 5.9105 2245.92" rotation="0 316.022 0" scale="0.8867 0.8867 0.8867" referenceId="683" nodeId="55983"/>
       <ReferenceNode name="oak_stage03" translation="574.897 4.7588 2245.67" rotation="0 25.7019 0" scale="1.1199 1.1199 1.1199" referenceId="662" nodeId="55987"/>
-      <ReferenceNode name="oak_stage05" translation="585.952 4.4903 2245.41" rotation="0 306.925 0" scale="1.1123 1.1123 1.1123" referenceId="650" nodeId="55993"/>
+      <ReferenceNode name="oak_stage05" translation="803.99 11.3484 1441.39" rotation="0 -53.075 0" scale="1.1123 1.1123 1.1123" referenceId="650" nodeId="55993"/>
       <ReferenceNode name="tiliaAmurensis_stage01" translation="595.665 4.4475 2245.8" rotation="0 153.236 0" scale="0.9185 0.9185 0.9185" referenceId="684" nodeId="55999"/>
       <ReferenceNode name="aspen_stage03" translation="605.806 0.7354 2245.06" rotation="0 116.338 0" scale="0.9029 0.9029 0.9029" referenceId="682" nodeId="56003"/>
       <ReferenceNode name="aspen_stage04" translation="614.537 0.2879 2245.04" rotation="0 115.734 0" scale="1.0036 1.0036 1.0036" referenceId="681" nodeId="56007"/>
@@ -29675,7 +29675,7 @@
       <ReferenceNode name="americanElm_stage03" translation="811 10.8833 1504" rotation="0 -48.7189 0" referenceId="670" nodeId="103133"/>
       <ReferenceNode name="aspen_stage05" translation="826 9.14786 1506" rotation="0 43.2958 0" referenceId="680" nodeId="103137"/>
       <ReferenceNode name="aspen_stage05" translation="827 9.42801 1494" rotation="0 -35.1613 0" referenceId="680" nodeId="103141"/>
-      <ReferenceNode name="americanElm_stage03" translation="772 11.2763 1456" rotation="0 4.06299 0" referenceId="670" nodeId="103145"/>
+      <ReferenceNode name="americanElm_stage03" translation="771.715 11.2763 1451.99" rotation="0 4.06299 0" referenceId="670" nodeId="103145"/>
       <ReferenceNode name="boxelder_stage01" translation="818 10.3891 1516" rotation="180 46.2492 -180" referenceId="691" nodeId="103149"/>
       <ReferenceNode name="shagbarkHickory_stage03" translation="159 12.8872 1664" rotation="180 81.2322 -180" referenceId="674" nodeId="103153"/>
       <ReferenceNode name="aspen_stage04" translation="156 12.1673 1673" rotation="180 -28.0023 180" referenceId="681" nodeId="103157"/>
@@ -30262,7 +30262,7 @@
       <ReferenceNode name="boxelder_stage02" translation="1525 11.9027 1756" rotation="180 28.3844 -180" referenceId="657" nodeId="105613"/>
       <ReferenceNode name="aspen_stage05" translation="709 7.58366 1905" rotation="0 -34.3915 0" referenceId="680" nodeId="105617"/>
       <ReferenceNode name="aspen_stage05" translation="716 7.57977 1897" rotation="0 40.3867 0" referenceId="680" nodeId="105621"/>
-      <ReferenceNode name="aspen_stage06_var02" translation="832 7.00389 1874" rotation="0 -66.7902 0" referenceId="683" nodeId="105625"/>
+      <ReferenceNode name="aspen_stage06_var02" translation="786.267 11.7244 1453.84" rotation="0 -66.7902 0" referenceId="683" nodeId="105625"/>
       <ReferenceNode name="tiliaAmurensis_stage03" translation="-1236 11.9728 1681" rotation="180 85.0669 -180" referenceId="692" nodeId="105629"/>
       <ReferenceNode name="boxelder_stage03" translation="837 9.56809 1886" rotation="180 -29.9243 180" referenceId="656" nodeId="105633"/>
       <ReferenceNode name="aspen_stage05" translation="826 8.25292 1882" rotation="0 50.4635 0" referenceId="680" nodeId="105637"/>
@@ -32872,7 +32872,7 @@
       <ReferenceNode name="tiliaAmurensis_stage02" translation="589.439 0.646 2168.41" rotation="0 222.695 0" scale="0.9174 0.9174 0.9174" referenceId="688" nodeId="116736"/>
       <ReferenceNode name="aspen_stage04" translation="595.473 0.367 2167.11" rotation="0 38.408 0" scale="1.1008 1.1008 1.1008" referenceId="681" nodeId="116740"/>
       <ReferenceNode name="americanElm_stage02" translation="609.893 0.288 2173.05" rotation="0 243.292 0" scale="1.0392 1.0392 1.0392" referenceId="685" nodeId="116744"/>
-      <ReferenceNode name="boxelder_stage03" translation="614.216 0.288 2168.28" rotation="0 220.978 0" scale="1.0634 1.0634 1.0634" referenceId="656" nodeId="116748"/>
+      <ReferenceNode name="boxelder_stage03" translation="792.825 11.8011 1447.74" rotation="180 -40.978 180" scale="1.0634 1.0634 1.0634" referenceId="656" nodeId="116748"/>
       <ReferenceNode name="oak_stage05" translation="590.756 0.668 2176.22" rotation="0 194.931 0" scale="0.8901 0.8901 0.8901" referenceId="650" nodeId="116752"/>
       <ReferenceNode name="shagbarkHickory_stage02" translation="598.562 0.379 2177.9" rotation="0 173.625 0" scale="1.029 1.029 1.029" referenceId="648" nodeId="116758"/>
       <ReferenceNode name="boxelder_stage02" translation="610.486 0.288 2176.02" rotation="0 177.243 0" scale="1.1165 1.1165 1.1165" referenceId="657" nodeId="116762"/>
@@ -43424,7 +43424,7 @@
         <TransformGroup name="parkedCar" translation="-1333.5 32.206 349" nodeId="151317"/>
       </TransformGroup>
     </TransformGroup>
-    <TransformGroup name="fieldEdgeSplines" visibility="false" nodeId="151318">
+    <TransformGroup name="fieldEdgeSplines" nodeId="151318">
       <Shape name="field1Edge" translation="-148.505 0 -1493.65" shapeId="373" nodeId="151319" castsShadows="false" receiveShadows="false"/>
       <Shape name="field2Edge" translation="95.8566 0 1549.04" shapeId="374" nodeId="151320" castsShadows="false" receiveShadows="false"/>
       <Shape name="field3Edge" translation="271.958 0 1554.76" shapeId="375" nodeId="151321" castsShadows="false" receiveShadows="false"/>
