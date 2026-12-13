@@ -61,7 +61,8 @@ Up in the far northeast corner (farmland 52) is a PlanET biogas plant with a bun
 
 - Feed it **silage, manure, liquid manure or cut sugar beets**. It produces electricity and methane, which are sold automatically, plus digestate to spread on your fields. Silage is cheap here, so the plant makes less power per load than the base game's: about a tenth from silage, a third from manure.
 - You can sell those inputs to the plant before you own it.
-- The plant can be bought on its own from its walk-up trigger, and farmland 52 can be bought separately.
+- Farmland 52 is the farmyard. Buying it (about $635,000) gets you the bunker silo, the machine hall, the manure tank, the site office and the yard lights, and you can sell any of them afterwards.
+- The plant itself is bought separately from its walk-up trigger, the way the sawmill is on the base US map.
 
 ## Homesteads
 

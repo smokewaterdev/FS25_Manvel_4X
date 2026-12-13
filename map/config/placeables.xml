@@ -68,7 +68,15 @@
     <placeable isPreplaced="true" uniqueId="preplaced_vehicleDealerWorkshop_8c9e4d2f1a6b47c093e5d8a2f4b7610c"/>
     <placeable isPreplaced="true" uniqueId="preplaced_hds9184M_placeable_ac403edfc9054c8a9374d6f793e67545" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_planET_bga250kw_16181bfac9324dbdbc76936c2ce2b4099"/>
-    <placeable isPreplaced="true" uniqueId="preplaced_bgaBunkerSilo_2dd40518e817b20fd6f793259f2702f81"/>
-    <placeable isPreplaced="true" uniqueId="preplaced_planET_bgaHall_343e003f8e64fe21445326262eed1d5e1"/>
-    <placeable isPreplaced="true" uniqueId="preplaced_liquidManureTank_09172fa3820eb8b6b9299c5d68033e6a3"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_bgaBunkerSilo_2dd40518e817b20fd6f793259f2702f81" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_planET_bgaHall_343e003f8e64fe21445326262eed1d5e1" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_liquidManureTank_09172fa3820eb8b6b9299c5d68033e6a3" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_72732e641b134a6892d380e171e41299" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_90a27b6c92524448a2e339728c5b44e1" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_24f311fe3e024c86bbc17d9961fae483" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_2449a7c7aea447ad8ada5284e0eacf99" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_garbageContainer01_7801736ca20d4cd99e3d04735e78d3a1" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_garbageContainer01_3cfa005c4dbd4865a533c139db922e96" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_garbageContainer01_22d036612d364d91898279a0f5c3129d" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_trailerHouse_6db5da3fa6e2453390155b0d657300d6" boughtWithFarmlandOverwrite="true"/>
 </placeables>

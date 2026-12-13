@@ -121,6 +121,27 @@ this section's contents under a new version heading (and bump
   0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
 
 ### Changed
+
+- **The biogas farmyard comes with its land** (`map/map.i3d`,
+  `map/config/placeables.xml`, `map/config/farmlands.xml`,
+  `tools/farmlandPricing/build_farmland_prices.py`). Buying farmland 52 now
+  gets you the bunker silo, the machine hall and the manure tank
+  (`boughtWithFarmlandOverwrite`, the pattern mapUS uses for its own biogas
+  site), plus the site office (the mapUS trailer house), four floodlights and
+  three garbage containers, which were scenery and are now preplaced
+  placeables. All of it can be sold once owned. The plant itself stays
+  standalone and bought on its own, so selling silage and manure to it
+  before purchase still works. The trailer house is a farmhouse-type
+  placeable, so owning it adds a farm icon and a sleep spot. The road lamp
+  and electrical box are off the parcel or have no placeable XML and stay
+  scenery. Farmland 52 is priced for what comes with it: about $635,000
+  (priceScale 18.651) instead of $34,000 for 2.1 ha, so buying the land and
+  selling the buildings isn't free money. The pricing tool gained an
+  `IMPROVEMENTS` table so a rerun keeps that. **Save note: new careers
+  only.** An existing save deletes preplaced placeables it doesn't already
+  know, so the office, lights and bins won't appear there, and the
+  bought-with-land change may not apply to the three buildings already in
+  it.
 - **Much bigger AutoDrive starter network** (`AutoDrive_init_config.xml`):
   4,738 waypoints and 52 markers, up from 3,864 and 17. Routes now reach
   fields across the map (markers named by field and side, grouped by tens),

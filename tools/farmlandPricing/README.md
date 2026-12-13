@@ -14,7 +14,13 @@ attribute on each `<farmland>` line, including `defaultFarmProperty`.
 Rerun with `python3 build_farmland_prices.py` (needs Pillow + numpy) whenever:
 
 - `soilMap.png` changes (a rerun of `build_soil_map.py`, or hand painting), or
-- the real-world comp prices baked into `CLASS_ACRE_PRICE` should be updated.
+- the real-world comp prices baked into `CLASS_ACRE_PRICE` should be updated, or
+- buildings that come with a parcel change (`IMPROVEMENTS`).
+
+`IMPROVEMENTS` adds the value of buildings bought with a parcel
+(`boughtWithFarmlandOverwrite="true"` in `map/config/placeables.xml`) on top of
+its soil price. FS25 prices land by area alone, so without it free buildings
+are free money. Currently only farmland 52, the biogas yard.
 
 Price changes reach new careers only: a save keeps its own land prices.
 

@@ -71,6 +71,20 @@ BASE_ACRE_PRICE = CLASS_ACRE_PRICE[1]
 CLASS_MULT = {c: round(p / BASE_ACRE_PRICE, 3) for c, p in CLASS_ACRE_PRICE.items()}
 PRICE_PER_HA = round(BASE_ACRE_PRICE * 2.47105)
 
+# Buildings that come with a parcel: preplaced placeables flagged
+# boughtWithFarmlandOverwrite="true" in map/config/placeables.xml. A farmland's
+# price is area x pricePerHa x priceScale (nothing in the FS25 LuaDoc adds the
+# buildings on it), so a parcel whose buildings come free is a money exploit:
+# buy the land, sell the buildings. Their value, in dollars, is added on top of
+# the soil price here. Store prices for now; tune against what the buildings
+# actually sell for in game.
+IMPROVEMENTS = {
+    # Biogas site: bunker silo 140,000, bgaHall 340,000, manure tank 65,000,
+    # trailer house 55,000, 4 floodlights 800, 3 garbage containers 300.
+    # The bga250kw plant is standalone (bought on its own), so not included.
+    52: 601_100,
+}
+
 
 def mercator_y(lat):
     return math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
@@ -120,7 +134,9 @@ def compute_scales():
             continue
         classes = soil[m]
         frac = {c: (classes == c).sum() / n for c in range(4)}
-        scales[int(fid)] = round(sum(frac[c] * CLASS_MULT[c] for c in range(4)), 3)
+        soil_scale = sum(frac[c] * CLASS_MULT[c] for c in range(4))
+        area_ha = n / 10_000  # 1 m/px
+        scales[int(fid)] = round(soil_scale + IMPROVEMENTS.get(int(fid), 0) / (area_ha * PRICE_PER_HA), 3)
         real_coverage[int(fid)] = round(100 * coverage[m].mean(), 1)
     return scales, real_coverage
 
