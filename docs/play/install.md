@@ -45,7 +45,7 @@ Precision Farming needs the PF Configurator on Manvel. Manvel is a 4X map, and i
 
 ### AutoDrive
 
-Not required, but Manvel ships a starter AutoDrive network: routes from the home farm and starting fields to the co-op, the Farmers Market, the barge and the dealership. When you start a new save, AutoDrive asks whether to generate a network. **Say no** and ours loads. Say yes and AutoDrive builds its own from the road splines, shortcuts across half the county included.
+Not required, but Manvel ships a starter AutoDrive network: routes from the home farm to the starting fields and most of the others, the empty farmyards, the co-op, the Market and Stockyard, the barge, the biogas plant and the dealership. When you start a new save, AutoDrive asks whether to generate a network. **Say no** and ours loads. Say yes and AutoDrive builds its own from the road splines, shortcuts across half the county included.
 
 ## Troubleshooting
 

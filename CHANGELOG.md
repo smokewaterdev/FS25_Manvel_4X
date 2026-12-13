@@ -122,6 +122,17 @@ this section's contents under a new version heading (and bump
 
 ### Changed
 
+- **New map preview and loading screen** (`preview.dds`). The loading screen
+  is the bottom 16:9 strip of the square preview, so it's now an aerial of a
+  farmstead in autumn at sunrise, the barn and bins in the trees with the
+  flat fields running to the horizon. The sky above it is a smooth gradient
+  for the map-select tile. Same format as before (2048 square, DXT1, 12
+  mipmaps). **Save compatibility:** no effect on saves.
+- **Website: Market and Stockyard, AutoDrive coverage.** The map page,
+  How real is it and the public-sites journal describe the animal dealer and
+  the scenery barns, and the install page lists what the bigger AutoDrive
+  network reaches. **Save compatibility:** website only.
+
 - **The biogas farmyard comes with its land** (`map/map.i3d`,
   `map/config/placeables.xml`, `map/config/farmlands.xml`,
   `tools/farmlandPricing/build_farmland_prices.py`). Buying farmland 52 now

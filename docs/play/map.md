@@ -47,9 +47,15 @@ The grain elevator in town, and the place for inputs. Trucks run one way through
 
 Down at the river. It takes field crops, and the lime station next to it loads **loose solid lime and solid fertilizer** straight into your spreader at 20% under list price. Nobody actually ships grain by barge from this stretch of the Red River; we put it in because it's fun.
 
-### Farmers Market
+### Market and Stockyard
 
-The vanilla US Farmers Market: pallets, bales and loose loads of specialty crops and products. It has its own parking lot, where the town traffic parks: a few cars, not a full lot. The hives along the tree line are a nod to North Dakota being the country's top honey state; they're scenery, so bring your own hives if you want honey.
+The vanilla US Farmers Market (the game still calls it that), rebuilt with a stockyard beside it.
+
+- **The market** takes pallets, bales and loose loads of specialty crops and products.
+- **The animal dealer** is at the cow barn's loading side, under the animal marker. Buy and sell cows, pigs, sheep and horses there, the same list as the base-game dealers. Back a livestock trailer up to the marker to load.
+- The cow barn and pig barn are scenery: there are no animals in them and they can't be bought.
+- Town traffic parks five cars on the gravel between the two barns.
+- The hives along the tree line are a nod to North Dakota being the country's top honey state. They're scenery too, so bring your own hives if you want honey.
 
 ### Vehicle dealer
 

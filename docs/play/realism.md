@@ -50,7 +50,7 @@ The game needs places to sell, buy and fix things. The real Manvel area doesn't 
 |---|---|
 | **Manvel Cooperative** | Valley towns have a co-op elevator with an agronomy side for seed, chemicals, bulk lime, anhydrous and propane. This one is invented. |
 | **Grain barge terminal** | Nobody ships grain by barge from this stretch of the Red River. It's there because it's fun. |
-| **Farmers Market** | The base-game market. The hives along the tree line are a nod to North Dakota leading the country in honey. |
+| **Market and Stockyard** | The base-game market, with an animal dealer at a scenery cow barn. In the Valley, animals change hands at sale barns, not the elevator. The hives along the tree line are a nod to North Dakota leading the country in honey. |
 | **Manvel Implement** | Invented dealer, real choice of brand: Case IH covers this part of the state. |
 | **Biogas plant** | The site is invented. The idea isn't: Grand Forks County raises about 30,000 hogs in a few big barns, and Grand Forks runs a biorefinery on ag byproducts. |
 | **River bridge** | Fictional, so the two halves of the map connect. |

@@ -18,7 +18,7 @@ Manvel starts you with one established grain farm, but it's a sandbox: players b
 |---|---|---|
 | Grain barge | Bulk grain export | Cheap bulk lime and dry fertilizer |
 | Manvel Cooperative | Grain, grain storage and farm inputs | Fuel, propane, anhydrous, chemicals, seed, feed, bulk lime |
-| Farmers Market | Specialty crops and products | Pallets and bales |
+| Market and Stockyard | Specialty crops and products | Pallets and bales, buying and selling animals |
 | Vehicle dealer | Buying and selling machinery | Repair, customizing, paint |
 
 All four are invented businesses. The realism is in the choices around them, like a Case IH dealer because Case IH covers this part of the state, not in pretending they exist.
@@ -37,9 +37,10 @@ All four are invented businesses. The realism is in the choices around them, lik
 - **The co-op became a real elevator, and the last required mod went with it** (0.9.3). Grain Silo System only furnished the co-op's silo model, which isn't much of a reason to stop the map loading without it. The co-op is now the base game's mapUS grain elevator, run on GIANTS' own trigger set for that model, split by spot along the drive-through: a sell pit in the shed, storage at the hopper spout beside it, and inputs off the other two spouts. (Until 0.9.4 storage had the middle spout and feed the hopper spout. Swapping them put both grain jobs side by side at the shed end, by the grain bins, and all the farm inputs at the west end by the big fertilizer bin. GIANTS' trigger set has no nodes at those two bays, so the co-op now runs storage and inputs on a local copy of it with two node groups added.)
 - **Storage at the elevator.** Real co-ops store grain for their members, so the co-op does too: 2,000,000 L per farm (about 56,800 bushels; it was the base game's 500,000 until 0.9.4), for anything bulk except forage and woodchips. It's the one co-op service that only appears in new careers; existing saves drop preplaced placeables they've never seen.
 - **The lime silo moved under a spout.** The Lime Station building at the co-op is gone. Lime and fertilizer, and now bulk seed, load from the elevator's west spout, which sits high enough for spreaders with tall covers.
-- **Feed, not livestock.** TMR and pig food load from the middle spout, because a co-op's feed side is believable. Buying and selling animals isn't: in the Valley that happens at sale barns and on contract, not at the elevator. An animal dealer, if one comes, gets its own lot.
+- **Feed, not livestock.** TMR and pig food load from the middle spout, because a co-op's feed side is believable. Buying and selling animals isn't: in the Valley that happens at sale barns and on contract, not at the elevator. The animal dealer went to the market instead (below).
 - **Anhydrous got its own tank.** It started as a second trigger on the propane tanks; now it's a separate bulk tank beside propane, relabelled for NH3, in its own bollarded bay.
 - **Two scales for a one-way yard.** Every truck weighs twice, loaded and empty. Trucks loop through the yard in one direction, so there's a scale on the way in and another on the way out.
+- **The market became the Market and Stockyard** (0.9.4). Players asked for an animal dealer, and a sale barn fits beside a market better than at an elevator. The base game's dealer lots are huge (the one on Riverbend Springs would swallow a Manvel yard), so this one is built from base-game parts: a brandless cow barn and pig barn as scenery, solar panels removed, with the dealer on the cow barn's own trailer loading trigger. GIANTS sized that trigger for livestock trailers, so it fits a trailer without guesswork. The market's parking lot used to run across the cow barn's loading bays, with one car parked on the dealer's trigger; it moved to the gravel between the barns.
 - **A tank yard you'd pass an inspection with.** The herbicide and liquid fertilizer tanks, plus a third tank for looks, stand inside a low concrete containment wall, with a curbed load pad in front where the sprayer or tender parks, draining to a sump. That's how real retailers keep a spill out of the ditch: tanks in a diked area, loading on a pad that drains to a sump. The co-op still sells only the two products; the third tank is scenery.
 
 ## Still on the list
@@ -48,5 +49,5 @@ Ideas, not promises:
 
 - Barge terminal: a truck scale and probe, a proper one-way truck lane, waterfront detail.
 - Co-op: a small office.
-- Farmers Market: a packing shed with a loading dock, vendor stalls, a seasonal overflow lot.
+- Market and Stockyard: a packing shed with a loading dock, vendor stalls, sale-day pens by the barns.
 - Dealer: display rows, a delivery apron, a wash bay, a small test plot.
