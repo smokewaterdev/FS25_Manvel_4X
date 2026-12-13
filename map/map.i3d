@@ -3057,66 +3057,68 @@
         </TransformGroup>
         <TransformGroup name="field6" translation="611.549 0 1045.67" nodeId="724">
           <TransformGroup name="polygonPoints" nodeId="725">
-            <TransformGroup name="point1" translation="-127.145 0 -431.553" nodeId="726"/>
-            <TransformGroup name="point2" translation="-23.6402 0 -406.747" nodeId="727"/>
-            <TransformGroup name="point3" translation="-15.4912 0 -404.334" nodeId="728"/>
-            <TransformGroup name="point4" translation="-7.81619 0 -401.155" nodeId="729"/>
-            <TransformGroup name="point5" translation="-0.524186 0 -397.19" nodeId="730"/>
-            <TransformGroup name="point6" translation="6.31081 0 -392.483" nodeId="731"/>
-            <TransformGroup name="point7" translation="12.5998 0 -387.095" nodeId="732"/>
-            <TransformGroup name="point8" translation="18.3118 0 -381.048" nodeId="733"/>
-            <TransformGroup name="point9" translation="23.3248 0 -374.477" nodeId="734"/>
-            <TransformGroup name="point10" translation="27.7158 0 -367.255" nodeId="735"/>
-            <TransformGroup name="point11" translation="134.51 0 -168.714" nodeId="736"/>
-            <TransformGroup name="point12" translation="143.256 0 -151.367" nodeId="737"/>
-            <TransformGroup name="point13" translation="151.02 0 -133.689" nodeId="738"/>
-            <TransformGroup name="point14" translation="157.841 0 -115.609" nodeId="739"/>
-            <TransformGroup name="point15" translation="163.678 0 -97.2326" nodeId="740"/>
-            <TransformGroup name="point16" translation="168.57 0 -78.4236" nodeId="741"/>
-            <TransformGroup name="point17" translation="177.88 0 -38.2776" nodeId="742"/>
-            <TransformGroup name="point18" translation="182.357 0 -17.0556" nodeId="743"/>
-            <TransformGroup name="point19" translation="185.976 0 4.31642" nodeId="744"/>
-            <TransformGroup name="point20" translation="188.743 0 25.8524" nodeId="745"/>
-            <TransformGroup name="point21" translation="190.64 0 47.4224" nodeId="746"/>
-            <TransformGroup name="point22" translation="206.897 0 287.3" nodeId="747"/>
-            <TransformGroup name="point23" translation="207.607 0 303.392" nodeId="748"/>
-            <TransformGroup name="point24" translation="207.559 0 319.415" nodeId="749"/>
-            <TransformGroup name="point25" translation="206.758 0 335.438" nodeId="750"/>
-            <TransformGroup name="point26" translation="205.206 0 351.379" nodeId="751"/>
-            <TransformGroup name="point27" translation="202.88 0 367.402" nodeId="752"/>
-            <TransformGroup name="point28" translation="201.035 0 380.502" nodeId="753"/>
-            <TransformGroup name="point29" translation="197.641 0 404.598" nodeId="754"/>
-            <TransformGroup name="point30" translation="124.875 0 409.3" nodeId="755"/>
-            <TransformGroup name="point31" translation="-55.9092 0 420.98" nodeId="756"/>
-            <TransformGroup name="point32" translation="-58.9162 0 323.205" nodeId="757"/>
-            <TransformGroup name="point33" translation="-59.7062 0 317.113" nodeId="758"/>
-            <TransformGroup name="point34" translation="-61.7612 0 311.01" nodeId="759"/>
-            <TransformGroup name="point35" translation="-64.9692 0 305.421" nodeId="760"/>
-            <TransformGroup name="point36" translation="-69.2002 0 300.563" nodeId="761"/>
-            <TransformGroup name="point37" translation="-74.2992 0 296.619" nodeId="762"/>
-            <TransformGroup name="point38" translation="-80.0682 0 293.74" nodeId="763"/>
-            <TransformGroup name="point39" translation="-86.2862 0 292.033" nodeId="764"/>
-            <TransformGroup name="point40" translation="-92.4242 0 291.584" nodeId="765"/>
-            <TransformGroup name="point41" translation="-129.696 0 292.501" nodeId="766"/>
-            <TransformGroup name="point42" translation="-134.004 0 292.184" nodeId="767"/>
-            <TransformGroup name="point43" translation="-137.884 0 291.112" nodeId="768"/>
-            <TransformGroup name="point44" translation="-141.468 0 289.309" nodeId="769"/>
-            <TransformGroup name="point45" translation="-144.629 0 286.842" nodeId="770"/>
-            <TransformGroup name="point46" translation="-147.246 0 283.804" nodeId="771"/>
-            <TransformGroup name="point47" translation="-149.214 0 280.317" nodeId="772"/>
-            <TransformGroup name="point48" translation="-150.46 0 276.519" nodeId="773"/>
-            <TransformGroup name="point49" translation="-150.974 0 272.245" nodeId="774"/>
-            <TransformGroup name="point50" translation="-165.03 0 -401.186" nodeId="775"/>
-            <TransformGroup name="point51" translation="-164.621 0 -406.962" nodeId="776"/>
-            <TransformGroup name="point52" translation="-163.226 0 -412.331" nodeId="777"/>
-            <TransformGroup name="point53" translation="-160.878 0 -417.355" nodeId="778"/>
-            <TransformGroup name="point54" translation="-157.66 0 -421.861" nodeId="779"/>
-            <TransformGroup name="point55" translation="-153.663 0 -425.719" nodeId="780"/>
-            <TransformGroup name="point56" translation="-149.035 0 -428.785" nodeId="781"/>
-            <TransformGroup name="point57" translation="-143.922 0 -430.964" nodeId="782"/>
-            <TransformGroup name="point58" translation="-138.488 0 -432.18" nodeId="783"/>
-            <TransformGroup name="point59" translation="-132.93 0 -432.392" nodeId="784"/>
-            <TransformGroup name="point60" translation="-127.145 0 -431.553" nodeId="785"/>
+            <TransformGroup name="point1" translation="-127.145 0 -431.553" nodeId="170372"/>
+            <TransformGroup name="point2" translation="-23.6402 0 -406.747" nodeId="170373"/>
+            <TransformGroup name="point3" translation="-15.4912 0 -404.334" nodeId="170374"/>
+            <TransformGroup name="point4" translation="-7.81616 0 -401.155" nodeId="170375"/>
+            <TransformGroup name="point5" translation="-0.52417 0 -397.19" nodeId="170376"/>
+            <TransformGroup name="point6" translation="6.31079 0 -392.483" nodeId="170377"/>
+            <TransformGroup name="point7" translation="12.5998 0 -387.095" nodeId="170378"/>
+            <TransformGroup name="point8" translation="18.3118 0 -381.048" nodeId="170379"/>
+            <TransformGroup name="point9" translation="23.3248 0 -374.477" nodeId="170380"/>
+            <TransformGroup name="point10" translation="27.7158 0 -367.255" nodeId="170381"/>
+            <TransformGroup name="point11" translation="134.51 0 -168.714" nodeId="170382"/>
+            <TransformGroup name="point12" translation="143.256 0 -151.367" nodeId="170383"/>
+            <TransformGroup name="point13" translation="151.02 0 -133.689" nodeId="170384"/>
+            <TransformGroup name="point14" translation="157.841 0 -115.609" nodeId="170385"/>
+            <TransformGroup name="point15" translation="163.678 0 -97.2326" nodeId="170386"/>
+            <TransformGroup name="point16" translation="168.57 0 -78.4236" nodeId="170387"/>
+            <TransformGroup name="point17" translation="177.88 0 -38.2776" nodeId="170388"/>
+            <TransformGroup name="point18" translation="182.357 0 -17.0555" nodeId="170389"/>
+            <TransformGroup name="point19" translation="185.976 0 4.31641" nodeId="170390"/>
+            <TransformGroup name="point20" translation="188.743 0 25.8524" nodeId="170391"/>
+            <TransformGroup name="point21" translation="190.64 0 47.4224" nodeId="170392"/>
+            <TransformGroup name="point22" translation="206.897 0 287.3" nodeId="170393"/>
+            <TransformGroup name="point23" translation="207.607 0 303.392" nodeId="170394"/>
+            <TransformGroup name="point24" translation="207.559 0 319.415" nodeId="170395"/>
+            <TransformGroup name="point25" translation="206.758 0 335.438" nodeId="170396"/>
+            <TransformGroup name="point26" translation="205.206 0 351.379" nodeId="170397"/>
+            <TransformGroup name="point27" translation="200.774 0 382.356" nodeId="170398"/>
+            <TransformGroup name="point28" translation="195.674 0 384.536" nodeId="170399"/>
+            <TransformGroup name="point29" translation="185.841 0 388.198" nodeId="170400"/>
+            <TransformGroup name="point30" translation="176.008 0 392.513" nodeId="170401"/>
+            <TransformGroup name="point31" translation="168.141 0 395.672" nodeId="170402"/>
+            <TransformGroup name="point32" translation="146.508 0 405.357" nodeId="170403"/>
+            <TransformGroup name="point33" translation="138.642 0 408.41" nodeId="170404"/>
+            <TransformGroup name="point34" translation="-55.9092 0 420.98" nodeId="170405"/>
+            <TransformGroup name="point35" translation="-58.9162 0 323.205" nodeId="170406"/>
+            <TransformGroup name="point36" translation="-59.7062 0 317.113" nodeId="170407"/>
+            <TransformGroup name="point37" translation="-61.7612 0 311.01" nodeId="170408"/>
+            <TransformGroup name="point38" translation="-64.9692 0 305.421" nodeId="170409"/>
+            <TransformGroup name="point39" translation="-69.2002 0 300.563" nodeId="170410"/>
+            <TransformGroup name="point40" translation="-74.2992 0 296.619" nodeId="170411"/>
+            <TransformGroup name="point41" translation="-80.0682 0 293.74" nodeId="170412"/>
+            <TransformGroup name="point42" translation="-86.2862 0 292.033" nodeId="170413"/>
+            <TransformGroup name="point43" translation="-92.4242 0 291.584" nodeId="170414"/>
+            <TransformGroup name="point44" translation="-129.696 0 292.501" nodeId="170415"/>
+            <TransformGroup name="point45" translation="-134.004 0 292.184" nodeId="170416"/>
+            <TransformGroup name="point46" translation="-137.884 0 291.112" nodeId="170417"/>
+            <TransformGroup name="point47" translation="-141.468 0 289.309" nodeId="170418"/>
+            <TransformGroup name="point48" translation="-144.629 0 286.842" nodeId="170419"/>
+            <TransformGroup name="point49" translation="-147.246 0 283.804" nodeId="170420"/>
+            <TransformGroup name="point50" translation="-149.214 0 280.317" nodeId="170421"/>
+            <TransformGroup name="point51" translation="-150.46 0 276.519" nodeId="170422"/>
+            <TransformGroup name="point52" translation="-150.974 0 272.245" nodeId="170423"/>
+            <TransformGroup name="point53" translation="-165.03 0 -401.186" nodeId="170424"/>
+            <TransformGroup name="point54" translation="-164.621 0 -406.962" nodeId="170425"/>
+            <TransformGroup name="point55" translation="-163.226 0 -412.331" nodeId="170426"/>
+            <TransformGroup name="point56" translation="-160.878 0 -417.355" nodeId="170427"/>
+            <TransformGroup name="point57" translation="-157.66 0 -421.861" nodeId="170428"/>
+            <TransformGroup name="point58" translation="-153.663 0 -425.719" nodeId="170429"/>
+            <TransformGroup name="point59" translation="-149.035 0 -428.785" nodeId="170430"/>
+            <TransformGroup name="point60" translation="-143.922 0 -430.964" nodeId="170431"/>
+            <TransformGroup name="point61" translation="-138.488 0 -432.18" nodeId="170432"/>
+            <TransformGroup name="point62" translation="-132.93 0 -432.392" nodeId="170433"/>
           </TransformGroup>
           <TransformGroup name="nameIndicator" translation="21.9135 0 149.926" nodeId="786">
             <Note name="Note" nodeId="787" text="field6&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
@@ -43424,7 +43426,7 @@
         <TransformGroup name="parkedCar" translation="-1333.5 32.206 349" nodeId="151317"/>
       </TransformGroup>
     </TransformGroup>
-    <TransformGroup name="fieldEdgeSplines" nodeId="151318">
+    <TransformGroup name="fieldEdgeSplines" visibility="false" nodeId="151318">
       <Shape name="field1Edge" translation="-148.505 0 -1493.65" shapeId="373" nodeId="151319" castsShadows="false" receiveShadows="false"/>
       <Shape name="field2Edge" translation="95.8566 0 1549.04" shapeId="374" nodeId="151320" castsShadows="false" receiveShadows="false"/>
       <Shape name="field3Edge" translation="271.958 0 1554.76" shapeId="375" nodeId="151321" castsShadows="false" receiveShadows="false"/>

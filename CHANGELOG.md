@@ -59,6 +59,18 @@ this section's contents under a new version heading (and bump
   field's `polygonPoints` from the spline. **Save compatibility:** a tool,
   nothing in the map changes until it's run.
 
+### Fixed
+
+- **Field 34 no longer runs into the brush by the river** (`map/map.i3d`,
+  `map/data/`). Its outline (GE `field6`) cut a corner of about 650 m2 through a
+  strip of brush and trees, so field soil lay under the bushes. The edge
+  spline was pulled in along the field side of the brush, the soil there
+  cleared and grassed with the new trim script, the field's outline
+  rewritten to match (62 points, 24.5 ha), and the edge redone with the
+  fix script. It was the only place on the map with brush on field soil.
+  **Save compatibility:** new careers only; an existing save keeps its own
+  field soil and outline.
+
 ### Changed
 
 - **Website hero is the new loading-screen shot**
