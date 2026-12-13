@@ -56,6 +56,10 @@ this section's contents under a new version heading (and bump
   (`docs/assets/images/hero-farmstead.jpg`): the autumn farmstead aerial at
   sunrise that 0.9.4.0 made the map preview, at full 1920 x 1080. Same
   filename, so no page changes. **Save compatibility:** website only.
+- **Website: photos of the co-op, the Market and Stockyard and the biogas
+  yard** on the map page (`docs/assets/images/coop-yard.jpg`,
+  `market-stockyard.jpg`, `biogas-yard.jpg`). **Save compatibility:**
+  website only.
 
 ## [0.9.4.0] - 2026-12-13
 
