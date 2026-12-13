@@ -52,12 +52,13 @@ this section's contents under a new version heading (and bump
 
 ### Added
 - **Market and Stockyard: an animal dealer at the Farmers Market.** The
-  market was reorganized with a brandless cow barn and pig barn (scenery,
-  not working husbandries), and an animal loading trigger in the yard
-  (`isDealer`, cows, pigs, sheep and horses) with the animal marker. Buy
-  and sell animals there and load trailers at the barns. Built like
-  mapUS's dealer from base-game parts; no new mod. Map node, not a
-  placeable, so it should also appear in existing saves.
+  market was reorganized with a brandless cow barn and pig barn,
+  imported into `map.i3d` as scenery (not working husbandries) with
+  their solar panels removed. The dealer (`isDealer`, cows, pigs, sheep
+  and horses, the same list as the base maps) sits on the cow barn's own
+  trailer loading trigger, with the animal marker. Built like mapUS's
+  dealer from base-game parts; no new mod. Map node, not a placeable, so
+  it should also appear in existing saves.
 - **A second truck scale at the barge and another floodlight at the
   dealership** (`map/map.i3d`, `map/config/placeables.xml`), each a working
   preplaced placeable with its own `uniqueId`. **New careers only:** an

@@ -796,6 +796,7 @@
     <File fileId="878" filename="$data/shaders/vertexPaintShader.xml"/>
     <File fileId="858" filename="$data/shared/assets/lights/terraLed/fluorescentTube50W.i3d"/>
     <File fileId="644" filename="$data/shared/assets/marker/markerIconShopping.i3d"/>
+    <File fileId="945" filename="$data/shared/assets/marker/markerIconAnimals.i3d"/>
     <File fileId="698" filename="$data/shared/default_normal.png"/>
     <File fileId="699" filename="$data/shared/default_specular.dds"/>
     <File fileId="864" filename="$data/shared/fakeWater_diffuse.png"/>
@@ -38967,9 +38968,6 @@
         <ReferenceNode name="floodLight1" translation="-10.3444 0.0716057 -17.4546" rotation="0 46.2663 0" referenceId="787" nodeId="141439"/>
       </TransformGroup>
       <TransformGroup name="farmersMarket" translation="-1320.67 32.5507 333.832" nodeId="141455">
-        <TransformGroup name="animalDealer" translation="-15.6 -0.344475 20.7" nodeId="141456">
-          <Shape name="animalLoadingTriggerDealer" translation="0 1.5 0" scale="3 3 3" shapeId="1" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x110000" nodeId="141457" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="42"/>
-        </TransformGroup>
         <ReferenceNode name="flowerPot04" translation="4.85828 -0.344475 35.97" rotation="0 70.2567 0" referenceId="815" nodeId="141474"/>
         <ReferenceNode name="flowerpot01" translation="22.0555 -0.344475 30.8729" rotation="0 66.6311 0" referenceId="816" nodeId="141501"/>
         <ReferenceNode name="flowerStand" translation="21.0693 -0.351135 -19.3457" rotation="0 53.9218 0" referenceId="817" nodeId="141536"/>
@@ -39490,7 +39488,9 @@
           </TransformGroup>
           <TransformGroup name="storage" nodeId="144669">
             <Shape name="loadingTrigger" translation="12.1676 1.67606 -0.799036" shapeId="154" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x110000" nodeId="144670" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="44"/>
-            <TransformGroup name="markerAnimals" translation="12.0155 0 -0.799036" nodeId="144671"/>
+            <TransformGroup name="markerAnimals" translation="12.0155 0 -0.799036" nodeId="144671">
+              <ReferenceNode name="markerIconAnimals" referenceId="945" nodeId="169793"/>
+            </TransformGroup>
             <TransformGroup name="teleportNode" translation="-11.75 0 -7" nodeId="144672"/>
           </TransformGroup>
           <TransformGroup name="straw" nodeId="144673">
@@ -44180,18 +44180,18 @@
     <UserAttribute nodeId="141370">
       <Attribute name="collisionHeight" type="float" value="4"/>
     </UserAttribute>
-    <UserAttribute nodeId="141457">
-      <Attribute name="animalTypes" type="string" value="pig sheep cow horse"/>
-      <Attribute name="isDealer" type="boolean" value="true"/>
-      <Attribute name="onCreate" type="scriptCallback" value="AnimalLoadingTrigger.onCreate"/>
-      <Attribute name="title" type="string" value="animals_dealer"/>
-    </UserAttribute>
     <UserAttribute nodeId="141550">
       <Attribute name="aiSplines" type="string" value="2"/>
       <Attribute name="boughtWithFarmlandOverwrite" type="boolean" value="false"/>
       <Attribute name="onCreate" type="scriptCallback" value="Placeable.onCreate"/>
       <Attribute name="uniqueId" type="string" value="preplaced_farmersMarketUS_07fb6668108bab15be4fd552e16031554"/>
       <Attribute name="xmlFilename" type="string" value="$data/placeables/mapUS/farmersMarketUS/farmersMarketUS.xml"/>
+    </UserAttribute>
+    <UserAttribute nodeId="144670">
+      <Attribute name="animalTypes" type="string" value="pig sheep cow horse"/>
+      <Attribute name="isDealer" type="boolean" value="true"/>
+      <Attribute name="onCreate" type="scriptCallback" value="AnimalLoadingTrigger.onCreate"/>
+      <Attribute name="title" type="string" value="animals_dealer"/>
     </UserAttribute>
     <UserAttribute nodeId="144677">
       <Attribute name="animalType" type="string" value="cow"/>
