@@ -50,6 +50,13 @@ Changes since `0.9.4.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Changed
+
+- **Website hero is the new loading-screen shot**
+  (`docs/assets/images/hero-farmstead.jpg`): the autumn farmstead aerial at
+  sunrise that 0.9.4.0 made the map preview, at full 1920 x 1080. Same
+  filename, so no page changes. **Save compatibility:** website only.
+
 ## [0.9.4.0] - 2026-12-13
 
 ### Added
