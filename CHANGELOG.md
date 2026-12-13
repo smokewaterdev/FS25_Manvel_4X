@@ -50,20 +50,15 @@ Changes since `0.9.4.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
-### Changed
-
-- **Website hero is the new loading-screen shot**
-  (`docs/assets/images/hero-farmstead.jpg`): the autumn farmstead aerial at
-  sunrise that 0.9.4.0 made the map preview, at full 1920 x 1080. Same
-  filename, so no page changes. **Save compatibility:** website only.
-- **Website: photos of the co-op, the Market and Stockyard and the biogas
-  yard** on the map page (`docs/assets/images/coop-yard.jpg`,
-  `market-stockyard.jpg`, `biogas-yard.jpg`). **Save compatibility:**
-  website only.
-
 ## [0.9.4.0] - 2026-12-13
 
 ### Added
+- **GE script to trim a field to an edited edge spline**
+  (`tools/geScripts/Manvel_TrimFieldToSpline.lua`). After a field's edge
+  spline is pulled in, it clears the field soil left between the old
+  outline and the new edge, repaints that area's texture, and rewrites the
+  field's `polygonPoints` from the spline. **Save compatibility:** a tool,
+  nothing in the map changes until it's run.
 - **Market and Stockyard: an animal dealer at the Farmers Market.** The
   market was reorganized with a brandless cow barn and pig barn,
   imported into `map.i3d` as scenery (not working husbandries) with
@@ -135,6 +130,14 @@ this section's contents under a new version heading (and bump
 
 ### Changed
 
+- **Website hero is the new loading-screen shot**
+  (`docs/assets/images/hero-farmstead.jpg`): the autumn farmstead aerial at
+  sunrise, the same shot as the new map preview, at full 1920 x 1080. Same
+  filename, so no page changes. **Save compatibility:** website only.
+- **Website: photos of the co-op, the Market and Stockyard and the biogas
+  yard** on the map page (`docs/assets/images/coop-yard.jpg`,
+  `market-stockyard.jpg`, `biogas-yard.jpg`). **Save compatibility:**
+  website only.
 - **New map preview and loading screen** (`preview.dds`). The loading screen
   is the bottom 16:9 strip of the square preview, so it's now an aerial of a
   farmstead in autumn at sunrise, the barn and bins in the trees with the
@@ -385,6 +388,15 @@ this section's contents under a new version heading (and bump
   stay compatible.
 
 ### Fixed
+- **Field 34 no longer runs into the brush by the river** (`map/map.i3d`,
+  `map/data/`). Its outline (GE `field6`) cut a corner of about 650 m2 through a
+  strip of brush and trees, so field soil lay under the bushes. The edge
+  spline was pulled in along the field side of the brush, the soil there
+  cleared and grassed with the new trim script, the field's outline
+  rewritten to match (62 points, 24.5 ha), and the edge redone with the
+  fix script. It was the only place on the map with brush on field soil.
+  **Save compatibility:** new careers only; an existing save keeps its own
+  field soil and outline.
 - **Land prices now follow the soil under each parcel.** The pricing tool
   (`tools/farmlandPricing/build_farmland_prices.py`) laid the soil survey
   for the whole 8 km source area over the 4 km farmland map, so every

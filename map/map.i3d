@@ -2326,7 +2326,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="482" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="-146.096 51.5048 -1310.59" rotation="-18.8464 -49.5229 -2.05505e-06" visibility="false" nodeId="483" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="751.781 63.8748 1424.65" rotation="148.778 -55.3935 -180" visibility="false" nodeId="483" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="485" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="58" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -3057,66 +3057,68 @@
         </TransformGroup>
         <TransformGroup name="field6" translation="611.549 0 1045.67" nodeId="724">
           <TransformGroup name="polygonPoints" nodeId="725">
-            <TransformGroup name="point1" translation="-127.145 0 -431.553" nodeId="726"/>
-            <TransformGroup name="point2" translation="-23.6402 0 -406.747" nodeId="727"/>
-            <TransformGroup name="point3" translation="-15.4912 0 -404.334" nodeId="728"/>
-            <TransformGroup name="point4" translation="-7.81619 0 -401.155" nodeId="729"/>
-            <TransformGroup name="point5" translation="-0.524186 0 -397.19" nodeId="730"/>
-            <TransformGroup name="point6" translation="6.31081 0 -392.483" nodeId="731"/>
-            <TransformGroup name="point7" translation="12.5998 0 -387.095" nodeId="732"/>
-            <TransformGroup name="point8" translation="18.3118 0 -381.048" nodeId="733"/>
-            <TransformGroup name="point9" translation="23.3248 0 -374.477" nodeId="734"/>
-            <TransformGroup name="point10" translation="27.7158 0 -367.255" nodeId="735"/>
-            <TransformGroup name="point11" translation="134.51 0 -168.714" nodeId="736"/>
-            <TransformGroup name="point12" translation="143.256 0 -151.367" nodeId="737"/>
-            <TransformGroup name="point13" translation="151.02 0 -133.689" nodeId="738"/>
-            <TransformGroup name="point14" translation="157.841 0 -115.609" nodeId="739"/>
-            <TransformGroup name="point15" translation="163.678 0 -97.2326" nodeId="740"/>
-            <TransformGroup name="point16" translation="168.57 0 -78.4236" nodeId="741"/>
-            <TransformGroup name="point17" translation="177.88 0 -38.2776" nodeId="742"/>
-            <TransformGroup name="point18" translation="182.357 0 -17.0556" nodeId="743"/>
-            <TransformGroup name="point19" translation="185.976 0 4.31642" nodeId="744"/>
-            <TransformGroup name="point20" translation="188.743 0 25.8524" nodeId="745"/>
-            <TransformGroup name="point21" translation="190.64 0 47.4224" nodeId="746"/>
-            <TransformGroup name="point22" translation="206.897 0 287.3" nodeId="747"/>
-            <TransformGroup name="point23" translation="207.607 0 303.392" nodeId="748"/>
-            <TransformGroup name="point24" translation="207.559 0 319.415" nodeId="749"/>
-            <TransformGroup name="point25" translation="206.758 0 335.438" nodeId="750"/>
-            <TransformGroup name="point26" translation="205.206 0 351.379" nodeId="751"/>
-            <TransformGroup name="point27" translation="202.88 0 367.402" nodeId="752"/>
-            <TransformGroup name="point28" translation="201.035 0 380.502" nodeId="753"/>
-            <TransformGroup name="point29" translation="197.641 0 404.598" nodeId="754"/>
-            <TransformGroup name="point30" translation="124.875 0 409.3" nodeId="755"/>
-            <TransformGroup name="point31" translation="-55.9092 0 420.98" nodeId="756"/>
-            <TransformGroup name="point32" translation="-58.9162 0 323.205" nodeId="757"/>
-            <TransformGroup name="point33" translation="-59.7062 0 317.113" nodeId="758"/>
-            <TransformGroup name="point34" translation="-61.7612 0 311.01" nodeId="759"/>
-            <TransformGroup name="point35" translation="-64.9692 0 305.421" nodeId="760"/>
-            <TransformGroup name="point36" translation="-69.2002 0 300.563" nodeId="761"/>
-            <TransformGroup name="point37" translation="-74.2992 0 296.619" nodeId="762"/>
-            <TransformGroup name="point38" translation="-80.0682 0 293.74" nodeId="763"/>
-            <TransformGroup name="point39" translation="-86.2862 0 292.033" nodeId="764"/>
-            <TransformGroup name="point40" translation="-92.4242 0 291.584" nodeId="765"/>
-            <TransformGroup name="point41" translation="-129.696 0 292.501" nodeId="766"/>
-            <TransformGroup name="point42" translation="-134.004 0 292.184" nodeId="767"/>
-            <TransformGroup name="point43" translation="-137.884 0 291.112" nodeId="768"/>
-            <TransformGroup name="point44" translation="-141.468 0 289.309" nodeId="769"/>
-            <TransformGroup name="point45" translation="-144.629 0 286.842" nodeId="770"/>
-            <TransformGroup name="point46" translation="-147.246 0 283.804" nodeId="771"/>
-            <TransformGroup name="point47" translation="-149.214 0 280.317" nodeId="772"/>
-            <TransformGroup name="point48" translation="-150.46 0 276.519" nodeId="773"/>
-            <TransformGroup name="point49" translation="-150.974 0 272.245" nodeId="774"/>
-            <TransformGroup name="point50" translation="-165.03 0 -401.186" nodeId="775"/>
-            <TransformGroup name="point51" translation="-164.621 0 -406.962" nodeId="776"/>
-            <TransformGroup name="point52" translation="-163.226 0 -412.331" nodeId="777"/>
-            <TransformGroup name="point53" translation="-160.878 0 -417.355" nodeId="778"/>
-            <TransformGroup name="point54" translation="-157.66 0 -421.861" nodeId="779"/>
-            <TransformGroup name="point55" translation="-153.663 0 -425.719" nodeId="780"/>
-            <TransformGroup name="point56" translation="-149.035 0 -428.785" nodeId="781"/>
-            <TransformGroup name="point57" translation="-143.922 0 -430.964" nodeId="782"/>
-            <TransformGroup name="point58" translation="-138.488 0 -432.18" nodeId="783"/>
-            <TransformGroup name="point59" translation="-132.93 0 -432.392" nodeId="784"/>
-            <TransformGroup name="point60" translation="-127.145 0 -431.553" nodeId="785"/>
+            <TransformGroup name="point1" translation="-127.145 0 -431.553" nodeId="170372"/>
+            <TransformGroup name="point2" translation="-23.6402 0 -406.747" nodeId="170373"/>
+            <TransformGroup name="point3" translation="-15.4912 0 -404.334" nodeId="170374"/>
+            <TransformGroup name="point4" translation="-7.81616 0 -401.155" nodeId="170375"/>
+            <TransformGroup name="point5" translation="-0.52417 0 -397.19" nodeId="170376"/>
+            <TransformGroup name="point6" translation="6.31079 0 -392.483" nodeId="170377"/>
+            <TransformGroup name="point7" translation="12.5998 0 -387.095" nodeId="170378"/>
+            <TransformGroup name="point8" translation="18.3118 0 -381.048" nodeId="170379"/>
+            <TransformGroup name="point9" translation="23.3248 0 -374.477" nodeId="170380"/>
+            <TransformGroup name="point10" translation="27.7158 0 -367.255" nodeId="170381"/>
+            <TransformGroup name="point11" translation="134.51 0 -168.714" nodeId="170382"/>
+            <TransformGroup name="point12" translation="143.256 0 -151.367" nodeId="170383"/>
+            <TransformGroup name="point13" translation="151.02 0 -133.689" nodeId="170384"/>
+            <TransformGroup name="point14" translation="157.841 0 -115.609" nodeId="170385"/>
+            <TransformGroup name="point15" translation="163.678 0 -97.2326" nodeId="170386"/>
+            <TransformGroup name="point16" translation="168.57 0 -78.4236" nodeId="170387"/>
+            <TransformGroup name="point17" translation="177.88 0 -38.2776" nodeId="170388"/>
+            <TransformGroup name="point18" translation="182.357 0 -17.0555" nodeId="170389"/>
+            <TransformGroup name="point19" translation="185.976 0 4.31641" nodeId="170390"/>
+            <TransformGroup name="point20" translation="188.743 0 25.8524" nodeId="170391"/>
+            <TransformGroup name="point21" translation="190.64 0 47.4224" nodeId="170392"/>
+            <TransformGroup name="point22" translation="206.897 0 287.3" nodeId="170393"/>
+            <TransformGroup name="point23" translation="207.607 0 303.392" nodeId="170394"/>
+            <TransformGroup name="point24" translation="207.559 0 319.415" nodeId="170395"/>
+            <TransformGroup name="point25" translation="206.758 0 335.438" nodeId="170396"/>
+            <TransformGroup name="point26" translation="205.206 0 351.379" nodeId="170397"/>
+            <TransformGroup name="point27" translation="200.774 0 382.356" nodeId="170398"/>
+            <TransformGroup name="point28" translation="195.674 0 384.536" nodeId="170399"/>
+            <TransformGroup name="point29" translation="185.841 0 388.198" nodeId="170400"/>
+            <TransformGroup name="point30" translation="176.008 0 392.513" nodeId="170401"/>
+            <TransformGroup name="point31" translation="168.141 0 395.672" nodeId="170402"/>
+            <TransformGroup name="point32" translation="146.508 0 405.357" nodeId="170403"/>
+            <TransformGroup name="point33" translation="138.642 0 408.41" nodeId="170404"/>
+            <TransformGroup name="point34" translation="-55.9092 0 420.98" nodeId="170405"/>
+            <TransformGroup name="point35" translation="-58.9162 0 323.205" nodeId="170406"/>
+            <TransformGroup name="point36" translation="-59.7062 0 317.113" nodeId="170407"/>
+            <TransformGroup name="point37" translation="-61.7612 0 311.01" nodeId="170408"/>
+            <TransformGroup name="point38" translation="-64.9692 0 305.421" nodeId="170409"/>
+            <TransformGroup name="point39" translation="-69.2002 0 300.563" nodeId="170410"/>
+            <TransformGroup name="point40" translation="-74.2992 0 296.619" nodeId="170411"/>
+            <TransformGroup name="point41" translation="-80.0682 0 293.74" nodeId="170412"/>
+            <TransformGroup name="point42" translation="-86.2862 0 292.033" nodeId="170413"/>
+            <TransformGroup name="point43" translation="-92.4242 0 291.584" nodeId="170414"/>
+            <TransformGroup name="point44" translation="-129.696 0 292.501" nodeId="170415"/>
+            <TransformGroup name="point45" translation="-134.004 0 292.184" nodeId="170416"/>
+            <TransformGroup name="point46" translation="-137.884 0 291.112" nodeId="170417"/>
+            <TransformGroup name="point47" translation="-141.468 0 289.309" nodeId="170418"/>
+            <TransformGroup name="point48" translation="-144.629 0 286.842" nodeId="170419"/>
+            <TransformGroup name="point49" translation="-147.246 0 283.804" nodeId="170420"/>
+            <TransformGroup name="point50" translation="-149.214 0 280.317" nodeId="170421"/>
+            <TransformGroup name="point51" translation="-150.46 0 276.519" nodeId="170422"/>
+            <TransformGroup name="point52" translation="-150.974 0 272.245" nodeId="170423"/>
+            <TransformGroup name="point53" translation="-165.03 0 -401.186" nodeId="170424"/>
+            <TransformGroup name="point54" translation="-164.621 0 -406.962" nodeId="170425"/>
+            <TransformGroup name="point55" translation="-163.226 0 -412.331" nodeId="170426"/>
+            <TransformGroup name="point56" translation="-160.878 0 -417.355" nodeId="170427"/>
+            <TransformGroup name="point57" translation="-157.66 0 -421.861" nodeId="170428"/>
+            <TransformGroup name="point58" translation="-153.663 0 -425.719" nodeId="170429"/>
+            <TransformGroup name="point59" translation="-149.035 0 -428.785" nodeId="170430"/>
+            <TransformGroup name="point60" translation="-143.922 0 -430.964" nodeId="170431"/>
+            <TransformGroup name="point61" translation="-138.488 0 -432.18" nodeId="170432"/>
+            <TransformGroup name="point62" translation="-132.93 0 -432.392" nodeId="170433"/>
           </TransformGroup>
           <TransformGroup name="nameIndicator" translation="21.9135 0 149.926" nodeId="786">
             <Note name="Note" nodeId="787" text="field6&amp;#xA;0.00 ha" color="4278190080" fixedSize="true"/>
@@ -18593,7 +18595,7 @@
       <ReferenceNode name="boxelder_stage03" translation="644.565 0.2879 2234.62" rotation="0 222.507 0" scale="0.905 0.905 0.905" referenceId="656" nodeId="55979"/>
       <ReferenceNode name="aspen_stage06_var02" translation="565.657 5.9105 2245.92" rotation="0 316.022 0" scale="0.8867 0.8867 0.8867" referenceId="683" nodeId="55983"/>
       <ReferenceNode name="oak_stage03" translation="574.897 4.7588 2245.67" rotation="0 25.7019 0" scale="1.1199 1.1199 1.1199" referenceId="662" nodeId="55987"/>
-      <ReferenceNode name="oak_stage05" translation="585.952 4.4903 2245.41" rotation="0 306.925 0" scale="1.1123 1.1123 1.1123" referenceId="650" nodeId="55993"/>
+      <ReferenceNode name="oak_stage05" translation="803.99 11.3484 1441.39" rotation="0 -53.075 0" scale="1.1123 1.1123 1.1123" referenceId="650" nodeId="55993"/>
       <ReferenceNode name="tiliaAmurensis_stage01" translation="595.665 4.4475 2245.8" rotation="0 153.236 0" scale="0.9185 0.9185 0.9185" referenceId="684" nodeId="55999"/>
       <ReferenceNode name="aspen_stage03" translation="605.806 0.7354 2245.06" rotation="0 116.338 0" scale="0.9029 0.9029 0.9029" referenceId="682" nodeId="56003"/>
       <ReferenceNode name="aspen_stage04" translation="614.537 0.2879 2245.04" rotation="0 115.734 0" scale="1.0036 1.0036 1.0036" referenceId="681" nodeId="56007"/>
@@ -29675,7 +29677,7 @@
       <ReferenceNode name="americanElm_stage03" translation="811 10.8833 1504" rotation="0 -48.7189 0" referenceId="670" nodeId="103133"/>
       <ReferenceNode name="aspen_stage05" translation="826 9.14786 1506" rotation="0 43.2958 0" referenceId="680" nodeId="103137"/>
       <ReferenceNode name="aspen_stage05" translation="827 9.42801 1494" rotation="0 -35.1613 0" referenceId="680" nodeId="103141"/>
-      <ReferenceNode name="americanElm_stage03" translation="772 11.2763 1456" rotation="0 4.06299 0" referenceId="670" nodeId="103145"/>
+      <ReferenceNode name="americanElm_stage03" translation="771.715 11.2763 1451.99" rotation="0 4.06299 0" referenceId="670" nodeId="103145"/>
       <ReferenceNode name="boxelder_stage01" translation="818 10.3891 1516" rotation="180 46.2492 -180" referenceId="691" nodeId="103149"/>
       <ReferenceNode name="shagbarkHickory_stage03" translation="159 12.8872 1664" rotation="180 81.2322 -180" referenceId="674" nodeId="103153"/>
       <ReferenceNode name="aspen_stage04" translation="156 12.1673 1673" rotation="180 -28.0023 180" referenceId="681" nodeId="103157"/>
@@ -30262,7 +30264,7 @@
       <ReferenceNode name="boxelder_stage02" translation="1525 11.9027 1756" rotation="180 28.3844 -180" referenceId="657" nodeId="105613"/>
       <ReferenceNode name="aspen_stage05" translation="709 7.58366 1905" rotation="0 -34.3915 0" referenceId="680" nodeId="105617"/>
       <ReferenceNode name="aspen_stage05" translation="716 7.57977 1897" rotation="0 40.3867 0" referenceId="680" nodeId="105621"/>
-      <ReferenceNode name="aspen_stage06_var02" translation="832 7.00389 1874" rotation="0 -66.7902 0" referenceId="683" nodeId="105625"/>
+      <ReferenceNode name="aspen_stage06_var02" translation="786.267 11.7244 1453.84" rotation="0 -66.7902 0" referenceId="683" nodeId="105625"/>
       <ReferenceNode name="tiliaAmurensis_stage03" translation="-1236 11.9728 1681" rotation="180 85.0669 -180" referenceId="692" nodeId="105629"/>
       <ReferenceNode name="boxelder_stage03" translation="837 9.56809 1886" rotation="180 -29.9243 180" referenceId="656" nodeId="105633"/>
       <ReferenceNode name="aspen_stage05" translation="826 8.25292 1882" rotation="0 50.4635 0" referenceId="680" nodeId="105637"/>
@@ -32872,7 +32874,7 @@
       <ReferenceNode name="tiliaAmurensis_stage02" translation="589.439 0.646 2168.41" rotation="0 222.695 0" scale="0.9174 0.9174 0.9174" referenceId="688" nodeId="116736"/>
       <ReferenceNode name="aspen_stage04" translation="595.473 0.367 2167.11" rotation="0 38.408 0" scale="1.1008 1.1008 1.1008" referenceId="681" nodeId="116740"/>
       <ReferenceNode name="americanElm_stage02" translation="609.893 0.288 2173.05" rotation="0 243.292 0" scale="1.0392 1.0392 1.0392" referenceId="685" nodeId="116744"/>
-      <ReferenceNode name="boxelder_stage03" translation="614.216 0.288 2168.28" rotation="0 220.978 0" scale="1.0634 1.0634 1.0634" referenceId="656" nodeId="116748"/>
+      <ReferenceNode name="boxelder_stage03" translation="792.825 11.8011 1447.74" rotation="180 -40.978 180" scale="1.0634 1.0634 1.0634" referenceId="656" nodeId="116748"/>
       <ReferenceNode name="oak_stage05" translation="590.756 0.668 2176.22" rotation="0 194.931 0" scale="0.8901 0.8901 0.8901" referenceId="650" nodeId="116752"/>
       <ReferenceNode name="shagbarkHickory_stage02" translation="598.562 0.379 2177.9" rotation="0 173.625 0" scale="1.029 1.029 1.029" referenceId="648" nodeId="116758"/>
       <ReferenceNode name="boxelder_stage02" translation="610.486 0.288 2176.02" rotation="0 177.243 0" scale="1.1165 1.1165 1.1165" referenceId="657" nodeId="116762"/>
