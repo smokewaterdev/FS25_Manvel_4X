@@ -46,11 +46,63 @@ on the new version or needs a fresh start. Don't assume — call it out.
 
 ## [Unreleased]
 
-Changes since `0.9.3.0` that haven't shipped in a tagged release yet. Move
+Changes since `0.9.4.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+## [0.9.4.0] - 2026-12-13
+
 ### Added
+- **Market and Stockyard: an animal dealer at the Farmers Market.** The
+  market was reorganized with a brandless cow barn and pig barn,
+  imported into `map.i3d` as scenery (not working husbandries) with
+  their solar panels removed. The dealer (`isDealer`, cows, pigs, sheep
+  and horses, the same list as the base maps) sits on the cow barn's own
+  trailer loading trigger, with the animal marker. Built like mapUS's
+  dealer from base-game parts; no new mod. Map node, not a placeable, so
+  it should also appear in existing saves.
+- **A second truck scale at the barge and another floodlight at the
+  dealership** (`map/map.i3d`, `map/config/placeables.xml`), each a working
+  preplaced placeable with its own `uniqueId`. **New careers only:** an
+  existing save deletes preplaced placeables it doesn't already know.
+- **Dev journal: "Which field is field 21?"** (`docs/journal/field-numbers.md`):
+  field node names against farmland numbers, the one-pass field-edge
+  script, and the land-price misalignment. Also on the website: the tools
+  page lists `geScripts` and the corrected pricing source, the gotchas page
+  says field numbers are farmland numbers, and the public-sites entry has
+  the co-op tank yard. Website only.
+- **GE script to fix a field's edge in one pass**
+  (`tools/geScripts/Manvel_FixFieldEdgeBySpline.lua`): per field, clears
+  field soil that leaks past the edge spline, fills the field's own soil
+  (ground type from `fields.xml`) up to the edge, then paints a grass
+  texture band and a meadow strip outside, stopping at neighbouring fields
+  and leaving roads alone. Dry run. Tool only; nothing in the map changes
+  until it's run in GE. **Save-safe.** (Edits made with it reach new
+  careers only; each save keeps its own field soil and foliage.)
+- **Three dev journal entries** (`docs/journal/`): "Past the field"
+  (livestock, factories, straw and contracts, moved out of the crop-prices
+  entry), "What map XML can't reach" (the economy script and the onion
+  bug) and "The soil map nobody saw" (Precision Farming without the
+  configurator). The soil entry is linked from "Soil map and land prices".
+  Website only; nothing in the mod changes.
+- **Animal prices and DLC crops scaled to the map economy** (new
+  `scripts/ManvelEconomy.lua`, loaded from `modDesc.xml` `extraSourceFiles`,
+  reading the generated `map/config/manvelEconomy.xml`). Map XML can't reach
+  these: animal prices live on the animal system's age curves, and DLC fill
+  and fruit types load after the map's files and overwrite them. At load,
+  after all types exist and before placeables, the script multiplies:
+  every animal's buy and sell curve by 0.177, the crop-value scale milk and
+  eggs already use (transport fees unchanged); Highlands Fishing onions like
+  potatoes (yield x0.696, price x0.909); salmon and trout, young and grown,
+  by 0.177 and fish food like pig food; Straw Harvest hay and straw pellets
+  like hay and straw; any other crop a DLC or mod adds by the grain and
+  oilseed average; and outputs of DLC productions (fried onions, onion soup,
+  onion salt, bagged onions) by the production rule. A missing DLC is
+  skipped. Each change is logged with a `[ManvelEconomy]` line. Factors come
+  from `tools/cropEconomy/build_crop_economy.py`. **Save note:** prices only,
+  applied on every load and never stored, so removing the script restores
+  base prices. Animals you own keep their animals; their value drops with
+  the new curves. Saves stay compatible both ways.
 - **Economy page on the website** (`docs/play/economy.md`, under Playing
   Manvel): every price, yield, input, contract and land number side by side
   with the base game and another popular US map, with a gross-per-acre chart.
@@ -71,6 +123,138 @@ this section's contents under a new version heading (and bump
   0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
 
 ### Changed
+
+- **New map preview and loading screen** (`preview.dds`). The loading screen
+  is the bottom 16:9 strip of the square preview, so it's now an aerial of a
+  farmstead in autumn at sunrise, the barn and bins in the trees with the
+  flat fields running to the horizon. The sky above it is a smooth gradient
+  for the map-select tile. Same format as before (2048 square, DXT1, 12
+  mipmaps). **Save compatibility:** no effect on saves.
+- **Website: Market and Stockyard, AutoDrive coverage.** The map page,
+  How real is it and the public-sites journal describe the animal dealer and
+  the scenery barns, and the install page lists what the bigger AutoDrive
+  network reaches. **Save compatibility:** website only.
+
+- **The biogas farmyard comes with its land** (`map/map.i3d`,
+  `map/config/placeables.xml`, `map/config/farmlands.xml`,
+  `tools/farmlandPricing/build_farmland_prices.py`). Buying farmland 52 now
+  gets you the bunker silo, the machine hall and the manure tank
+  (`boughtWithFarmlandOverwrite`, the pattern mapUS uses for its own biogas
+  site), plus the site office (the mapUS trailer house), four floodlights and
+  three garbage containers, which were scenery and are now preplaced
+  placeables. All of it can be sold once owned. The plant itself stays
+  standalone and bought on its own, so selling silage and manure to it
+  before purchase still works. The trailer house is a farmhouse-type
+  placeable, so owning it adds a farm icon and a sleep spot. The road lamp
+  and electrical box are off the parcel or have no placeable XML and stay
+  scenery. Farmland 52 is priced for what comes with it: about $635,000
+  (priceScale 18.651) instead of $34,000 for 2.1 ha, so buying the land and
+  selling the buildings isn't free money. The pricing tool gained an
+  `IMPROVEMENTS` table so a rerun keeps that. **Save note: new careers
+  only.** An existing save deletes preplaced placeables it doesn't already
+  know, so the office, lights and bins won't appear there, and the
+  bought-with-land change may not apply to the three buildings already in
+  it.
+- **Much bigger AutoDrive starter network** (`AutoDrive_init_config.xml`):
+  5,652 waypoints and 84 markers, up from 3,864 and 17. Routes now reach
+  fields across the map (markers named by field and side, grouped by tens),
+  the empty farmyards, every co-op bay (lime/fertilizer/seed, TMR/pig food,
+  Manvel Storage, the crop pit and both scales), the barge with its own
+  scales, the Market and Stockyard, the biogas plant (plant, bunker silo
+  and manure pit) and the dealer and workshop. Starting field 34 is
+  covered. AutoDrive driver wages ship at 0% (was 100%). **New
+  saves only:** AutoDrive loads it into a save that has no network yet.
+- **Starting farm reworked: fields 21, 32 and 34.** Field 25, across the
+  river, is no longer part of the starting farm; field 34 takes its place.
+  Field 32 is corn instead of wheat and field 34 corn instead of soybeans,
+  both at the same stage as the map's other corn; field 21 stays soybeans.
+  The starting fleet gets a corn head (Capello Diamant 8, 8-row, 6 m,
+  parked in the yard). Field 31, beside the farm, is wheat instead of corn.
+  `farmlands.xml`, `fields.xml` and the crop tool's `field_states` changed;
+  the starting-farm, working-the-ground and home pages say so. **New
+  careers only;** existing saves keep their land, crops and fleet.
+- **Field edges repainted on every field** with the new field-edge script:
+  each field's soil now matches its start state in `fields.xml` right up to
+  the edge (in GE most fields showed another field's state, and field 5,
+  GE node `field27`, had no soil at all), soil leaking past the edge is
+  cleared, and a grass texture band and meadow strip run around the
+  outside. Also the co-op tank yard's concrete pad. **New careers only;**
+  each save keeps its own soil and foliage, and a new career sets every
+  field from `fields.xml` anyway.
+- **Field 14 starts as corn instead of hay** (`map/config/fields.xml`
+  and the crop tool's `field_states`). Field 14 is the one with the forest
+  island (GE node `field21`). Fields 8 and 9 stay hay. **New careers
+  only;** existing saves keep whatever is growing.
+- **Co-op storage raised to 2,000,000 L per farm** (`assets/manvelCoop/elevatorStorage.xml`),
+  about 56,800 bushels, from the base game's 500,000 L (about 14,200). The
+  old cap was GIANTS' default, not sized for Manvel. 2,000,000 L is a
+  believable share of a country elevator for a grown farm's overflow; the
+  real storage fee (4 cents a bushel a month) still makes home bins pay off.
+  Map page and public-sites journal updated. **Save note:** capacity is
+  read from the map on load, so existing saves get the bigger storage.
+- **Co-op storage and feed swap bays** (`assets/manvelCoop/elevatorStorage.xml`,
+  `elevatorInputsBuyPoint.xml`, new `elevatorTriggersManvel.i3d` + `.shapes`;
+  storage grate moved in `map/map.i3d` in GE). Storage now dumps and
+  loads at the hopper spout next to the sell shed (bay 3), and TMR and
+  pig food load from the middle spout (bay 2). Grain is now on the east
+  side by the bins, inputs on the west by the big fertilizer bin, and
+  harvest trucks no longer cross the feed bay to store grain. GIANTS'
+  trigger set has no nodes at those positions, so storage and inputs use a
+  local copy with three node groups added (storage load and unload at bay
+  3, feed loading at bay 2); the sell pit keeps the vanilla file. Map page
+  and public-sites journal updated. **Save note:** same placeables and
+  uniqueIds, so stored grain carries over. Saves stay compatible.
+- **Less traffic, and a parking lot that isn't full** (`map/config/trafficSystem.xml`,
+  `map/map.i3d`, `tools/traffic/build_parked_cars.py`). `maxNumVehicles`
+  10 -> 4, after a local said 10 still felt like too much for these roads.
+  The Farmers Market lot had a parked car on all seven of its spots every
+  load: FS25 fills every `parkedCar` node and has no occupancy setting, so
+  the lot is now five cars in five stalls, and the generator gained
+  `OCCUPIED` for choosing which stalls get a car. The lot also moved to the
+  gravel between the cow barn and the pig barn: the old row ran across the
+  cow barn's loading bays, with a car on the animal dealer's trigger. Map
+  page, How real is it and the traffic journal updated. **Save note:**
+  traffic lives in the map, so saves stay compatible.
+- **Traffic lanes centred and 1.5 m wider apart** (`tools/traffic/build_traffic_network.py`,
+  imported into `map/map.i3d`). Lanes sat 1.5 m either side of the road
+  centreline, sized for a 6 m road; the painted roads measure about 9 m
+  (secondary 8 m), so they're now 2.25 m either side, 4.5 m apart. The
+  traffic group also carried a -0.5 m X/Z nudge from Giants Editor that
+  lined it up with the off-centre fine-gravel strip and left every lane
+  about 0.7 m off the road splines; the regenerated group sits at zero.
+  Same 133 curves, same names, network still closed (0 dead ends).
+  Right turns branch 6.75 m back instead of 4.5. Two bend corners (the
+  primaryRoad05/01 and 06/07 junctions) get slightly tighter inside turns,
+  about 1.8 m radius against 2.4. GE script comments and the traffic
+  journal entry updated to the new offset. **Save note:** traffic splines
+  live in the map, so saves stay compatible.
+- **Smoothwall bins replace the two hopper bins by the barn** (`map/map.i3d`,
+  `map/config/placeables.xml`). Same spots, same spacing; the base-game AGI
+  smoothwall bin is smaller (5.2 m across against the hopper bin's 6 m pad,
+  76,000 L against 125,000) and holds the same grains, seed, fertilizer and
+  feed. New preplaced names and uniqueIds (`preplaced_smoothwallBin1`-`2`).
+  Starting farm page updated. **Save note:** the old hopper bins' uniqueIds
+  are gone from the map, so existing saves drop them (both were empty in the
+  test saves); whether the new bins appear in an existing save still needs a
+  check in game. New careers get them.
+- **Docs: Precision Farming needs the PF Configurator on Manvel.** Tested in
+  a new career with Precision Farming alone: PF rejects the map's 2048 soil
+  map ("Found soil map with wrong size... needs to be 1024"), falls back to
+  a generic one, and buying soil samples floods the log with `Error in
+  allocReg` / `TiledBitmapOperationCompiler failed` and applies nothing.
+  Adding the configurator to that career later loads the configurator's
+  `generic.png`, not Manvel's map. `modDesc.xml`, README, the Install page
+  (new note and two troubleshooting entries) and Working the ground now say
+  to run both, ticked before a career's first load, and how to move an
+  existing career onto Manvel's soils (remove `precisionFarming_soilMap.grle`
+  from the save, load with both mods, save; tested). **Save note:**
+  documentation and mod description only.
+- **Pig food priced from its ration.** Was base game, $1.40/L. Now $0.50/L:
+  the base price moved by how much its crops moved (GIANTS' pig ration: 50%
+  corn, 25% wheat and barley, 20% soybeans, 5% root crops), so a bag keeps
+  its base-game premium over feeding your own grain. Generated by
+  `build_crop_economy.py`. **Save note:** price changes on load. Saves stay
+  compatible.
 - **Farmers Market dressed up** (`map/map.i3d`, Giants Editor): a decorative
   glass greenhouse, an old hand water pump, a second flower stand and two
   garbage containers added; one farmer's kiosk moved and turned; the traffic
@@ -188,6 +372,17 @@ this section's contents under a new version heading (and bump
   the game works rewards out from these rates when it shows them, so contracts
   already offered or accepted in an existing save pay the new rates too. Saves
   stay compatible.
+
+### Fixed
+- **Land prices now follow the soil under each parcel.** The pricing tool
+  (`tools/farmlandPricing/build_farmland_prices.py`) laid the soil survey
+  for the whole 8 km source area over the 4 km farmland map, so every
+  parcel was priced on soil from about twice as far from the map centre.
+  It now prices from Precision Farming's own `soilMap.png`, so a parcel's
+  price and its yields come from the same ground. 27 of 57 parcels moved by
+  more than 10%; starting field 34 drops from about $570,000 to $443,000.
+  Yields were never affected: PF's soil map was aligned correctly all along.
+  **New careers only;** a save keeps its own land prices.
 
 ## [0.9.3.0] - 2026-12-06
 

@@ -85,7 +85,14 @@ from PIL import Image
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LANE_OFFSET_M = 1.5
+LANE_OFFSET_M = 2.25  # each lane's centre, right of the road centreline.
+                      # The painted roads are about 9 m wide (primary; the
+                      # secondary road about 8 m), measured 2026-12-11 across
+                      # the road texture layers along every centreline from
+                      # map/CSVdata3. 2.25 m puts each lane in the middle of
+                      # its half of a 9 m road: 4.5 m centre to centre. It
+                      # was 1.5 m (3 m apart), sized for a 6 m road, which
+                      # had opposing traffic nearly brushing mirrors.
 HEIGHT_SCALE = 255.0  # from map.i3d TerrainTransformGroup heightScale attribute
 SPLINE_CLEARANCE_M = 0.2  # small lift above bare terrain height to avoid z-fighting
 RDP_TOL = 0.3
@@ -126,8 +133,8 @@ LANE_SPACING_M = LANE_OFFSET_M * 2  # centre-to-centre distance between the
                        # two opposing lanes of a road. Derived, not a separate
                        # constant: both lanes are offset LANE_OFFSET_M from
                        # the same roadSystem centerline, on opposite sides.
-                       # (6m road width -> 1.5m offset -> 3m lane spacing.)
-TURN_SETBACK_M = LANE_OFFSET_M + LANE_SPACING_M  # = 4.5m. How far back up
+                       # (9m road width -> 2.25m offset -> 4.5m spacing.)
+TURN_SETBACK_M = LANE_OFFSET_M + LANE_SPACING_M  # = 6.75m. How far back up
                        # the incoming lane (and forward down the outgoing
                        # lane) a RIGHT-turn connector attaches, instead of at
                        # the lane curve's literal junction endpoint.

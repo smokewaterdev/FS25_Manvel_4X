@@ -169,6 +169,9 @@
         <component index="1" position="-64.118 33.112 402.100" rotation="0.32 79.28 0.16"/>
         <configuration name="wheel" id="DEFAULT" isActive="true"/>
     </vehicle>
+    <vehicle filename="data/vehicles/capello/diamant8/diamant8.xml" uniqueId="cornHead1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
+        <component index="1" position="-86.000 33.350 401.800" rotation="0.00 85.40 0.00"/>
+    </vehicle>
     <vehicle filename="data/vehicles/caseIH/weight1000/weight1000.xml" uniqueId="frontWeight1" age="0.000000" farmId="1" propertyState="OWNED" defaultFarmProperty="true">
         <component index="1" position="-117.750 31.921 410.402" rotation="0.00 -10.67 0.00"/>
         <configuration name="design" id="1" isActive="true"/>

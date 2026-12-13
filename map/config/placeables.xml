@@ -7,8 +7,8 @@
     <placeable isPreplaced="true" uniqueId="preplaced_binRow3_38cd9e91f6980af985b1058977c583b3e" boughtWithFarmlandOverwrite="true"/>
     <placeable isPreplaced="true" uniqueId="preplaced_binRow4_fdd9a93be467260064851daef2fdb2e36" boughtWithFarmlandOverwrite="true"/>
     <placeable isPreplaced="true" uniqueId="preplaced_binRow5_cc5c936eed9e15fea6ec72eac903e3984" boughtWithFarmlandOverwrite="true"/>
-    <placeable isPreplaced="true" uniqueId="preplaced_hopperBin1_a2bc271752c8c35fef17d6271ff22409c" boughtWithFarmlandOverwrite="true"/>
-    <placeable isPreplaced="true" uniqueId="preplaced_hopperBin2_2a361d87b715f14c5c94378a56e33e24c" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_smoothwallBin1_c296eca8e5c06a8a2f0fbf8e018e5ed9" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_smoothwallBin2_e973bb3f2f168d7a20cdc419a2ad2548" boughtWithFarmlandOverwrite="true"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_54a7d2c91e8b4f60a3c5d7192b46e08f" boughtWithFarmlandOverwrite="true"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_c4729a5e16d84b30f6917c25a8e043bd" boughtWithFarmlandOverwrite="true"/>
     <placeable isPreplaced="true" uniqueId="preplaced_dieselTanks02_1dd8843cc673ffc62027ecce2b93790c2" boughtWithFarmlandOverwrite="true"/>
@@ -25,6 +25,7 @@
     <placeable isPreplaced="true" uniqueId="preplaced_limeStation_0447dc7b7511f55272aed7883c0c73502"/>
     <placeable isPreplaced="true" uniqueId="preplaced_grainBargeTerminal02Triggers_15d79aa4f1d8f319650a9629a36cc443f"/>
     <placeable isPreplaced="true" uniqueId="preplaced_weighingStationSmall_0ef0c848e84d0f69447fb649a9726b579"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_weighingStationSmall_42770bf27f3346e293b10eba40466a7f"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_1be7cf98b14002e15de6b57efa4834704"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_59e4801f2cb04dfc8f618c6f1eeaa1a2"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_a91c73bd304f4ed98f9a0c5e1d77b6c3"/>
@@ -55,6 +56,7 @@
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_e4ade004f4f74152a9d571191a8e876a"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_d6ff5f05530a48d09e0202b6b62f6532" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_08b2112fc7c24570a564f42199485aef" farmId="0"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_d6034bc6f0c244a3a802f0c2d0b2e33f" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_f3b4eb01180e4250b88da1c4f3d622af" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_ae1d4ab5add142c79df9d2189ffd6e57" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_b151b5c80ee84caaa441c09d11346349" farmId="0"/>
@@ -66,7 +68,15 @@
     <placeable isPreplaced="true" uniqueId="preplaced_vehicleDealerWorkshop_8c9e4d2f1a6b47c093e5d8a2f4b7610c"/>
     <placeable isPreplaced="true" uniqueId="preplaced_hds9184M_placeable_ac403edfc9054c8a9374d6f793e67545" farmId="0"/>
     <placeable isPreplaced="true" uniqueId="preplaced_planET_bga250kw_16181bfac9324dbdbc76936c2ce2b4099"/>
-    <placeable isPreplaced="true" uniqueId="preplaced_bgaBunkerSilo_2dd40518e817b20fd6f793259f2702f81"/>
-    <placeable isPreplaced="true" uniqueId="preplaced_planET_bgaHall_343e003f8e64fe21445326262eed1d5e1"/>
-    <placeable isPreplaced="true" uniqueId="preplaced_liquidManureTank_09172fa3820eb8b6b9299c5d68033e6a3"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_bgaBunkerSilo_2dd40518e817b20fd6f793259f2702f81" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_planET_bgaHall_343e003f8e64fe21445326262eed1d5e1" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_liquidManureTank_09172fa3820eb8b6b9299c5d68033e6a3" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_72732e641b134a6892d380e171e41299" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_90a27b6c92524448a2e339728c5b44e1" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_24f311fe3e024c86bbc17d9961fae483" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_floodLight1_2449a7c7aea447ad8ada5284e0eacf99" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_garbageContainer01_7801736ca20d4cd99e3d04735e78d3a1" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_garbageContainer01_3cfa005c4dbd4865a533c139db922e96" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_garbageContainer01_22d036612d364d91898279a0f5c3129d" boughtWithFarmlandOverwrite="true"/>
+    <placeable isPreplaced="true" uniqueId="preplaced_trailerHouse_6db5da3fa6e2453390155b0d657300d6" boughtWithFarmlandOverwrite="true"/>
 </placeables>

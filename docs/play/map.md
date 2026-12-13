@@ -37,8 +37,8 @@ There are four public sites. They're invented businesses, deliberately given dif
 The grain elevator in town, and the place for inputs. Trucks run one way through the yard: in over a scale, through the elevator's drive-through, out over a second scale.
 
 - **Sells:** field crops into the pit in the elevator's shed.
-- **Stores:** dump into the grate under the elevator's middle spout and load it back out from that spout later. 500,000 L per farm, for grain, root crops, seed, fertilizer, lime and feed (not forage or woodchips), with a small daily fee.
-- **Loads from the spouts:** loose solid lime and fertilizer at 20% under list price, and bulk seed at list, from the west spout. TMR and pig food from the hopper spout.
+- **Stores:** dump into the grate under the hopper spout, next to the shed, and load it back out from that spout later. 2,000,000 L per farm (about 56,800 bushels), for grain, root crops, seed, fertilizer, lime and feed (not forage or woodchips), with a small daily fee.
+- **Loads from the spouts:** loose solid lime and fertilizer at 20% under list price, and bulk seed at list, from the west spout. TMR and pig food from the middle spout. Grain is on the east side by the bins, farm inputs on the west by the big fertilizer bin.
 - **Loads at the tanks:** diesel, propane, anhydrous ammonia, herbicide and liquid fertilizer, straight into your tank, nurse tank or sprayer.
 - **Seed & input warehouse:** walk up to the trigger and buy pallets of seed, fertilizer, lime, silage additive, mineral feed or road salt. They spawn next to the warehouse. Prices carry a 15% co-op markup.
 - The co-op's land isn't for sale.
@@ -47,9 +47,15 @@ The grain elevator in town, and the place for inputs. Trucks run one way through
 
 Down at the river. It takes field crops, and the lime station next to it loads **loose solid lime and solid fertilizer** straight into your spreader at 20% under list price. Nobody actually ships grain by barge from this stretch of the Red River; we put it in because it's fun.
 
-### Farmers Market
+### Market and Stockyard
 
-The vanilla US Farmers Market: pallets, bales and loose loads of specialty crops and products. It has its own parking lot, and the town traffic parks there. The hives along the tree line are a nod to North Dakota being the country's top honey state; they're scenery, so bring your own hives if you want honey.
+The vanilla US Farmers Market (the game still calls it that), rebuilt with a stockyard beside it.
+
+- **The market** takes pallets, bales and loose loads of specialty crops and products.
+- **The animal dealer** is at the cow barn's loading side, under the animal marker. Buy and sell cows, pigs, sheep and horses there, the same list as the base-game dealers. Back a livestock trailer up to the marker to load.
+- The cow barn and pig barn are scenery: there are no animals in them and they can't be bought.
+- Town traffic parks five cars on the gravel between the two barns.
+- The hives along the tree line are a nod to North Dakota being the country's top honey state. They're scenery too, so bring your own hives if you want honey.
 
 ### Vehicle dealer
 
@@ -61,7 +67,8 @@ Up in the far northeast corner (farmland 52) is a PlanET biogas plant with a bun
 
 - Feed it **silage, manure, liquid manure or cut sugar beets**. It produces electricity and methane, which are sold automatically, plus digestate to spread on your fields. Silage is cheap here, so the plant makes less power per load than the base game's: about a tenth from silage, a third from manure.
 - You can sell those inputs to the plant before you own it.
-- The plant can be bought on its own from its walk-up trigger, and farmland 52 can be bought separately.
+- Farmland 52 is the farmyard. Buying it (about $635,000) gets you the bunker silo, the machine hall, the manure tank, the site office and the yard lights, and you can sell any of them afterwards.
+- The plant itself is bought separately from its walk-up trigger, the way the sawmill is on the base US map.
 
 ## Homesteads
 
@@ -69,4 +76,4 @@ Several farmyards on the map sit exactly where real homesteads have stood for ge
 
 ## Traffic
 
-Up to ten cars and trucks at a time on the gravel, which is about right for rural North Dakota. Mostly American models, about a quarter of them heavy trucks. Speeds are set to what traffic actually drives on loaded gravel, not the 55 mph limit on paper.
+Up to four cars and trucks at a time on the gravel. It was ten, and a local said even that felt like too much for these roads. Mostly American models, about a quarter of them heavy trucks. Speeds are set to what traffic actually drives on loaded gravel, not the 55 mph limit on paper.

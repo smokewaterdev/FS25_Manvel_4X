@@ -81,7 +81,7 @@ paths:
 
 ## It's a sandbox
 
-You start with a working grain farm: a yard, three fields, wheat ready to cut and beans coming on. Everything past that is yours. Several homestead sites sit empty on purpose, waiting for whatever operation you want to build.
+You start with a working grain farm: a yard, three fields, and corn and beans coming on. Everything past that is yours. Several homestead sites sit empty on purpose, waiting for whatever operation you want to build.
 
 ## Found a problem?
 

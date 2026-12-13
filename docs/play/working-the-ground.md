@@ -29,7 +29,7 @@ Crop yields, crop prices and inputs are at real levels too, so land is cheap nex
 
 ## The soil under you
 
-With Precision Farming installed, Manvel's soil map comes from USDA soil survey data for this ground. Here's every field on the in-game map, colored by its soil zone and labeled with its in-game number.
+With Precision Farming and the PF Configurator installed, Manvel's soil map comes from USDA soil survey data for this ground. Precision Farming without the configurator can't read it and uses a generic soil map instead ([Install]({{ site.baseurl }}/play/install/#recommended-mods)). Here's every field on the in-game map, colored by its soil zone and labeled with its in-game number.
 
 ![The in-game map with each field colored by its Precision Farming soil zone]({{ site.baseurl }}/assets/images/yield-zones.jpg)
 
@@ -53,7 +53,7 @@ What that means for farming it:
 
 - **West of the river, most fields are one zone, fence to fence.** Nearly all of that ground is moderately limited. It's even, cheaper to buy, and yields a step below baseline. Variable-rate has little to work with there.
 - **East of the river is where the zones break up.** Prime ground is cut by wet swales and old channels, with fields like 13, 22, 23 and 36 a quarter wet or more. That's where soil sampling and variable-rate lime, seed and fertilizer pay off, and where a patchy yield map is the Red River Valley, not a bug.
-- **The starting farm sits on good river ground.** Field 25 is almost all prime, 21 mostly normal, 32 normal.
+- **The starting farm is mostly normal ground.** Field 32 is all normal, 21 mostly normal, and 34 normal with a wet strip along about a sixth of it.
 
 ## Merging fields
 

@@ -42,3 +42,9 @@ The counterexample was sitting on `mapUS`: production points there can be sold t
 A local copy of the plant's XML, identical to the base game's except for that one deleted line, still pointing at the base game's model and textures. The map's placement and store entry point at the copy. Farmland 52 is ordinary purchasable land, and the plant is bought on its own, the way the sawmill is on `mapUS`. Confirmed working in-game.
 
 The general lesson: when a vanilla asset misbehaves in your map, read the asset's own XML before writing overrides around it. Four rounds of flag-flipping were each solving a problem we didn't have.
+
+## Later: the yard comes with the land
+
+In 0.9.4 the site got the treatment mapUS gives its own biogas plant. The bunker silo, the machine hall and the manure tank are bought with farmland 52, which is the flag that broke selling back when it was on the plant too. On just the companions it's harmless: the plant stays standalone and still takes deliveries before anyone owns it. The site office (a trailer house), the floodlights and the garbage bins went from scenery to real placeables, so a new owner can sell them.
+
+That made the land price wrong. FS25 prices a farmland by its area alone, so 2.1 ha with half a million dollars of buildings on it cost $34,000, and buying it then selling the hall would have been free money. The parcel is now priced at roughly what's on it, about $635,000, and the pricing tool adds building value on top of the soil price so a rerun doesn't undo it.

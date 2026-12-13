@@ -193,7 +193,7 @@ field_states = [
     ("SOYBEAN", "GREENMIDDLE2", "SOWN"),
     ("CANOLA", "HARVESTREADY", "HARVEST_READY"),
     ("SUNFLOWER", "GREENBIG", "SOWN"),
-    ("GRASS", "HARVESTREADY", "GRASS"),
+    ("MAIZE", "HARVESTREADYGREEN", "SOWN"),  # fieldId 14 = GE field21 (forest island): corn, was grass
     ("POTATO", "GREENBIG", "SOWN"),
     ("MAIZE", "HARVESTREADYGREEN", "SOWN"),
     ("SOYBEAN", "GREENMIDDLE2", "SOWN"),
@@ -210,10 +210,10 @@ field_states = [
     ("SUGARBEET", "GREENBIG2", "SOWN"),
     ("CANOLA", "HARVESTREADY", "HARVEST_READY"),
     ("SOYBEAN", "GREENMIDDLE2", "SOWN"),
-    ("MAIZE", "HARVESTREADYGREEN", "SOWN"),
-    ("WHEAT", "HARVESTREADY", "HARVEST_READY"),
+    ("WHEAT", "HARVESTREADY", "HARVEST_READY"),  # fieldId 31: wheat, was corn
+    ("MAIZE", "HARVESTREADYGREEN", "SOWN"),  # fieldId 32 = GE field46, starting farm: corn, was wheat
     ("SORGHUM", "GREENBIG", "SOWN"),
-    ("SOYBEAN", "GREENMIDDLE2", "SOWN"),
+    ("MAIZE", "HARVESTREADYGREEN", "SOWN"),  # fieldId 34 = GE field6, starting farm: corn, was soybeans
     ("BARLEY", "HARVESTREADY", "HARVEST_READY"),
     ("MAIZE", "HARVESTREADYGREEN", "SOWN"),
     ("OAT", "HARVESTREADY", "HARVEST_READY"),
