@@ -2236,7 +2236,7 @@
 
   <Scene>
     <Light name="sun" translation="0 400 0" rotation="-39.5664 39.1063 0" objectMask="0x83ff0000" nodeId="431" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="2048" shadowFarDistance="1000" shadowExtrusionDistance="200" softShadowsLightSize="0.5" softShadowsLightDistance="15" softShadowsDepthBiasFactor="1" softShadowsMaxPenumbraSize="0.5" numShadowMapSplits="5" shadowMapSplitDistancesParameter="0.9" lastShadowMapSplitBboxMin="-2048,-128,-2048" lastShadowMapSplitBboxMax="2048,148,2048" range="10000" scattering="true"/>
-    <Camera name="persp" translation="2042.99 52.9497 63.5699" rotation="160.723 82.9806 180" visibility="false" nodeId="432" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
+    <Camera name="persp" translation="716.102 204.144 -511.657" rotation="152.698 -68.1367 180" visibility="false" nodeId="432" fov="60" nearClip="0.01" farClip="6000" orthographicHeight="1500"/>
     <TerrainTransformGroup name="terrain" static="true" collisionFilterGroup="0x100" collisionFilterMask="0xfffff9c3" nodeId="434" heightMapId="1" patchSize="65" maxLODDistance="750" heightScale="255" unitsPerPixel="1" lodBlendStart="200" lodBlendEnd="300" lodTextureSize="4096" lodBlendStartDynamic="50" lodBlendEndDynamic="65" detailLodBlendDelta="5" materialId="49" castShadowMap="true" occNumLODs="1" occMaxLODDistance="300" occPatchSize="65" occLevel="2" occDistanceWeight="1" occMaxAdjacentFaces="10">
       <OccluderLods>
         <OccluderLod occLodLevel="0" occFaceCount="100" occMaxHausdorffDistance="7" occMaxHausdorffDistanceExtra="9" occMinHorizontalDistance="1" />
@@ -41863,7 +41863,7 @@
           <TransformGroup name="props" nodeId="149321"/>
           <TransformGroup name="aiSplines" nodeId="149322"/>
         </TransformGroup>
-        <ReferenceNode name="lifeBuoyActive" translation="417.73 0.724066 645.81" rotation="-89.5091 32.7255 0.0314161" referenceId="901" nodeId="149332"/>
+        <ReferenceNode name="lifeBuoyActive" translation="417.781 0.691164 645.889" rotation="-70.5893 32.7255 0.0314163" referenceId="901" nodeId="149332"/>
         <TransformGroup name="preplaced_weighingStationSmall" lockedgroup="true" translation="586.961 6.84262 561.195" rotation="-3.78986e-12 -50.9602 2.73044e-05" nodeId="149336">
           <TransformGroup name="placeable" nodeId="149337">
             <ReferenceNode name="weighingStationSmall" referenceId="797" nodeId="149338"/>
