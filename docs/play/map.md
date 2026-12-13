@@ -36,6 +36,10 @@ There are four public sites. They're invented businesses, deliberately given dif
 
 The grain elevator in town, and the place for inputs. Trucks run one way through the yard: in over a scale, through the elevator's drive-through, out over a second scale.
 
+![The Manvel Cooperative from the air: the elevator and its bins, the white liquid tanks inside their containment wall, and a truck scale with its scale house in front]({{ site.baseurl }}/assets/images/coop-yard.jpg)
+
+*The co-op from the air. The liquid tanks stand inside their containment wall at left.*
+
 - **Sells:** field crops into the pit in the elevator's shed.
 - **Stores:** dump into the grate under the hopper spout, next to the shed, and load it back out from that spout later. 2,000,000 L per farm (about 56,800 bushels), for grain, root crops, seed, fertilizer, lime and feed (not forage or woodchips), with a small daily fee.
 - **Loads from the spouts:** loose solid lime and fertilizer at 20% under list price, and bulk seed at list, from the west spout. TMR and pig food from the middle spout. Grain is on the east side by the bins, farm inputs on the west by the big fertilizer bin.
@@ -51,6 +55,10 @@ Down at the river. It takes field crops, and the lime station next to it loads *
 
 The vanilla US Farmers Market (the game still calls it that), rebuilt with a stockyard beside it.
 
+![The Market and Stockyard from the air: the red market barn and its silos, a glass greenhouse and the painted sunflower silo in front, and the cow barn behind with cars parked beside it]({{ site.baseurl }}/assets/images/market-stockyard.jpg)
+
+*The market is the red barn. The stockyard is the cow and pig barns behind it.*
+
 - **The market** takes pallets, bales and loose loads of specialty crops and products.
 - **The animal dealer** is at the cow barn's loading side, under the animal marker. Buy and sell cows, pigs, sheep and horses there, the same list as the base-game dealers. Back a livestock trailer up to the marker to load.
 - The cow barn and pig barn are scenery: there are no animals in them and they can't be bought.
@@ -64,6 +72,10 @@ Manvel Implement, a Case IH dealer, because Case IH is who covers this part of t
 ## Biogas plant
 
 Up in the far northeast corner (farmland 52) is a PlanET biogas plant with a bunker silo, a machine hall and a manure tank. The site is invented; the idea isn't. Grand Forks County raises about 30,000 hogs in a handful of big confinement barns, and Grand Forks already runs a biorefinery on ag byproducts.
+
+![The biogas yard: the plant's two digester domes, the green machine hall and the round manure tank on the right, and the trailer house that serves as the site office on the left]({{ site.baseurl }}/assets/images/biogas-yard.jpg)
+
+*The biogas yard. The trailer house at left is the site office.*
 
 - Feed it **silage, manure, liquid manure or cut sugar beets**. It produces electricity and methane, which are sold automatically, plus digestate to spread on your fields. Silage is cheap here, so the plant makes less power per load than the base game's: about a tenth from silage, a third from manure.
 - You can sell those inputs to the plant before you own it.
