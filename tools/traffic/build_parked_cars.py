@@ -35,19 +35,25 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 HEIGHT_SCALE = 255.0
 INGAME_OFFSET = 2048.0  # in-game display is 0..4096; world is -2048..+2048
 
-# Lot corners as read in-game (X, Z), before the offset conversion.
-FRONT_LEFT = (737.0, 2408.0)
-FRONT_RIGHT = (710.0, 2408.0)
-BACK_RIGHT = (710.0, 2415.0)
+# Lot corners in in-game coordinates (X, Z), before the offset conversion.
+# The lot is the gravel between the cow barn's north wall and the pig barn,
+# moved there in 0.9.4.0 when the Farmers Market became the Market and
+# Stockyard: the old lot (737..710, 2408..2415) ran across the cow barn's
+# loading bays and put a parked car on the animal dealer's trigger. The
+# back edge (z 2401) stops about 3.5 m short of the barn wall and the
+# floodlights and bins along it; the west end leaves 5 m to the pig barn.
+FRONT_LEFT = (717.5, 2394.0)
+FRONT_RIGHT = (697.5, 2394.0)
+BACK_RIGHT = (697.5, 2401.0)
 
-NUM_CARS = 7       # stalls laid out across the lot
+NUM_CARS = 5       # stalls laid out across the lot
 # Stalls that get a parkedCar node. FS25's traffic system puts a car on every
 # parkedCar node, every time: the schema has no occupancy setting and mapUS's
 # 208 parked spots carry no attributes, so the only way to show a lot that
-# isn't full is fewer nodes. Three of seven, two together and one apart,
-# reads as a market lot on an ordinary day. (Randomizing it would mean
-# hooking the traffic system's undocumented internals.)
-OCCUPIED = (0, 1, 4)
+# isn't full is fewer nodes than stalls. All five are filled: five cars by
+# the barns reads as a market lot on an ordinary day. (Randomizing it would
+# mean hooking the traffic system's undocumented internals.)
+OCCUPIED = (0, 1, 2, 3, 4)
 SPACING_M = 3.5     # centre-to-centre across the row
 CAR_YAW_DEG = 0.0   # a row along X parks cars facing +/-Z; add 180 to flip
                     # them nose-out (matches how the base game's own mapUS

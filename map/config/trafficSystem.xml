@@ -37,8 +37,8 @@
         clamped. Keep it 0 or 1.
 
         So: all 12 passenger cars plus tipperTruck are eligible, 13 in all,
-        giving a grain truck roughly a 1-in-13 chance per slot, about 0.2
-        trucks across the lot's 3 filled stalls (of 7 laid out). The parkedCar nodes are spaced 3.5m
+        giving a grain truck roughly a 1-in-13 chance per slot, about 0.4
+        trucks across the lot's 5 stalls. The parkedCar nodes are spaced 3.5m
         apart with 8m of depth precisely so that truck fits whatever slot it
         randomly lands in without clipping its neighbours. The other heavies
         stay at 0: a cement truck or school bus in a farmers market lot reads

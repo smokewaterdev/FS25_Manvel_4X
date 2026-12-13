@@ -174,10 +174,12 @@ this section's contents under a new version heading (and bump
   10 -> 4, after a local said 10 still felt like too much for these roads.
   The Farmers Market lot had a parked car on all seven of its spots every
   load: FS25 fills every `parkedCar` node and has no occupancy setting, so
-  four nodes are removed and three remain (stalls 1, 2 and 5). The
-  generator gained `OCCUPIED` to match. Map page, How real is it and the
-  traffic journal updated. **Save note:** traffic lives in the map, so saves
-  stay compatible.
+  the lot is now five cars in five stalls, and the generator gained
+  `OCCUPIED` for choosing which stalls get a car. The lot also moved to the
+  gravel between the cow barn and the pig barn: the old row ran across the
+  cow barn's loading bays, with a car on the animal dealer's trigger. Map
+  page, How real is it and the traffic journal updated. **Save note:**
+  traffic lives in the map, so saves stay compatible.
 - **Traffic lanes centred and 1.5 m wider apart** (`tools/traffic/build_traffic_network.py`,
   imported into `map/map.i3d`). Lanes sat 1.5 m either side of the road
   centreline, sized for a 6 m road; the painted roads measure about 9 m

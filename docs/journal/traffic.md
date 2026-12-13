@@ -10,7 +10,7 @@ nav_order: 5
 1. TOC
 {:toc}
 
-The traffic group that came with the original MapToPlay export was thrown out and replaced with a network generated from the map's own road splines. It runs 133 curves (74 lanes, 44 junction connectors, 11 map-edge U-turns, 4 bridge links) across 9 junctions, plus a 7-space parking lot at the Farmers Market, with zero traffic errors in the log.
+The traffic group that came with the original MapToPlay export was thrown out and replaced with a network generated from the map's own road splines. It runs 133 curves (74 lanes, 44 junction connectors, 11 map-edge U-turns, 4 bridge links) across 9 junctions, plus a 5-space parking lot at the Farmers Market, with zero traffic errors in the log.
 
 Before anything else: **every one of the four rules that cost the most time here fails silently.** They're on the [gotchas page]({{ site.baseurl }}/modding/gotchas/#traffic). A clean log doesn't mean the traffic system works.
 
@@ -42,7 +42,8 @@ The setback is derived, not picked. For a right turn of radius R at a square jun
 - About 75% passenger cars, 25% heavy trucks.
 - Speeds set to what traffic actually drives on loaded gravel: 72 km/h (45 mph) on primary roads, 56 km/h (35 mph) on secondary, 25 km/h through turns.
 - The Farmers Market lot takes any passenger car, plus the tipper truck about one slot in thirteen. Stalls are 8 m deep so the tipper fits whichever space it lands in.
-- The lot had seven parked spots and was always full. FS25 fills every parked spot every time; there's no occupancy setting. So only three of the seven stalls have a spot now, two together and one apart. It's the same three cars' worth every load, but it no longer looks like a sale day.
+- The lot had seven parked spots and was always full. FS25 fills every parked spot every time; there's no occupancy setting, so the only lever is how many spots there are. It's five now, the same five cars every load.
+- When the market became the Market and Stockyard, the old row turned out to run across the cow barn's loading bays, with one car parked on the animal dealer's trigger. The lot moved to the gravel between the cow barn and the pig barn.
 
 ## Checks worth rerunning
 
