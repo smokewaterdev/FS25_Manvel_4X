@@ -113,6 +113,14 @@ this section's contents under a new version heading (and bump
   0.9.3.0); in those saves nothing changes. Saves stay compatible both ways.
 
 ### Changed
+- **Much bigger AutoDrive starter network** (`AutoDrive_init_config.xml`):
+  4,738 waypoints and 52 markers, up from 3,864 and 17. Routes now reach
+  fields across the map (markers named by field and side, grouped by tens),
+  the empty farmyards, every co-op bay (lime/fertilizer/seed, TMR/pig food,
+  Manvel Storage, the crop pit and both scales), the barge, the Farmers
+  Market and the dealer and workshop. Starting field 34 is covered. AutoDrive driver wages ship at 0% (was
+  100%). **New
+  saves only:** AutoDrive loads it into a save that has no network yet.
 - **Starting farm reworked: fields 21, 32 and 34.** Field 25, across the
   river, is no longer part of the starting farm; field 34 takes its place.
   Field 32 is corn instead of wheat and field 34 corn instead of soybeans,
