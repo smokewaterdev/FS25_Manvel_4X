@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
-    <fruitType name="rice" shownOnMap="true" useForFieldMissions="false">
+    <fruitType name="rice" shownOnMap="false" useForFieldMissions="false">
         <mapColors default="0.9911 0.9216 0.4072 1" colorBlind="0.9734 0.9131 0.4072 1" />
         <harvest litersPerSqm="0.66" cutHeight="0.15" chopperUseHaulm="true" />
         <growth resetsSpray="true" growthRequiresLime="false" />

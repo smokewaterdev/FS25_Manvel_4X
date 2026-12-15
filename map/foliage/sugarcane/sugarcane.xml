@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
-    <fruitType name="sugarCane" shownOnMap="true" useForFieldMissions="false">
+    <fruitType name="sugarCane" shownOnMap="false" useForFieldMissions="false">
         <mapColors default="0.5395 0.6795 0.3206 1" colorBlind="0.0409 0.1070 0.2016 1" />
         <harvest litersPerSqm="11.34" />
         <growth resetsSpray="true" growthRequiresLime="true" />

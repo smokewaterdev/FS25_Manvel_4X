@@ -50,6 +50,21 @@ Changes since `0.9.4.0` that haven't shipped in a tagged release yet. Move
 this section's contents under a new version heading (and bump
 `modDesc.xml`) when you cut the next release — see `BUILD.md`.
 
+### Fixed
+- **Cotton, rice, long grain rice and sugarcane: growth stages removed so
+  the crop calendar stops listing them.** They were already unplantable in
+  every period, but still showed on the calendar until it was scrolled,
+  presumably drawn from their harvest-ready stages. Those stages are now
+  gone (`disable_planting` in `tools/manvelCrops/build_manvel_crops.py`,
+  applied to the four foliage files directly, without rerunning the full
+  script). **Save compatibility:** nothing on the map uses these crops, so
+  existing saves are unaffected. **Unverified:** not yet checked in the game.
+- **The same four crops are off the in-game map** (`shownOnMap="false"`,
+  set by `disable_planting` too). The map screen builds its crop legend
+  and filters only from crops with `shownOnMap` set, so they no longer show
+  up there. **Save compatibility:** crop definitions load from the map, so
+  existing saves get it.
+
 ## [0.9.4.0] - 2026-12-13
 
 ### Added

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <foliageType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../shared/xml/schema/foliageType.xsd">
-    <fruitType name="cotton" shownOnMap="true" useForFieldMissions="false">
+    <fruitType name="cotton" shownOnMap="false" useForFieldMissions="false">
         <mapColors default="0.8879 0.8069 0.7913 1" colorBlind="0.0546 0.0818 0.2789 1" />
         <harvest litersPerSqm="0.497" />
         <growth resetsSpray="true" growthRequiresLime="true" />

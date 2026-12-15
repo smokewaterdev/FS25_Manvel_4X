@@ -88,11 +88,22 @@ def disable_planting(root: ET.Element) -> None:
     # plantingAllowed anywhere, the crop calendar drew planting and harvest
     # bars across the whole year. Seeding is switched off too, so no seeder
     # offers the crop.
+    # Growth updates are dropped as well: a crop that can never be planted
+    # has no stages to grow through, and the calendar was still listing
+    # these crops (until scrolled) with the harvest bars they implied.
     for period in root.findall("./growth/seasonal/period"):
         period.set("plantingAllowed", "false")
+        for update in period.findall("update"):
+            period.remove(update)
     seeding = root.find("./fruitType/seeding")
     if seeding is not None:
         seeding.set("isAvailable", "false")
+    # And off the in-game map: MapOverlayGenerator only lists crop types
+    # with shownOnMap set, so a crop nobody can plant here doesn't show up
+    # in the map's crop legend and filters.
+    fruit = root.find("./fruitType")
+    if fruit is not None:
+        fruit.set("shownOnMap", "false")
 
 
 def set_oilseed(root: ET.Element) -> None:
